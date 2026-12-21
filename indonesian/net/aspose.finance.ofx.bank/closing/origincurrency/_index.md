@@ -1,24 +1,24 @@
 ---
-title: Closing.OriginCurrency
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Closing Properti. Mendapat atau menetapkan AsalCurrency .
+title: "OriginCurrency"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur Origin Currencyaspose.finance.ofx.bank/closing/currency."
 type: docs
 weight: 170
 url: /id/net/aspose.finance.ofx.bank/closing/origincurrency/
 ---
 ## Closing.OriginCurrency property
 
-Mendapat atau menetapkan Asal[`Currency`](../currency/) .
+Mendapatkan atau mengatur Origin [`Currency`](../currency).
 
 ```csharp
 public Currency OriginCurrency { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Currency](../../../aspose.finance.ofx/currency/)
-* class [Closing](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../closing/)
-* perakitan [Aspose.Finance](../../../)
+* class [Currency](../../../aspose.finance.ofx/currency)
+* class [Closing](../../closing)
+* namespace [Aspose.Finance.Ofx.Bank](../../closing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

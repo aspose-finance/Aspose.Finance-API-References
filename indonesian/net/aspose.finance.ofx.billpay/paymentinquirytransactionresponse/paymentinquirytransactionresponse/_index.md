@@ -1,23 +1,23 @@
 ---
-title: PaymentInquiryTransactionResponse.PaymentInquiryTransactionResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PaymentInquiryTransactionResponse konstruktor. Menginisialisasi instance baru dariPaymentInquiryTransactionResponse kelas.
+title: "PaymentInquiryTransactionResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas PaymentInquiryTransactionResponseaspose.finance.ofx.billpay/paymentinquirytransactionresponse."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.billpay/paymentinquirytransactionresponse/paymentinquirytransactionresponse/
 ---
 ## PaymentInquiryTransactionResponse constructor
 
-Menginisialisasi instance baru dari[`PaymentInquiryTransactionResponse`](../) kelas.
+Menginisialisasi instance baru dari kelas [`PaymentInquiryTransactionResponse`](../../paymentinquirytransactionresponse).
 
 ```csharp
 public PaymentInquiryTransactionResponse()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PaymentInquiryTransactionResponse](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../paymentinquirytransactionresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [PaymentInquiryTransactionResponse](../../paymentinquirytransactionresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentinquirytransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

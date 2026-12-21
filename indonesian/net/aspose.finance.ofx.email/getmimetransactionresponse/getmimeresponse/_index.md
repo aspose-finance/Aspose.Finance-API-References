@@ -1,24 +1,24 @@
 ---
-title: GetMimeTransactionResponse.GetMimeResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: GetMimeTransactionResponse Properti. Mendapat atau menyetelGetMimeResponse .
+title: "GetMimeResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur GetMimeResponseaspose.finance.ofx.email/getmimetransactionresponse/getmimeresponse."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.email/getmimetransactionresponse/getmimeresponse/
 ---
 ## GetMimeTransactionResponse.GetMimeResponse property
 
-Mendapat atau menyetel`GetMimeResponse` .
+Mendapatkan atau mengatur `GetMimeResponse`.
 
 ```csharp
 public GetMimeResponse GetMimeResponse { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [GetMimeResponse](../../getmimeresponse/)
-* class [GetMimeTransactionResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Email](../../getmimetransactionresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [GetMimeResponse](../../getmimeresponse)
+* class [GetMimeTransactionResponse](../../getmimetransactionresponse)
+* namespace [Aspose.Finance.Ofx.Email](../../getmimetransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

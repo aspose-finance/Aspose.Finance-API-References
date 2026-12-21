@@ -1,24 +1,24 @@
 ---
-title: Balance.BalanceType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Balance Properti. Mendapat atau menyetel jenis saldo.
+title: "BalanceType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tipe saldo."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx/balance/balancetype/
 ---
 ## Balance.BalanceType property
 
-Mendapat atau menyetel jenis saldo.
+Mendapatkan atau mengatur tipe saldo.
 
 ```csharp
 public BalanceEnum BalanceType { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [BalanceEnum](../../balanceenum/)
-* class [Balance](../)
-* ruang nama [Aspose.Finance.Ofx](../../balance/)
-* perakitan [Aspose.Finance](../../../)
+* enum [BalanceEnum](../../balanceenum)
+* class [Balance](../../balance)
+* namespace [Aspose.Finance.Ofx](../../balance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

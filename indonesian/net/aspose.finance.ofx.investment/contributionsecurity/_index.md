@@ -1,14 +1,14 @@
 ---
-title: Class ContributionSecurity
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Investment.ContributionSecurity kelas. Kelas keamanan kontribusi.
+title: "ContributionSecurity"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas sekuritas kontribusi."
 type: docs
 weight: 2790
 url: /id/net/aspose.finance.ofx.investment/contributionsecurity/
 ---
 ## ContributionSecurity class
 
-Kelas keamanan kontribusi.
+Kelas sekuritas kontribusi.
 
 ```csharp
 public class ContributionSecurity
@@ -16,22 +16,22 @@ public class ContributionSecurity
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ContributionSecurity](contributionsecurity/)() | Menginisialisasi instance baru dari`ContributionSecurity` kelas. |
+| [ContributionSecurity](contributionsecurity)() | Menginisialisasi instance baru dari kelas [`ContributionSecurity`](../contributionsecurity). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ContributionAmts](../../aspose.finance.ofx.investment/contributionsecurity/contributionamts/) { get; set; } | Mendapat atau menyetel koleksi dari[`ContributionAmt`](../contributionamt/) . |
-| [ContributionPcts](../../aspose.finance.ofx.investment/contributionsecurity/contributionpcts/) { get; set; } | Mendapat atau menyetel koleksi dari[`ContributionPct`](../contributionpct/) . |
-| [ContributionType](../../aspose.finance.ofx.investment/contributionsecurity/contributiontype/) { get; set; } | Mendapat atau menetapkan alokasi kontribusi saat ini adalah Persen atau Jumlah. |
-| [SecurityId](../../aspose.finance.ofx.investment/contributionsecurity/securityid/) { get; set; } | Mendapat atau menyetel[`SecurityId`](./securityid/) . |
+| [ContributionAmts](../../aspose.finance.ofx.investment/contributionsecurity/contributionamts) { get; set; } | Mendapatkan atau mengatur koleksi [`ContributionAmt`](../contributionamt). |
+| [ContributionPcts](../../aspose.finance.ofx.investment/contributionsecurity/contributionpcts) { get; set; } | Mendapatkan atau mengatur koleksi [`ContributionPct`](../contributionpct). |
+| [ContributionType](../../aspose.finance.ofx.investment/contributionsecurity/contributiontype) { get; set; } | Mendapatkan atau mengatur alokasi kontribusi saat ini berupa Persen atau Jumlah. |
+| [SecurityId](../../aspose.finance.ofx.investment/contributionsecurity/securityid) { get; set; } | Mendapatkan atau mengatur [`SecurityId`](./securityid). |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

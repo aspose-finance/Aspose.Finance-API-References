@@ -1,14 +1,14 @@
 ---
-title: Class MFAChallengeTransactionRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Signon.MFAChallengeTransactionRequest kelas. Kelas permintaan transaksi tantangan MFA
+title: "MFAChallengeTransactionRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas permintaan transaksi tantangan MFA."
 type: docs
 weight: 5380
 url: /id/net/aspose.finance.ofx.signon/mfachallengetransactionrequest/
 ---
 ## MFAChallengeTransactionRequest class
 
-Kelas permintaan transaksi tantangan MFA
+Kelas permintaan transaksi tantangan MFA.
 
 ```csharp
 public class MFAChallengeTransactionRequest : AbstractTransactionRequest
@@ -16,24 +16,24 @@ public class MFAChallengeTransactionRequest : AbstractTransactionRequest
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [MFAChallengeTransactionRequest](mfachallengetransactionrequest/)() | Menginisialisasi instance baru dari`MFAChallengeTransactionRequest` kelas. |
+| [MFAChallengeTransactionRequest](mfachallengetransactionrequest)() | Menginisialisasi sebuah instance baru dari kelas [`MFAChallengeTransactionRequest`](../mfachallengetransactionrequest). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie/) { get; set; } | Mendapat atau menyetel data yang akan di-echo dalam respons transaksi |
-| [MFAChallengeRequest](../../aspose.finance.ofx.signon/mfachallengetransactionrequest/mfachallengerequest/) { get; set; } | Mendapat atau menyetel[`MFAChallengeRequest`](./mfachallengerequest/) . |
-| [OfxExtension](../../aspose.finance.ofx.signon/mfachallengetransactionrequest/ofxextension/) { get; set; } | Mendapat atau menyetel[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber/) { get; set; } | Mendapat atau menetapkan nomor otorisasi transaksi. |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid/) { get; set; } | Mendapat atau menyetel ID unik global yang ditetapkan klien untuk transaksi ini |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | Mendapatkan atau mengatur data yang akan diulang dalam respons transaksi |
+| [MFAChallengeRequest](../../aspose.finance.ofx.signon/mfachallengetransactionrequest/mfachallengerequest) { get; set; } | Mendapatkan atau mengatur [`MFAChallengeRequest`](./mfachallengerequest). |
+| [OfxExtension](../../aspose.finance.ofx.signon/mfachallengetransactionrequest/ofxextension) { get; set; } | Mendapatkan atau mengatur [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | Mendapatkan atau mengatur nomor otorisasi transaksi. |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | Mendapatkan atau mengatur ID unik global yang ditetapkan klien untuk transaksi ini |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest/)
-* ruang nama [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

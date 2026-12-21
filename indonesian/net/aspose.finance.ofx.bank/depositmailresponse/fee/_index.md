@@ -1,23 +1,23 @@
 ---
-title: DepositMailResponse.Fee
-second_title: Aspose.Finance untuk Referensi .NET API
-description: DepositMailResponse Properti. Mendapat atau menetapkan biaya yang dinilai untuk NSF.
+title: "Biaya"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur biaya yang dikenakan untuk NSF."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.bank/depositmailresponse/fee/
 ---
 ## DepositMailResponse.Fee property
 
-Mendapat atau menetapkan biaya yang dinilai untuk NSF.
+Mendapatkan atau mengatur biaya yang dikenakan untuk NSF.
 
 ```csharp
 public string Fee { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [DepositMailResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../depositmailresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [DepositMailResponse](../../depositmailresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../depositmailresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

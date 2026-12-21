@@ -1,7 +1,7 @@
 ---
-title: Class BankMailResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Bank.BankMailResponse kelas. Kelas respons email bank.
+title: "BankMailResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas respons email bank."
 type: docs
 weight: 320
 url: /id/net/aspose.finance.ofx.bank/bankmailresponse/
@@ -16,21 +16,21 @@ public class BankMailResponse : AbstractMailResponse
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BankMailResponse](bankmailresponse/)() | Menginisialisasi instance baru dari`BankMailResponse` kelas. |
+| [BankMailResponse](bankmailresponse)() | Menginisialisasi sebuah instance baru dari kelas [`BankMailResponse`](../bankmailresponse). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [AccountFrom](../../aspose.finance.ofx.bank/bankmailresponse/accountfrom/) { get; set; } | Mendapat atau mengatur dari[`BankAccount`](../../aspose.finance.ofx/bankaccount/) atau[`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount/) . |
-| [Mail](../../aspose.finance.ofx.bank/bankmailresponse/mail/) { get; set; } | Mendapat atau menyetel[`Mail`](./mail/) . |
+| [AccountFrom](../../aspose.finance.ofx.bank/bankmailresponse/accountfrom) { get; set; } | Mendapatkan atau mengatur from dari [`BankAccount`](../../aspose.finance.ofx/bankaccount) atau [`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount). |
+| [Mail](../../aspose.finance.ofx.bank/bankmailresponse/mail) { get; set; } | Mendapatkan atau mengatur [`Mail`](./mail). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractMailResponse](../abstractmailresponse/)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractMailResponse](../abstractmailresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

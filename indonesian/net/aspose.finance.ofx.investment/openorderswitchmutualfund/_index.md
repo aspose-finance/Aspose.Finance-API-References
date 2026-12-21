@@ -1,14 +1,14 @@
 ---
-title: Class OpenOrderSwitchMutualFund
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Investment.OpenOrderSwitchMutualFund kelas. Open order beralih kelas reksa dana.
+title: "OpenOrderSwitchMutualFund"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas order tukar reksa dana terbuka."
 type: docs
 weight: 3330
 url: /id/net/aspose.finance.ofx.investment/openorderswitchmutualfund/
 ---
 ## OpenOrderSwitchMutualFund class
 
-Open order beralih kelas reksa dana.
+Kelas order tukar reksa dana terbuka.
 
 ```csharp
 public class OpenOrderSwitchMutualFund : AbstractOpenOrder
@@ -16,23 +16,23 @@ public class OpenOrderSwitchMutualFund : AbstractOpenOrder
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [OpenOrderSwitchMutualFund](openorderswitchmutualfund/)() | Menginisialisasi instance baru dari`OpenOrderSwitchMutualFund` kelas. |
+| [OpenOrderSwitchMutualFund](openorderswitchmutualfund)() | Menginisialisasi sebuah instance baru dari kelas [`OpenOrderSwitchMutualFund`](../openorderswitchmutualfund). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder/) { get; set; } | Mendapat atau menyetel[`GeneralOpenOrder`](../generalopenorder/) . |
-| [SecurityId](../../aspose.finance.ofx.investment/openorderswitchmutualfund/securityid/) { get; set; } | Mendapat atau menyetel[`SecurityId`](./securityid/) . |
-| [SwitchAll](../../aspose.finance.ofx.investment/openorderswitchmutualfund/switchall/) { get; set; } | Mendapat atau menyetel apakah mengalihkan seluruh holding. |
-| [UnitType](../../aspose.finance.ofx.investment/openorderswitchmutualfund/unittype/) { get; set; } | Mendapat atau menetapkan apa yang diwakili oleh unit. |
+| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder) { get; set; } | Mendapatkan atau mengatur [`GeneralOpenOrder`](../generalopenorder). |
+| [SecurityId](../../aspose.finance.ofx.investment/openorderswitchmutualfund/securityid) { get; set; } | Mendapatkan atau mengatur [`SecurityId`](./securityid). |
+| [SwitchAll](../../aspose.finance.ofx.investment/openorderswitchmutualfund/switchall) { get; set; } | Mendapatkan atau mengatur apakah menukar seluruh kepemilikan. |
+| [UnitType](../../aspose.finance.ofx.investment/openorderswitchmutualfund/unittype) { get; set; } | Mendapatkan atau mengatur apa yang diwakili oleh unit. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractOpenOrder](../abstractopenorder/)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractOpenOrder](../abstractopenorder)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

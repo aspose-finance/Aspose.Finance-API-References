@@ -1,23 +1,23 @@
 ---
-title: CheckMailResponse.UserDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: CheckMailResponse Properti. Mendapat atau menetapkan tanggal pelanggan di cek.
+title: "UserDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal pelanggan pada cek."
 type: docs
 weight: 70
 url: /id/net/aspose.finance.ofx.bank/checkmailresponse/userdate/
 ---
 ## CheckMailResponse.UserDate property
 
-Mendapat atau menetapkan tanggal pelanggan di cek.
+Mendapatkan atau mengatur tanggal pelanggan pada cek.
 
 ```csharp
 public string UserDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [CheckMailResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../checkmailresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [CheckMailResponse](../../checkmailresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../checkmailresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

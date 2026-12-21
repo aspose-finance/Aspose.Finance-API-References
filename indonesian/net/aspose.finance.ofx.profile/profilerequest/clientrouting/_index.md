@@ -1,24 +1,24 @@
 ---
-title: ProfileRequest.ClientRouting
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ProfileRequest Properti. Mendapat atau menyetel kemampuan perutean klien yang teridentifikasi.
+title: "ClientRouting"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur identifikasi kemampuan routing klien."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.profile/profilerequest/clientrouting/
 ---
 ## ProfileRequest.ClientRouting property
 
-Mendapat atau menyetel kemampuan perutean klien yang teridentifikasi.
+Mendapatkan atau mengatur identifikasi kemampuan routing klien.
 
 ```csharp
 public ClientRoutingEnum ClientRouting { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [ClientRoutingEnum](../../clientroutingenum/)
-* class [ProfileRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../profilerequest/)
-* perakitan [Aspose.Finance](../../../)
+* enum [ClientRoutingEnum](../../clientroutingenum)
+* class [ProfileRequest](../../profilerequest)
+* namespace [Aspose.Finance.Ofx.Profile](../../profilerequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: PinChangeRequest.UserId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PinChangeRequest Properti. Mendapat atau menetapkan string identifikasi pengguna.
+title: "UserId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur string identifikasi pengguna."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.signon/pinchangerequest/userid/
 ---
 ## PinChangeRequest.UserId property
 
-Mendapat atau menetapkan string identifikasi pengguna.
+Mendapatkan atau mengatur string identifikasi pengguna.
 
 ```csharp
 public string UserId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PinChangeRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Signon](../../pinchangerequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [PinChangeRequest](../../pinchangerequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../pinchangerequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

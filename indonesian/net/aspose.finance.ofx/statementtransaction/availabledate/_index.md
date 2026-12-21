@@ -1,23 +1,23 @@
 ---
-title: StatementTransaction.AvailableDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: StatementTransaction Properti. Mendapat atau menetapkan tanggal ketersediaan dana tanggal nilai.
+title: "AvailableDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal dana tersedia (value date)."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx/statementtransaction/availabledate/
 ---
 ## StatementTransaction.AvailableDate property
 
-Mendapat atau menetapkan tanggal ketersediaan dana (tanggal nilai).
+Mendapatkan atau mengatur tanggal dana tersedia (tanggal nilai).
 
 ```csharp
 public string AvailableDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [StatementTransaction](../)
-* ruang nama [Aspose.Finance.Ofx](../../statementtransaction/)
-* perakitan [Aspose.Finance](../../../)
+* class [StatementTransaction](../../statementtransaction)
+* namespace [Aspose.Finance.Ofx](../../statementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

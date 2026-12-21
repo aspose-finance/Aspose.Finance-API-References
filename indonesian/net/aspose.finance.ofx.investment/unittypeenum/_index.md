@@ -1,14 +1,14 @@
 ---
-title: Enum UnitTypeEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Investment.UnitTypeEnum enum. Jenis unit enum.
+title: "UnitTypeEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum tipe unit."
 type: docs
 weight: 3590
 url: /id/net/aspose.finance.ofx.investment/unittypeenum/
 ---
 ## UnitTypeEnum enumeration
 
-Jenis unit enum.
+Enum tipe unit.
 
 ```csharp
 public enum UnitTypeEnum
@@ -16,14 +16,14 @@ public enum UnitTypeEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| SHARES | `0` | Berbagi |
-| CURRENCY | `1` | Mata uang |
+| SHARES | `0` | Saham |
+| CURRENCY | `1` | Currency |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

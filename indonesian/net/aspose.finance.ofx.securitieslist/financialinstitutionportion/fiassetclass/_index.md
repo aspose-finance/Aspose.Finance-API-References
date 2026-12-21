@@ -1,23 +1,23 @@
 ---
-title: FinancialInstitutionPortion.FIAssetClass
-second_title: Aspose.Finance untuk Referensi .NET API
-description: FinancialInstitutionPortion Properti. Mendapat atau menyetel string teks yang berisi kelas aset yang ditentukan FI.
+title: "FIAssetClass"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur string teks yang berisi kelas aset yang didefinisikan FI."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.securitieslist/financialinstitutionportion/fiassetclass/
 ---
 ## FinancialInstitutionPortion.FIAssetClass property
 
-Mendapat atau menyetel string teks yang berisi kelas aset yang ditentukan FI.
+Mendapatkan atau mengatur string teks yang berisi kelas aset yang didefinisikan FI.
 
 ```csharp
 public string FIAssetClass { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [FinancialInstitutionPortion](../)
-* ruang nama [Aspose.Finance.Ofx.SecuritiesList](../../financialinstitutionportion/)
-* perakitan [Aspose.Finance](../../../)
+* class [FinancialInstitutionPortion](../../financialinstitutionportion)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../financialinstitutionportion)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

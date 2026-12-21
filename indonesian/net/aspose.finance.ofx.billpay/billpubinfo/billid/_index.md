@@ -1,23 +1,23 @@
 ---
-title: BillPubInfo.BillId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BillPubInfo Properti. Mendapat atau menyetel ID tagihan yang diberikan oleh penyedia layanan penyajian tagihan tempat pembayaran ini diterapkan.
+title: "BillId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur ID tagihan yang diberikan oleh penyedia layanan penyajian tagihan yang akan diterapkan pada pembayaran ini."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.billpay/billpubinfo/billid/
 ---
 ## BillPubInfo.BillId property
 
-Mendapat atau menyetel ID tagihan yang diberikan oleh penyedia layanan penyajian tagihan tempat pembayaran ini diterapkan.
+Mendapatkan atau mengatur ID tagihan yang diberikan oleh penyedia layanan penyajian tagihan yang akan diterapkan pada pembayaran ini.
 
 ```csharp
 public string BillId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [BillPubInfo](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../billpubinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [BillPubInfo](../../billpubinfo)
+* namespace [Aspose.Finance.Ofx.BillPay](../../billpubinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: PresentmentBillInfo.OpenDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentmentBillInfo Properti. Mendapat atau menetapkan tanggal pernyataan pembukaan.
+title: "OpenDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal pernyataan pembuka."
 type: docs
 weight: 170
 url: /id/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/opendate/
 ---
 ## PresentmentBillInfo.OpenDate property
 
-Mendapat atau menetapkan tanggal pernyataan pembukaan.
+Mendapatkan atau mengatur tanggal pernyataan pembuka.
 
 ```csharp
 public string OpenDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PresentmentBillInfo](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [PresentmentBillInfo](../../presentmentbillinfo)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

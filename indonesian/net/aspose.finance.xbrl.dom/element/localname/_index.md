@@ -1,23 +1,23 @@
 ---
-title: Element.LocalName
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Element Properti. Mendapat nama lokal elemen.
+title: "NamaLokal"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan nama lokal elemen."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.xbrl.dom/element/localname/
 ---
 ## Element.LocalName property
 
-Mendapat nama lokal elemen.
+Mendapatkan nama lokal elemen.
 
 ```csharp
 public override string LocalName { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Element](../)
-* ruang nama [Aspose.Finance.Xbrl.Dom](../../element/)
-* perakitan [Aspose.Finance](../../../)
+* class [Element](../../element)
+* namespace [Aspose.Finance.Xbrl.Dom](../../element)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

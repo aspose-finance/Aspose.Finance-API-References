@@ -1,14 +1,14 @@
 ---
-title: Enum ElementBalanceType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Xbrl.ElementBalanceType enum. Concept jenis saldo enum.
+title: "ElementBalanceType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum tipe saldo Concept./concept."
 type: docs
 weight: 7620
 url: /id/net/aspose.finance.xbrl/elementbalancetype/
 ---
 ## ElementBalanceType enumeration
 
-[`Concept`](../concept/) jenis saldo enum.
+[`Concept`](../concept) balance type enum.
 
 ```csharp
 public enum ElementBalanceType
@@ -16,15 +16,15 @@ public enum ElementBalanceType
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| Unknown | `0` | Jenis saldo tidak diketahui. |
-| Debit | `1` | Jenis saldo debit. |
-| Credit | `2` | Jenis saldo kredit. |
+| Unknown | `0` | Tipe saldo yang tidak diketahui. |
+| Debit | `1` | Tipe saldo Debit. |
+| Credit | `2` | Tipe saldo Kredit. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

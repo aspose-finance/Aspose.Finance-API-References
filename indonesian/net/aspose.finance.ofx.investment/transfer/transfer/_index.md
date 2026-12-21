@@ -1,23 +1,23 @@
 ---
-title: Transfer.Transfer
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Transfer konstruktor. Menginisialisasi instance baru dariTransfer kelas.
+title: "Transfer"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari Transferaspose.finance.ofx.investment/transfer kelas."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.investment/transfer/transfer/
 ---
 ## Transfer constructor
 
-Menginisialisasi instance baru dari[`Transfer`](../) kelas.
+Menginisialisasi instance baru dari [`Transfer`](../../transfer) kelas.
 
 ```csharp
 public Transfer()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Transfer](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../transfer/)
-* perakitan [Aspose.Finance](../../../)
+* class [Transfer](../../transfer)
+* namespace [Aspose.Finance.Ofx.Investment](../../transfer)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

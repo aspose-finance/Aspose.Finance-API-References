@@ -1,23 +1,23 @@
 ---
-title: EnrollTransactionResponse.EnrollTransactionResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: EnrollTransactionResponse konstruktor. Menginisialisasi instance baru dariEnrollTransactionResponse kelas.
+title: "EnrollTransactionResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari EnrollTransactionResponseaspose.finance.ofx.signup/enrolltransactionresponse."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.signup/enrolltransactionresponse/enrolltransactionresponse/
 ---
 ## EnrollTransactionResponse constructor
 
-Menginisialisasi instance baru dari[`EnrollTransactionResponse`](../) kelas.
+Menginisialisasi instance baru dari [`EnrollTransactionResponse`](../../enrolltransactionresponse).
 
 ```csharp
 public EnrollTransactionResponse()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [EnrollTransactionResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Signup](../../enrolltransactionresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [EnrollTransactionResponse](../../enrolltransactionresponse)
+* namespace [Aspose.Finance.Ofx.Signup](../../enrolltransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

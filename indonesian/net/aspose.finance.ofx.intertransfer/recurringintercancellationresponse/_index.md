@@ -1,14 +1,14 @@
 ---
-title: Class RecurringInterCancellationResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.InterTransfer.RecurringInterCancellationResponse kelas. Kelas respons pembatalan transfer antar bank berulang.
+title: "RecurringInterCancellationResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas respons pembatalan transfer antarbank berulang."
 type: docs
 weight: 2510
 url: /id/net/aspose.finance.ofx.intertransfer/recurringintercancellationresponse/
 ---
 ## RecurringInterCancellationResponse class
 
-Kelas respons pembatalan transfer antar bank berulang.
+Kelas respons pembatalan transfer antarbank berulang.
 
 ```csharp
 public class RecurringInterCancellationResponse : AbstractRecurringInterResponse
@@ -16,21 +16,21 @@ public class RecurringInterCancellationResponse : AbstractRecurringInterResponse
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [RecurringInterCancellationResponse](recurringintercancellationresponse/)() | Menginisialisasi instance baru dari`RecurringInterCancellationResponse` kelas. |
+| [RecurringInterCancellationResponse](recurringintercancellationresponse)() | Menginisialisasi sebuah instance baru dari kelas [`RecurringInterCancellationResponse`](../recurringintercancellationresponse). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [CancelPending](../../aspose.finance.ofx.intertransfer/recurringintercancellationresponse/cancelpending/) { get; set; } | Mendapat atau menyetel tanda batal tertunda. Ya jika klien meminta agar server membatalkan semua transfer yang tertunda dan tidak muncul. Tidak jika klien meminta agar server hanya membatalkan transfer yang tidak muncul. |
-| [RecurringServerId](../../aspose.finance.ofx.intertransfer/abstractrecurringinterresponse/recurringserverid/) { get; set; } | Mendapat atau menyetel ID yang ditetapkan server untuk model ini. |
+| [CancelPending](../../aspose.finance.ofx.intertransfer/recurringintercancellationresponse/cancelpending) { get; set; } | Mendapatkan atau mengatur flag cancel pending. Ya jika klien meminta server membatalkan semua transfer yang tertunda dan belum dibuat. Tidak jika klien meminta server hanya membatalkan transfer yang belum dibuat. |
+| [RecurringServerId](../../aspose.finance.ofx.intertransfer/abstractrecurringinterresponse/recurringserverid) { get; set; } | Mendapatkan atau mengatur ID yang diberikan server untuk model ini. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractRecurringInterResponse](../abstractrecurringinterresponse/)
-* ruang nama [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractRecurringInterResponse](../abstractrecurringinterresponse)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

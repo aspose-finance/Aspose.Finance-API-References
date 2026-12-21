@@ -1,7 +1,7 @@
 ---
-title: Class PresentmentListResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.BillerDelivery.PresentmentListResponse kelas. Kelas respons daftar tagihan.
+title: "PresentmentListResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas respons daftar tagihan."
 type: docs
 weight: 1700
 url: /id/net/aspose.finance.ofx.billerdelivery/presentmentlistresponse/
@@ -16,24 +16,24 @@ public class PresentmentListResponse
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [PresentmentListResponse](presentmentlistresponse/)() | Menginisialisasi instance baru dari`PresentmentListResponse` kelas. |
+| [PresentmentListResponse](presentmentlistresponse)() | Menginisialisasi sebuah instance baru dari kelas [`PresentmentListResponse`](../presentmentlistresponse). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BillPublisher](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/billpublisher/) { get; set; } | Mendapat atau menetapkan nama standar resmi penerbit tagihan. |
-| [EndDate](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/enddate/) { get; set; } | Mendapat atau menyetel tanggal untuk ditampilkan sebagai tanggal mulai untuk permintaan berikutnya. |
-| [PresentmentBillInfos](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/presentmentbillinfos/) { get; set; } | Mendapat atau menyetel koleksi dari[`PresentmentBillInfo`](../presentmentbillinfo/) . |
-| [PresentmentCounts](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/presentmentcounts/) { get; set; } | Mendapat atau menyetel[`PresentmentCounts`](./presentmentcounts/) . |
-| [StartDate](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/startdate/) { get; set; } | Mendapat atau menetapkan tanggal mulai pengembalian tagihan. |
-| [UserId](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/userid/) { get; set; } | Mendapat atau menetapkan pengguna yang data tagihannya dikembalikan. |
+| [BillPublisher](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/billpublisher) { get; set; } | Mendapatkan atau mengatur nama standar resmi penerbit tagihan. |
+| [EndDate](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/enddate) { get; set; } | Mendapatkan atau mengatur tanggal yang akan ditampilkan sebagai tanggal mulai untuk permintaan berikutnya. |
+| [PresentmentBillInfos](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/presentmentbillinfos) { get; set; } | Mendapatkan atau mengatur koleksi [`PresentmentBillInfo`](../presentmentbillinfo). |
+| [PresentmentCounts](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/presentmentcounts) { get; set; } | Mendapatkan atau mengatur [`PresentmentCounts`](./presentmentcounts). |
+| [StartDate](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/startdate) { get; set; } | Mendapatkan atau mengatur tanggal mulai dari tagihan yang dikembalikan. |
+| [UserId](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/userid) { get; set; } | Mendapatkan atau mengatur pengguna yang data tagihannya sedang dikembalikan. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

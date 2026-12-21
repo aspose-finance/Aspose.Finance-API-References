@@ -1,24 +1,24 @@
 ---
-title: InvestmentMailRequest.InvestmentAccountFrom
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentMailRequest Properti. Mendapat atau mengatur dariInvestmentAccount .
+title: "InvestmentAccountFrom"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur 'from' dari InvestmentAccountaspose.finance.ofx/investmentaccount."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.investment/investmentmailrequest/investmentaccountfrom/
 ---
 ## InvestmentMailRequest.InvestmentAccountFrom property
 
-Mendapat atau mengatur dari[`InvestmentAccount`](../../../aspose.finance.ofx/investmentaccount/) .
+Mendapatkan atau mengatur sumber dari [`InvestmentAccount`](../../../aspose.finance.ofx/investmentaccount).
 
 ```csharp
 public InvestmentAccount InvestmentAccountFrom { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InvestmentAccount](../../../aspose.finance.ofx/investmentaccount/)
-* class [InvestmentMailRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../investmentmailrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [InvestmentAccount](../../../aspose.finance.ofx/investmentaccount)
+* class [InvestmentMailRequest](../../investmentmailrequest)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentmailrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

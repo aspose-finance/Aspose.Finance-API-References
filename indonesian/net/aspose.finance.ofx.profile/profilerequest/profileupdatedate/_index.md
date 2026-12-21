@@ -1,23 +1,23 @@
 ---
-title: ProfileRequest.ProfileUpdateDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ProfileRequest Properti. Mendapatkan atau menyetel tanggal dan waktu klien terakhir menerima pembaruan profil.
+title: "ProfileUpdateDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal dan waktu terakhir klien menerima pembaruan profil."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.profile/profilerequest/profileupdatedate/
 ---
 ## ProfileRequest.ProfileUpdateDate property
 
-Mendapatkan atau menyetel tanggal dan waktu klien terakhir menerima pembaruan profil.
+Mendapatkan atau mengatur tanggal dan waktu terakhir klien menerima pembaruan profil.
 
 ```csharp
 public string ProfileUpdateDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ProfileRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../profilerequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [ProfileRequest](../../profilerequest)
+* namespace [Aspose.Finance.Ofx.Profile](../../profilerequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: Closing.BalanceClose
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Closing Properti. Mendapat atau menetapkan saldo laporan penutupan.
+title: "BalanceClose"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur saldo pernyataan penutupan."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.bank/closing/balanceclose/
 ---
 ## Closing.BalanceClose property
 
-Mendapat atau menetapkan saldo laporan penutupan.
+Mendapatkan atau mengatur saldo pernyataan penutupan.
 
 ```csharp
 public string BalanceClose { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Closing](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../closing/)
-* perakitan [Aspose.Finance](../../../)
+* class [Closing](../../closing)
+* namespace [Aspose.Finance.Ofx.Bank](../../closing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

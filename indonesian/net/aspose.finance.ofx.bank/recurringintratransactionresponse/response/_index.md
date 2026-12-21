@@ -1,24 +1,24 @@
 ---
-title: RecurringIntraTransactionResponse.Response
-second_title: Aspose.Finance untuk Referensi .NET API
-description: RecurringIntraTransactionResponse Properti. Mendapat atau menyetelRecurringIntraResponse atauRecurringIntraModResponse atauRecurringIntraCancellationResponse .
+title: "Response"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur RecurringIntraResponseaspose.finance.ofx.bank/recurringintraresponse atau RecurringIntraModResponseaspose.finance.ofx.bank/recurringintramodresponse atau RecurringIntraCancellationResponseaspose.finance.ofx.bank/recurringintracancellationresponse."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.bank/recurringintratransactionresponse/response/
 ---
 ## RecurringIntraTransactionResponse.Response property
 
-Mendapat atau menyetel[`RecurringIntraResponse`](../../recurringintraresponse/) atau[`RecurringIntraModResponse`](../../recurringintramodresponse/) atau[`RecurringIntraCancellationResponse`](../../recurringintracancellationresponse/) .
+Mendapatkan atau mengatur [`RecurringIntraResponse`](../../recurringintraresponse) atau [`RecurringIntraModResponse`](../../recurringintramodresponse) atau [`RecurringIntraCancellationResponse`](../../recurringintracancellationresponse).
 
 ```csharp
 public AbstractRecurringIntraResponse Response { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractRecurringIntraResponse](../../abstractrecurringintraresponse/)
-* class [RecurringIntraTransactionResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../recurringintratransactionresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [AbstractRecurringIntraResponse](../../abstractrecurringintraresponse)
+* class [RecurringIntraTransactionResponse](../../recurringintratransactionresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../recurringintratransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

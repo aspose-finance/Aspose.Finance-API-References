@@ -1,23 +1,23 @@
 ---
-title: RecurringPaymentModRequest.ReferenceServerId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: RecurringPaymentModRequest Properti. Mendapat atau menyetel ID yang diberikan oleh server ke pembayaran yang sedang diubah.
+title: "ReferenceServerId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur ID yang diberikan server kepada pembayaran yang sedang diubah."
 type: docs
 weight: 70
 url: /id/net/aspose.finance.ofx.billpay/recurringpaymentmodrequest/referenceserverid/
 ---
 ## RecurringPaymentModRequest.ReferenceServerId property
 
-Mendapat atau menyetel ID yang diberikan oleh server ke pembayaran yang sedang diubah.
+Mendapatkan atau mengatur ID yang diberikan server kepada pembayaran yang sedang diubah.
 
 ```csharp
 public string ReferenceServerId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [RecurringPaymentModRequest](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../recurringpaymentmodrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [RecurringPaymentModRequest](../../recurringpaymentmodrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymentmodrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

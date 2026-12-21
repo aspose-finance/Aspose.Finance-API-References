@@ -1,23 +1,23 @@
 ---
-title: InvestmentSell.Gain
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentSell Properti. Mendapat atau mengatur perolehan total.
+title: "Keuntungan"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur total keuntungan."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx.investment/investmentsell/gain/
 ---
 ## InvestmentSell.Gain property
 
-Mendapat atau mengatur perolehan total.
+Mendapatkan atau mengatur total keuntungan.
 
 ```csharp
 public string Gain { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InvestmentSell](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../investmentsell/)
-* perakitan [Aspose.Finance](../../../)
+* class [InvestmentSell](../../investmentsell)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentsell)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class BankTransactionList
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.BankTransactionList kelas. Laporan kelas pengumpulan data transaksi.
+title: "BankTransactionList"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas koleksi data transaksi pernyataan."
 type: docs
 weight: 820
 url: /id/net/aspose.finance.ofx/banktransactionlist/
 ---
 ## BankTransactionList class
 
-Laporan kelas pengumpulan data transaksi.
+Kelas koleksi data transaksi pernyataan.
 
 ```csharp
 public class BankTransactionList
@@ -16,21 +16,21 @@ public class BankTransactionList
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BankTransactionList](banktransactionlist/)() | Menginisialisasi instance baru dari`BankTransactionList` kelas. |
+| [BankTransactionList](banktransactionlist)() | Menginisialisasi instance baru dari kelas [`BankTransactionList`](../banktransactionlist). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [EndDate](../../aspose.finance.ofx/banktransactionlist/enddate/) { get; set; } | Mendapat atau menetapkan tanggal akhir untuk data transaksi. |
-| [StartDate](../../aspose.finance.ofx/banktransactionlist/startdate/) { get; set; } | Mendapat atau menetapkan tanggal mulai untuk data transaksi. |
-| [StatementTransactions](../../aspose.finance.ofx/banktransactionlist/statementtransactions/) { get; set; } | Mendapat atau menyetel koleksi dari[`StatementTransaction`](../statementtransaction/) . |
+| [EndDate](../../aspose.finance.ofx/banktransactionlist/enddate) { get; set; } | Mendapatkan atau mengatur tanggal akhir untuk data transaksi. |
+| [StartDate](../../aspose.finance.ofx/banktransactionlist/startdate) { get; set; } | Mendapatkan atau mengatur tanggal mulai untuk data transaksi. |
+| [StatementTransactions](../../aspose.finance.ofx/banktransactionlist/statementtransactions) { get; set; } | Mendapatkan atau mengatur koleksi [`StatementTransaction`](../statementtransaction). |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: PaymentInfo.DueDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PaymentInfo Properti. Mendapat atau menetapkan tanggal jatuh tempo pembayaran atau tanggal dimana pembayaran harus diterima oleh penerima pembayaran.
+title: "DueDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal jatuh tempo pembayaran atau tanggal di mana pembayaran harus diterima oleh penerima."
 type: docs
 weight: 60
 url: /id/net/aspose.finance.ofx.billpay/paymentinfo/duedate/
 ---
 ## PaymentInfo.DueDate property
 
-Mendapat atau menetapkan tanggal jatuh tempo pembayaran atau tanggal dimana pembayaran harus diterima oleh penerima pembayaran.
+Mendapatkan atau mengatur tanggal jatuh tempo pembayaran atau tanggal di mana pembayaran harus diterima oleh penerima.
 
 ```csharp
 public string DueDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PaymentInfo](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../paymentinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [PaymentInfo](../../paymentinfo)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: Class PayeeDeleteRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.BillPay.PayeeDeleteRequest kelas. Kelas permintaan penghapusan penerima pembayaran.
+title: "PayeeDeleteRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas permintaan penghapusan penerima pembayaran."
 type: docs
 weight: 950
 url: /id/net/aspose.finance.ofx.billpay/payeedeleterequest/
@@ -16,20 +16,20 @@ public class PayeeDeleteRequest : AbstractPayeeRequest
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [PayeeDeleteRequest](payeedeleterequest/)() | Menginisialisasi instance baru dari`PayeeDeleteRequest` kelas. |
+| [PayeeDeleteRequest](payeedeleterequest)() | Menginisialisasi instance baru dari kelas [`PayeeDeleteRequest`](../payeedeleterequest). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [PayeeListId](../../aspose.finance.ofx.billpay/payeedeleterequest/payeelistid/) { get; set; } | Mendapat atau menyetel ID catatan yang ditetapkan server untuk catatan penerima pembayaran ini. |
+| [PayeeListId](../../aspose.finance.ofx.billpay/payeedeleterequest/payeelistid) { get; set; } | Mendapatkan atau mengatur ID catatan yang diberikan server untuk catatan penerima ini. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractPayeeRequest](../abstractpayeerequest/)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractPayeeRequest](../abstractpayeerequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

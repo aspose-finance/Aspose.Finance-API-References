@@ -1,23 +1,23 @@
 ---
-title: InlineXbrlDocument.RefreshInlineXbrlObjects
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InlineXbrlDocument metode. Jika menambah memperbarui menghapus elemen Inline Xbrl di pohon DOM metode ini harus dipanggil untuk merefresh objek xbrl inline.
+title: "RefreshInlineXbrlObjects"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Jika menambah, memperbarui, atau menghapus elemen Inline Xbrl dalam pohon DOM, metode ini harus dipanggil untuk menyegarkan objek inline xbrl."
 type: docs
 weight: 260
 url: /id/net/aspose.finance.xbrl.inline/inlinexbrldocument/refreshinlinexbrlobjects/
 ---
 ## InlineXbrlDocument.RefreshInlineXbrlObjects method
 
-Jika menambah, memperbarui, menghapus elemen Inline Xbrl di pohon DOM, metode ini harus dipanggil untuk me-refresh objek xbrl inline.
+Jika menambahkan, memperbarui, atau menghapus elemen Inline Xbrl dalam pohon DOM, metode ini harus dipanggil untuk menyegarkan objek inline xbrl.
 
 ```csharp
 public void RefreshInlineXbrlObjects()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InlineXbrlDocument](../)
-* ruang nama [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* perakitan [Aspose.Finance](../../../)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

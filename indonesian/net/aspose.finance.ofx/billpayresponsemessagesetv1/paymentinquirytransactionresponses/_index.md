@@ -1,24 +1,24 @@
 ---
-title: BillPayResponseMessageSetV1.PaymentInquiryTransactionResponses
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BillPayResponseMessageSetV1 Properti. Mendapat atau menyetel koleksi dariPaymentInquiryTransactionResponse .
+title: "PaymentInquiryTransactionResponses"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi dari PaymentInquiryTransactionResponseaspose.finance.ofx.billpay/paymentinquirytransactionresponse."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx/billpayresponsemessagesetv1/paymentinquirytransactionresponses/
 ---
 ## BillPayResponseMessageSetV1.PaymentInquiryTransactionResponses property
 
-Mendapat atau menyetel koleksi dari[`PaymentInquiryTransactionResponse`](../../../aspose.finance.ofx.billpay/paymentinquirytransactionresponse/) .
+Mendapatkan atau mengatur koleksi dari [`PaymentInquiryTransactionResponse`](../../../aspose.finance.ofx.billpay/paymentinquirytransactionresponse).
 
 ```csharp
 public List<PaymentInquiryTransactionResponse> PaymentInquiryTransactionResponses { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PaymentInquiryTransactionResponse](../../../aspose.finance.ofx.billpay/paymentinquirytransactionresponse/)
-* class [BillPayResponseMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx](../../billpayresponsemessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [PaymentInquiryTransactionResponse](../../../aspose.finance.ofx.billpay/paymentinquirytransactionresponse)
+* class [BillPayResponseMessageSetV1](../../billpayresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../billpayresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

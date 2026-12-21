@@ -1,14 +1,14 @@
 ---
-title: Class HolderInfoType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.HolderInfoType kelas. Informasi pemegang rekening termasuk informasi pemegang utama dan sekunder.
+title: "HolderInfoType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Informasi pemegang akun mencakup informasi pemegang utama dan sekunder."
 type: docs
 weight: 2260
 url: /id/net/aspose.finance.ofx/holderinfotype/
 ---
 ## HolderInfoType class
 
-Informasi pemegang rekening, termasuk informasi pemegang utama dan sekunder.
+Informasi pemegang akun, mencakup informasi pemegang utama dan sekunder.
 
 ```csharp
 public class HolderInfoType
@@ -16,20 +16,20 @@ public class HolderInfoType
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [HolderInfoType](holderinfotype/)() | Menginisialisasi instance baru dari`HolderInfoType` kelas. |
+| [HolderInfoType](holderinfotype)() | Menginisialisasi instance baru dari kelas [`HolderInfoType`](../holderinfotype). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [PrimaryHolder](../../aspose.finance.ofx/holderinfotype/primaryholder/) { get; set; } | Mendapat atau menyetel yang utama dari[`AccountHolderType`](../accountholdertype/) . |
-| [SecondaryHolder](../../aspose.finance.ofx/holderinfotype/secondaryholder/) { get; set; } | Mendapat atau menyetel sekunder dari[`AccountHolderType`](../accountholdertype/) . |
+| [PrimaryHolder](../../aspose.finance.ofx/holderinfotype/primaryholder) { get; set; } | Mendapatkan atau mengatur nilai utama dari [`AccountHolderType`](../accountholdertype). |
+| [SecondaryHolder](../../aspose.finance.ofx/holderinfotype/secondaryholder) { get; set; } | Mendapatkan atau mengatur nilai sekunder dari [`AccountHolderType`](../accountholdertype). |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

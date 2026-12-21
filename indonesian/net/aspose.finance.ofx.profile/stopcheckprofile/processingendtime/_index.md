@@ -1,23 +1,23 @@
 ---
-title: StopCheckProfile.ProcessingEndTime
-second_title: Aspose.Finance untuk Referensi .NET API
-description: StopCheckProfile Properti. Mendapat atau menyetel waktu hari pemrosesan hari itu berakhir.
+title: "ProcessingEndTime"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur waktu hari ketika pemrosesan hari berakhir."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx.profile/stopcheckprofile/processingendtime/
 ---
 ## StopCheckProfile.ProcessingEndTime property
 
-Mendapat atau menyetel waktu hari pemrosesan hari itu berakhir.
+Mendapatkan atau mengatur waktu pada hari tersebut ketika pemrosesan berakhir.
 
 ```csharp
 public string ProcessingEndTime { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [StopCheckProfile](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../stopcheckprofile/)
-* perakitan [Aspose.Finance](../../../)
+* class [StopCheckProfile](../../stopcheckprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../stopcheckprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

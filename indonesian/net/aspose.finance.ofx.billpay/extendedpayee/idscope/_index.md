@@ -1,24 +1,24 @@
 ---
-title: ExtendedPayee.IdScope
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ExtendedPayee Properti. Mendapat atau menyetel cakupan ID penerima pembayaran.
+title: "IdScope"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur ruang lingkup ID payee."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.billpay/extendedpayee/idscope/
 ---
 ## ExtendedPayee.IdScope property
 
-Mendapat atau menyetel cakupan ID penerima pembayaran.
+Mendapatkan atau mengatur ruang lingkup ID payee.
 
 ```csharp
 public IdScopeEnum IdScope { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [IdScopeEnum](../../idscopeenum/)
-* class [ExtendedPayee](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../extendedpayee/)
-* perakitan [Aspose.Finance](../../../)
+* enum [IdScopeEnum](../../idscopeenum)
+* class [ExtendedPayee](../../extendedpayee)
+* namespace [Aspose.Finance.Ofx.BillPay](../../extendedpayee)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

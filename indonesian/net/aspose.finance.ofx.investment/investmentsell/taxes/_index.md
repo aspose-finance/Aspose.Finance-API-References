@@ -1,23 +1,23 @@
 ---
-title: InvestmentSell.Taxes
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentSell Properti. Mendapat atau menetapkan pajak atas perdagangan.
+title: "Taxes"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur pajak pada perdagangan."
 type: docs
 weight: 160
 url: /id/net/aspose.finance.ofx.investment/investmentsell/taxes/
 ---
 ## InvestmentSell.Taxes property
 
-Mendapat atau menetapkan pajak atas perdagangan.
+Mendapatkan atau mengatur pajak pada perdagangan.
 
 ```csharp
 public string Taxes { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InvestmentSell](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../investmentsell/)
-* perakitan [Aspose.Finance](../../../)
+* class [InvestmentSell](../../investmentsell)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentsell)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: Comment.NodeName
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Comment Properti. Mendapat nama simpul dari komentar.
+title: "NodeName"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan nama node dari komentar."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.xbrl.dom/comment/nodename/
 ---
 ## Comment.NodeName property
 
-Mendapat nama simpul dari komentar.
+Mendapatkan nama node dari komentar.
 
 ```csharp
 public override string NodeName { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Comment](../)
-* ruang nama [Aspose.Finance.Xbrl.Dom](../../comment/)
-* perakitan [Aspose.Finance](../../../)
+* class [Comment](../../comment)
+* namespace [Aspose.Finance.Xbrl.Dom](../../comment)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

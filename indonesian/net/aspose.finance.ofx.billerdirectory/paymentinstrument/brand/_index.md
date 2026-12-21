@@ -1,23 +1,23 @@
 ---
-title: PaymentInstrument.Brand
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PaymentInstrument Properti. Mendapat atau menetapkan merek yang diterima untuk jenis pembayaran tertentu.
+title: "Brand"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur merek yang diterima untuk tipe pembayaran yang diberikan."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.billerdirectory/paymentinstrument/brand/
 ---
 ## PaymentInstrument.Brand property
 
-Mendapat atau menetapkan merek yang diterima untuk jenis pembayaran tertentu.
+Mendapatkan atau mengatur merek yang diterima untuk tipe pembayaran yang diberikan.
 
 ```csharp
 public string Brand { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PaymentInstrument](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDirectory](../../paymentinstrument/)
-* perakitan [Aspose.Finance](../../../)
+* class [PaymentInstrument](../../paymentinstrument)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../paymentinstrument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

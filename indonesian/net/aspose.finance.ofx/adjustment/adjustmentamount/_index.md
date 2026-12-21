@@ -1,23 +1,23 @@
 ---
-title: Adjustment.AdjustmentAmount
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Adjustment Properti. Mendapat atau menetapkan jumlah penyesuaian.
+title: "AdjustmentAmount"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur jumlah penyesuaian."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx/adjustment/adjustmentamount/
 ---
 ## Adjustment.AdjustmentAmount property
 
-Mendapat atau menetapkan jumlah penyesuaian.
+Mendapatkan atau mengatur jumlah penyesuaian.
 
 ```csharp
 public string AdjustmentAmount { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Adjustment](../)
-* ruang nama [Aspose.Finance.Ofx](../../adjustment/)
-* perakitan [Aspose.Finance](../../../)
+* class [Adjustment](../../adjustment)
+* namespace [Aspose.Finance.Ofx](../../adjustment)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

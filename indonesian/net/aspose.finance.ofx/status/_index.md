@@ -1,7 +1,7 @@
 ---
-title: Class Status
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Status kelas. Kelas pelaporan kesalahan.
+title: "Status"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas pelaporan kesalahan."
 type: docs
 weight: 5740
 url: /id/net/aspose.finance.ofx/status/
@@ -16,21 +16,21 @@ public class Status
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Status](status/)() | Menginisialisasi instance baru dari`Status` kelas. |
+| [Status](status)() | Menginisialisasi instance baru dari kelas [`Status`](../status). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Code](../../aspose.finance.ofx/status/code/) { get; set; } | Mendapat atau menyetel kode kesalahan. |
-| [Message](../../aspose.finance.ofx/status/message/) { get; set; } | Mendapat atau menyetel penjelasan tekstual dari FI. |
-| [Severity](../../aspose.finance.ofx/status/severity/) { get; set; } | Mendapat atau menyetel tingkat keparahan kesalahan. |
+| [Code](../../aspose.finance.ofx/status/code) { get; set; } | Mendapatkan atau mengatur kode kesalahan. |
+| [Message](../../aspose.finance.ofx/status/message) { get; set; } | Mendapatkan atau mengatur penjelasan tekstual dari FI. |
+| [Severity](../../aspose.finance.ofx/status/severity) { get; set; } | Mendapatkan atau mengatur tingkat keparahan kesalahan. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

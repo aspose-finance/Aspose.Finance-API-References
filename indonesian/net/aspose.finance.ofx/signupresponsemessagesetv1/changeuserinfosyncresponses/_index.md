@@ -1,24 +1,24 @@
 ---
-title: SignupResponseMessageSetV1.ChangeUserInfoSyncResponses
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SignupResponseMessageSetV1 Properti. Mendapat atau menyetel koleksi dariChangeUserInfoSyncResponse .
+title: "ChangeUserInfoSyncResponses"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi ChangeUserInfoSyncResponseaspose.finance.ofx.signup/changeuserinfosyncresponse."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx/signupresponsemessagesetv1/changeuserinfosyncresponses/
 ---
 ## SignupResponseMessageSetV1.ChangeUserInfoSyncResponses property
 
-Mendapat atau menyetel koleksi dari[`ChangeUserInfoSyncResponse`](../../../aspose.finance.ofx.signup/changeuserinfosyncresponse/) .
+Mendapatkan atau mengatur koleksi [`ChangeUserInfoSyncResponse`](../../../aspose.finance.ofx.signup/changeuserinfosyncresponse).
 
 ```csharp
 public List<ChangeUserInfoSyncResponse> ChangeUserInfoSyncResponses { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ChangeUserInfoSyncResponse](../../../aspose.finance.ofx.signup/changeuserinfosyncresponse/)
-* class [SignupResponseMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx](../../signupresponsemessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [ChangeUserInfoSyncResponse](../../../aspose.finance.ofx.signup/changeuserinfosyncresponse)
+* class [SignupResponseMessageSetV1](../../signupresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../signupresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

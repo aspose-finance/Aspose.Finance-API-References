@@ -1,23 +1,23 @@
 ---
-title: PrincipalBalanceType.PrincipalLoanToDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PrincipalBalanceType Properti. Mendapat atau menetapkan total pokok pinjaman yang dibayarkan hingga saat ini.
+title: "PrincipalLoanToDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur total pokok yang telah dibayar hingga saat ini."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx/principalbalancetype/principalloantodate/
 ---
 ## PrincipalBalanceType.PrincipalLoanToDate property
 
-Mendapat atau menetapkan total pokok pinjaman yang dibayarkan hingga saat ini.
+Mendapatkan atau mengatur total pokok yang telah dibayar hingga saat ini.
 
 ```csharp
 public string PrincipalLoanToDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PrincipalBalanceType](../)
-* ruang nama [Aspose.Finance.Ofx](../../principalbalancetype/)
-* perakitan [Aspose.Finance](../../../)
+* class [PrincipalBalanceType](../../principalbalancetype)
+* namespace [Aspose.Finance.Ofx](../../principalbalancetype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

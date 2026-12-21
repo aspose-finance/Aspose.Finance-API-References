@@ -1,23 +1,23 @@
 ---
-title: PaymentMailSyncRequest.IncludeImages
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PaymentMailSyncRequest Properti. Benar jika klien menerima email dengan gambar di badan pesan. Salah jika klien tidak menerima email dengan gambar di badan pesan.
+title: "IncludeImages"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Benar jika klien menerima email dengan gambar dalam isi pesan. Salah jika klien tidak menerima email dengan gambar dalam isi pesan."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.billpay/paymentmailsyncrequest/includeimages/
 ---
 ## PaymentMailSyncRequest.IncludeImages property
 
-Benar jika klien menerima email dengan gambar di badan pesan. Salah jika klien tidak menerima email dengan gambar di badan pesan.
+Benar jika klien menerima email dengan gambar dalam isi pesan. Salah jika klien tidak menerima email dengan gambar dalam isi pesan.
 
 ```csharp
 public bool IncludeImages { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PaymentMailSyncRequest](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../paymentmailsyncrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [PaymentMailSyncRequest](../../paymentmailsyncrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentmailsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

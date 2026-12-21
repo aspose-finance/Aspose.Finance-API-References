@@ -1,14 +1,14 @@
 ---
-title: Class SignupMessageSet
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Profile.SignupMessageSet kelas. Kumpulan pesan pendaftaran.
+title: "SignupMessageSet"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Set pesan pendaftaran."
 type: docs
 weight: 4820
 url: /id/net/aspose.finance.ofx.profile/signupmessageset/
 ---
 ## SignupMessageSet class
 
-Kumpulan pesan pendaftaran.
+Set pesan pendaftaran.
 
 ```csharp
 public class SignupMessageSet : AbstractMessageSet
@@ -16,20 +16,20 @@ public class SignupMessageSet : AbstractMessageSet
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [SignupMessageSet](signupmessageset/)() | Menginisialisasi instance baru dari`SignupMessageSet` kelas. |
+| [SignupMessageSet](signupmessageset)() | Menginisialisasi instance baru dari kelas [`SignupMessageSet`](../signupmessageset). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [SignupMessageSetV1](../../aspose.finance.ofx.profile/signupmessageset/signupmessagesetv1/) { get; set; } | Mendapat atau menyetel[`SignupMessageSetV1`](./signupmessagesetv1/) . |
+| [SignupMessageSetV1](../../aspose.finance.ofx.profile/signupmessageset/signupmessagesetv1) { get; set; } | Mendapatkan atau mengatur [`SignupMessageSetV1`](./signupmessagesetv1). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractMessageSet](../abstractmessageset/)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractMessageSet](../abstractmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,29 +1,29 @@
 ---
-title: CharacterData.ReplaceData
-second_title: Aspose.Finance untuk Referensi .NET API
-description: CharacterData metode. Mengganti karakter yang dimulai dari offset yang ditentukan dengan string yang ditentukan.
+title: "ReplaceData"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mengganti karakter yang dimulai pada offset yang ditentukan dengan string yang ditentukan."
 type: docs
 weight: 60
 url: /id/net/aspose.finance.xbrl.dom/characterdata/replacedata/
 ---
 ## CharacterData.ReplaceData method
 
-Mengganti karakter yang dimulai dari offset yang ditentukan dengan string yang ditentukan.
+Mengganti karakter yang dimulai pada offset yang ditentukan dengan string yang ditentukan.
 
 ```csharp
 public virtual void ReplaceData(int offset, int count, string data)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | offset | Int32 | Offset. |
-| count | Int32 | Hitungan. |
+| count | Int32 | Jumlah. |
 | data | String | Data konten. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [CharacterData](../)
-* ruang nama [Aspose.Finance.Xbrl.Dom](../../characterdata/)
-* perakitan [Aspose.Finance](../../../)
+* class [CharacterData](../../characterdata)
+* namespace [Aspose.Finance.Xbrl.Dom](../../characterdata)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

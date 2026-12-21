@@ -1,23 +1,23 @@
 ---
-title: FinancialInstitution.FinancialInstitutionId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: FinancialInstitution Properti. Mendapatkan atau menetapkan ID Lembaga Keuangan unik dalam Organisasi
+title: "FinancialInstitutionId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur Financial Institution ID yang unik dalam Organization."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.signon/financialinstitution/financialinstitutionid/
 ---
 ## FinancialInstitution.FinancialInstitutionId property
 
-Mendapatkan atau menetapkan ID Lembaga Keuangan (unik dalam Organisasi)
+Mendapatkan atau mengatur Financial Institution ID (unik dalam Organization)
 
 ```csharp
 public string FinancialInstitutionId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [FinancialInstitution](../)
-* ruang nama [Aspose.Finance.Ofx.Signon](../../financialinstitution/)
-* perakitan [Aspose.Finance](../../../)
+* class [FinancialInstitution](../../financialinstitution)
+* namespace [Aspose.Finance.Ofx.Signon](../../financialinstitution)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

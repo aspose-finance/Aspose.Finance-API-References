@@ -1,24 +1,24 @@
 ---
-title: SignonRequest.Language
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SignonRequest Properti. Mendapat atau menyetel bahasa yang diminta untuk respons teks.
+title: "Language"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur bahasa yang diminta untuk respons teks."
 type: docs
 weight: 120
 url: /id/net/aspose.finance.ofx.signon/signonrequest/language/
 ---
 ## SignonRequest.Language property
 
-Mendapat atau menyetel bahasa yang diminta untuk respons teks.
+Mendapatkan atau mengatur bahasa yang diminta untuk respons teks.
 
 ```csharp
 public LanguageEnum Language { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [LanguageEnum](../../../aspose.finance.ofx/languageenum/)
-* class [SignonRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Signon](../../signonrequest/)
-* perakitan [Aspose.Finance](../../../)
+* enum [LanguageEnum](../../../aspose.finance.ofx/languageenum)
+* class [SignonRequest](../../signonrequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../signonrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

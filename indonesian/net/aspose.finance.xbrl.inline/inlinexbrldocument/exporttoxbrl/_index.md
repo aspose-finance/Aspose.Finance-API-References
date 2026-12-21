@@ -1,7 +1,7 @@
 ---
-title: InlineXbrlDocument.ExportToXbrl
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InlineXbrlDocument metode. Ekspor ke file xbrl.
+title: "ExportToXbrl"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Ekspor ke file xbrl."
 type: docs
 weight: 160
 url: /id/net/aspose.finance.xbrl.inline/inlinexbrldocument/exporttoxbrl/
@@ -14,15 +14,15 @@ Ekspor ke file xbrl.
 public void ExportToXbrl(string fileName)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | fileName | String | Nama file dokumen xbrl. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [InlineXbrlDocument](../)
-* ruang nama [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* perakitan [Aspose.Finance](../../../)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
@@ -34,15 +34,15 @@ Ekspor ke aliran xbrl.
 public void ExportToXbrl(Stream stream)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | fileName | Stream | Aliran file dokumen xbrl. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [InlineXbrlDocument](../)
-* ruang nama [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* perakitan [Aspose.Finance](../../../)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
@@ -54,15 +54,15 @@ Ekspor ke objek XbrlDocument.
 public XbrlDocument ExportToXbrl()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
 Objek XbrlDocument.
 
-### Lihat juga
+### Lihat Juga
 
-* class [XbrlDocument](../../../aspose.finance.xbrl/xbrldocument/)
-* class [InlineXbrlDocument](../)
-* ruang nama [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* perakitan [Aspose.Finance](../../../)
+* class [XbrlDocument](../../../aspose.finance.xbrl/xbrldocument)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

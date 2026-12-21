@@ -1,23 +1,23 @@
 ---
-title: EnrollResponse.TemporaryPassword
-second_title: Aspose.Finance untuk Referensi .NET API
-description: EnrollResponse Properti. Mendapat atau menyetel kata sandi sementara.
+title: "TemporaryPassword"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur kata sandi sementara."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.signup/enrollresponse/temporarypassword/
 ---
 ## EnrollResponse.TemporaryPassword property
 
-Mendapat atau menyetel kata sandi sementara.
+Mendapatkan atau mengatur kata sandi sementara.
 
 ```csharp
 public string TemporaryPassword { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [EnrollResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Signup](../../enrollresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [EnrollResponse](../../enrollresponse)
+* namespace [Aspose.Finance.Ofx.Signup](../../enrollresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

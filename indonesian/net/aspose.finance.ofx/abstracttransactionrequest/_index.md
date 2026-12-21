@@ -1,14 +1,14 @@
 ---
-title: Class AbstractTransactionRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.AbstractTransactionRequest kelas. Kelas dasar abstrak untuk kelas terkait permintaan transaksi.
+title: "AbstractTransactionRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas dasar abstrak untuk semua kelas yang terkait dengan permintaan transaksi."
 type: docs
 weight: 130
 url: /id/net/aspose.finance.ofx/abstracttransactionrequest/
 ---
 ## AbstractTransactionRequest class
 
-Kelas dasar abstrak untuk kelas terkait permintaan transaksi.
+Kelas dasar abstrak untuk semua kelas yang terkait dengan permintaan transaksi.
 
 ```csharp
 public class AbstractTransactionRequest : AbstractRequest
@@ -16,16 +16,16 @@ public class AbstractTransactionRequest : AbstractRequest
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie/) { get; set; } | Mendapat atau menyetel data yang akan di-echo dalam respons transaksi |
-| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber/) { get; set; } | Mendapat atau menetapkan nomor otorisasi transaksi. |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid/) { get; set; } | Mendapat atau menyetel ID unik global yang ditetapkan klien untuk transaksi ini |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | Mendapatkan atau mengatur data yang akan diulang dalam respons transaksi |
+| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | Mendapatkan atau mengatur nomor otorisasi transaksi. |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | Mendapatkan atau mengatur ID unik global yang ditetapkan klien untuk transaksi ini |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractRequest](../abstractrequest/)
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractRequest](../abstractrequest)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: StopCheckNumber.CheckNumber
-second_title: Aspose.Finance untuk Referensi .NET API
-description: StopCheckNumber Properti. Mendapat atau mengatur nomor cek.
+title: "CheckNumber"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nomor cek."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.bank/stopchecknumber/checknumber/
 ---
 ## StopCheckNumber.CheckNumber property
 
-Mendapat atau mengatur nomor cek.
+Mendapatkan atau mengatur nomor cek.
 
 ```csharp
 public string CheckNumber { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [StopCheckNumber](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../stopchecknumber/)
-* perakitan [Aspose.Finance](../../../)
+* class [StopCheckNumber](../../stopchecknumber)
+* namespace [Aspose.Finance.Ofx.Bank](../../stopchecknumber)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

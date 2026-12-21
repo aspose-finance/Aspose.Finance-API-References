@@ -1,23 +1,23 @@
 ---
-title: PresentmentNameAddress.EveningPhone
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentmentNameAddress Properti. Mendapat atau menyetel nomor telepon malam pelanggan.
+title: "TeleponMalam"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nomor telepon malam pelanggan."
 type: docs
 weight: 90
 url: /id/net/aspose.finance.ofx/presentmentnameaddress/eveningphone/
 ---
 ## PresentmentNameAddress.EveningPhone property
 
-Mendapat atau menyetel nomor telepon malam pelanggan.
+Mendapatkan atau mengatur nomor telepon malam hari pelanggan.
 
 ```csharp
 public string EveningPhone { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PresentmentNameAddress](../)
-* ruang nama [Aspose.Finance.Ofx](../../presentmentnameaddress/)
-* perakitan [Aspose.Finance](../../../)
+* class [PresentmentNameAddress](../../presentmentnameaddress)
+* namespace [Aspose.Finance.Ofx](../../presentmentnameaddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

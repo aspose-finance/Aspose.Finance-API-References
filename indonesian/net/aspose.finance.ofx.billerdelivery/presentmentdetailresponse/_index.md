@@ -1,7 +1,7 @@
 ---
-title: Class PresentmentDetailResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.BillerDelivery.PresentmentDetailResponse kelas. Kelas respons detail tagihan.
+title: "PresentmentDetailResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas respons detail tagihan."
 type: docs
 weight: 1640
 url: /id/net/aspose.finance.ofx.billerdelivery/presentmentdetailresponse/
@@ -16,19 +16,19 @@ public class PresentmentDetailResponse
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [PresentmentDetailResponse](presentmentdetailresponse/)() | Menginisialisasi instance baru dari`PresentmentDetailResponse` kelas. |
+| [PresentmentDetailResponse](presentmentdetailresponse)() | Menginisialisasi sebuah instance baru dari kelas [`PresentmentDetailResponse`](../presentmentdetailresponse). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [PresentmentDetails](../../aspose.finance.ofx.billerdelivery/presentmentdetailresponse/presentmentdetails/) { get; set; } | Mendapat atau menyetel koleksi dari[`PresentmentDetail`](../presentmentdetail/) . |
+| [PresentmentDetails](../../aspose.finance.ofx.billerdelivery/presentmentdetailresponse/presentmentdetails) { get; set; } | Mendapatkan atau mengatur koleksi [`PresentmentDetail`](../presentmentdetail). |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

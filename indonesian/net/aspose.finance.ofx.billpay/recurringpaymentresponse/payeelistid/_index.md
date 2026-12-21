@@ -1,23 +1,23 @@
 ---
-title: RecurringPaymentResponse.PayeeListId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: RecurringPaymentResponse Properti. Mendapat atau menyetel ID catatan yang ditetapkan server untuk catatan penerima pembayaran ini.
+title: "PayeeListId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur ID catatan yang diberikan server untuk catatan penerima ini."
 type: docs
 weight: 60
 url: /id/net/aspose.finance.ofx.billpay/recurringpaymentresponse/payeelistid/
 ---
 ## RecurringPaymentResponse.PayeeListId property
 
-Mendapat atau menyetel ID catatan yang ditetapkan server untuk catatan penerima pembayaran ini.
+Mendapatkan atau mengatur ID catatan yang diberikan server untuk catatan penerima ini.
 
 ```csharp
 public string PayeeListId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [RecurringPaymentResponse](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../recurringpaymentresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [RecurringPaymentResponse](../../recurringpaymentresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymentresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class WireTransactionRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.WireTransfer.WireTransactionRequest kelas. Kelas permintaan transaksi transfer kawat.
+title: "WireTransactionRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas permintaan transaksi transfer wire."
 type: docs
 weight: 6450
 url: /id/net/aspose.finance.ofx.wiretransfer/wiretransactionrequest/
 ---
 ## WireTransactionRequest class
 
-Kelas permintaan transaksi transfer kawat.
+Kelas permintaan transaksi transfer wire.
 
 ```csharp
 public class WireTransactionRequest : AbstractTransactionRequest
@@ -16,24 +16,24 @@ public class WireTransactionRequest : AbstractTransactionRequest
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [WireTransactionRequest](wiretransactionrequest/)() | Menginisialisasi instance baru dari`WireTransactionRequest` kelas. |
+| [WireTransactionRequest](wiretransactionrequest)() | Menginisialisasi instance baru dari kelas [`WireTransactionRequest`](../wiretransactionrequest). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie/) { get; set; } | Mendapat atau menyetel data yang akan di-echo dalam respons transaksi |
-| [OfxExtension](../../aspose.finance.ofx.wiretransfer/wiretransactionrequest/ofxextension/) { get; set; } | Mendapat atau menyetel[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [Request](../../aspose.finance.ofx.wiretransfer/wiretransactionrequest/request/) { get; set; } | Mendapat atau menyetel[`WireRequest`](../wirerequest/) atau[`WireCancellationRequest`](../wirecancellationrequest/) . |
-| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber/) { get; set; } | Mendapat atau menetapkan nomor otorisasi transaksi. |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid/) { get; set; } | Mendapat atau menyetel ID unik global yang ditetapkan klien untuk transaksi ini |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | Mendapatkan atau mengatur data yang akan diulang dalam respons transaksi |
+| [OfxExtension](../../aspose.finance.ofx.wiretransfer/wiretransactionrequest/ofxextension) { get; set; } | Mendapatkan atau mengatur [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [Request](../../aspose.finance.ofx.wiretransfer/wiretransactionrequest/request) { get; set; } | Mendapatkan atau mengatur [`WireRequest`](../wirerequest) atau [`WireCancellationRequest`](../wirecancellationrequest). |
+| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | Mendapatkan atau mengatur nomor otorisasi transaksi. |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | Mendapatkan atau mengatur ID unik global yang ditetapkan klien untuk transaksi ini |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest/)
-* ruang nama [Aspose.Finance.Ofx.WireTransfer](../../aspose.finance.ofx.wiretransfer/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../aspose.finance.ofx.wiretransfer)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

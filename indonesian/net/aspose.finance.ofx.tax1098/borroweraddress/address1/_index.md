@@ -1,23 +1,23 @@
 ---
-title: BorrowerAddress.Address1
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BorrowerAddress Properti. Mendapat atau menetapkan alamat peminjam baris 1.
+title: "Address1"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur baris alamat peminjam 1."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.tax1098/borroweraddress/address1/
 ---
 ## BorrowerAddress.Address1 property
 
-Mendapat atau menetapkan alamat peminjam, baris 1.
+Mendapatkan atau mengatur alamat peminjam, baris 1.
 
 ```csharp
 public string Address1 { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [BorrowerAddress](../)
-* ruang nama [Aspose.Finance.Ofx.Tax1098](../../borroweraddress/)
-* perakitan [Aspose.Finance](../../../)
+* class [BorrowerAddress](../../borroweraddress)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../borroweraddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

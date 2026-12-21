@@ -1,23 +1,23 @@
 ---
-title: InvestmentBuy.LoanInterest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentBuy Properti. Mendapat atau mengatur berapa banyak pembayaran pinjaman adalah bunga. Hanya untuk 401k akun.
+title: "LoanInterest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur berapa banyak dari pembayaran kembali pinjaman yang merupakan bunga. Hanya untuk akun 401k."
 type: docs
 weight: 80
 url: /id/net/aspose.finance.ofx.investment/investmentbuy/loaninterest/
 ---
 ## InvestmentBuy.LoanInterest property
 
-Mendapat atau mengatur berapa banyak pembayaran pinjaman adalah bunga. Hanya untuk 401(k) akun.
+Mendapatkan atau mengatur berapa banyak pembayaran kembali pinjaman yang merupakan bunga. Hanya untuk akun 401(k).
 
 ```csharp
 public string LoanInterest { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InvestmentBuy](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../investmentbuy/)
-* perakitan [Aspose.Finance](../../../)
+* class [InvestmentBuy](../../investmentbuy)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentbuy)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

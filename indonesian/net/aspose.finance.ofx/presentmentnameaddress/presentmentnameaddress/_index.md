@@ -1,23 +1,23 @@
 ---
-title: PresentmentNameAddress.PresentmentNameAddress
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentmentNameAddress konstruktor. Menginisialisasi instance baru dariPresentmentNameAddress kelas.
+title: "PresentmentNameAddress"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas PresentmentNameAddressaspose.finance.ofx/presentmentnameaddress."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx/presentmentnameaddress/presentmentnameaddress/
 ---
 ## PresentmentNameAddress constructor
 
-Menginisialisasi instance baru dari[`PresentmentNameAddress`](../) kelas.
+Menginisialisasi instance baru dari kelas [`PresentmentNameAddress`](../../presentmentnameaddress).
 
 ```csharp
 public PresentmentNameAddress()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PresentmentNameAddress](../)
-* ruang nama [Aspose.Finance.Ofx](../../presentmentnameaddress/)
-* perakitan [Aspose.Finance](../../../)
+* class [PresentmentNameAddress](../../presentmentnameaddress)
+* namespace [Aspose.Finance.Ofx](../../presentmentnameaddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

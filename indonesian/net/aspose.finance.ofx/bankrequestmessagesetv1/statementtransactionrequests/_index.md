@@ -1,24 +1,24 @@
 ---
-title: BankRequestMessageSetV1.StatementTransactionRequests
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BankRequestMessageSetV1 Properti. Mendapat atau menyetel koleksi dariStatementTransactionRequest .
+title: "StatementTransactionRequests"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi StatementTransactionRequestaspose.finance.ofx.bank/statementtransactionrequest."
 type: docs
 weight: 90
 url: /id/net/aspose.finance.ofx/bankrequestmessagesetv1/statementtransactionrequests/
 ---
 ## BankRequestMessageSetV1.StatementTransactionRequests property
 
-Mendapat atau menyetel koleksi dari[`StatementTransactionRequest`](../../../aspose.finance.ofx.bank/statementtransactionrequest/) .
+Mendapatkan atau mengatur koleksi [`StatementTransactionRequest`](../../../aspose.finance.ofx.bank/statementtransactionrequest).
 
 ```csharp
 public List<StatementTransactionRequest> StatementTransactionRequests { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [StatementTransactionRequest](../../../aspose.finance.ofx.bank/statementtransactionrequest/)
-* class [BankRequestMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx](../../bankrequestmessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [StatementTransactionRequest](../../../aspose.finance.ofx.bank/statementtransactionrequest)
+* class [BankRequestMessageSetV1](../../bankrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../bankrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

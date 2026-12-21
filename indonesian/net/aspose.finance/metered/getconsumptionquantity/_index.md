@@ -1,27 +1,27 @@
 ---
-title: Metered.GetConsumptionQuantity
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Metered metode. Mendapat ukuran file konsumsi
+title: "GetConsumptionQuantity"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan ukuran file konsumsi"
 type: docs
 weight: 40
 url: /id/net/aspose.finance/metered/getconsumptionquantity/
 ---
 ## Metered.GetConsumptionQuantity method
 
-Mendapat ukuran file konsumsi
+Mendapatkan ukuran file konsumsi
 
 ```csharp
 public static decimal GetConsumptionQuantity()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-kuantitas konsumsi
+jumlah konsumsi
 
-### Lihat juga
+### Lihat Juga
 
-* class [Metered](../)
-* ruang nama [Aspose.Finance](../../metered/)
-* perakitan [Aspose.Finance](../../../)
+* class [Metered](../../metered)
+* namespace [Aspose.Finance](../../metered)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

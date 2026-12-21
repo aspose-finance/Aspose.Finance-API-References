@@ -1,23 +1,23 @@
 ---
-title: SecurityRequest.Ticker
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SecurityRequest Properti. Mendapat atau menyetel simbol ticker.
+title: "Ticker"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur simbol ticker."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.securitieslist/securityrequest/ticker/
 ---
 ## SecurityRequest.Ticker property
 
-Mendapat atau menyetel simbol ticker.
+Mendapatkan atau mengatur simbol ticker.
 
 ```csharp
 public string Ticker { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [SecurityRequest](../)
-* ruang nama [Aspose.Finance.Ofx.SecuritiesList](../../securityrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [SecurityRequest](../../securityrequest)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../securityrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

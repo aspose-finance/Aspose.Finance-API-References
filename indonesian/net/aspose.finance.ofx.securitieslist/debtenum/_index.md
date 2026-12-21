@@ -1,14 +1,14 @@
 ---
-title: Enum DebtEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.SecuritiesList.DebtEnum enum. Enum jenis hutang.
+title: "DebtEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum tipe utang."
 type: docs
 weight: 5060
 url: /id/net/aspose.finance.ofx.securitieslist/debtenum/
 ---
 ## DebtEnum enumeration
 
-Enum jenis hutang.
+Enum tipe utang.
 
 ```csharp
 public enum DebtEnum
@@ -16,14 +16,14 @@ public enum DebtEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| COUPON | `0` | Kupon |
-| ZERO | `1` | Nol kupon |
+| COUPON | `0` | Coupon |
+| ZERO | `1` | Zero coupon |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

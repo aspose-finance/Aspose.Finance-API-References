@@ -1,23 +1,23 @@
 ---
-title: FIDirectDepositInfo.FIRoutingNumber
-second_title: Aspose.Finance untuk Referensi .NET API
-description: FIDirectDepositInfo Properti. Mendapat atau menetapkan nomor perutean.
+title: "FIRoutingNumber"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nomor routing."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx.tax1099/fidirectdepositinfo/firoutingnumber/
 ---
 ## FIDirectDepositInfo.FIRoutingNumber property
 
-Mendapat atau menetapkan nomor perutean.
+Mendapatkan atau mengatur nomor routing.
 
 ```csharp
 public string FIRoutingNumber { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [FIDirectDepositInfo](../)
-* ruang nama [Aspose.Finance.Ofx.Tax1099](../../fidirectdepositinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [FIDirectDepositInfo](../../fidirectdepositinfo)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../fidirectdepositinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

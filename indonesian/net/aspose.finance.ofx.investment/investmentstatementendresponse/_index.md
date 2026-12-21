@@ -1,14 +1,14 @@
 ---
-title: Class InvestmentStatementEndResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Investment.InvestmentStatementEndResponse kelas. Kelas respons pernyataan penutup.
+title: "InvestmentStatementEndResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas respons pernyataan penutupan."
 type: docs
 weight: 3090
 url: /id/net/aspose.finance.ofx.investment/investmentstatementendresponse/
 ---
 ## InvestmentStatementEndResponse class
 
-Kelas respons pernyataan penutup.
+Kelas respons pernyataan penutupan.
 
 ```csharp
 public class InvestmentStatementEndResponse
@@ -16,21 +16,21 @@ public class InvestmentStatementEndResponse
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [InvestmentStatementEndResponse](investmentstatementendresponse/)() | Menginisialisasi instance baru dari`InvestmentStatementEndResponse` kelas. |
+| [InvestmentStatementEndResponse](investmentstatementendresponse)() | Menginisialisasi sebuah instance baru dari kelas [`InvestmentStatementEndResponse`](../investmentstatementendresponse). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Currency](../../aspose.finance.ofx.investment/investmentstatementendresponse/currency/) { get; set; } | Mendapat atau menyetel mata uang default yang digunakan untuk menutup informasi. |
-| [InvestmentAccountFrom](../../aspose.finance.ofx.investment/investmentstatementendresponse/investmentaccountfrom/) { get; set; } | Mendapat atau mengatur dari[`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount/) . |
-| [InvestmentClosings](../../aspose.finance.ofx.investment/investmentstatementendresponse/investmentclosings/) { get; set; } | Mendapat atau menyetel koleksi dari[`InvestmentClosing`](../investmentclosing/) . |
+| [Currency](../../aspose.finance.ofx.investment/investmentstatementendresponse/currency) { get; set; } | Mendapatkan atau mengatur mata uang default yang digunakan untuk informasi penutupan. |
+| [InvestmentAccountFrom](../../aspose.finance.ofx.investment/investmentstatementendresponse/investmentaccountfrom) { get; set; } | Mendapatkan atau mengatur nilai from dari [`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount). |
+| [InvestmentClosings](../../aspose.finance.ofx.investment/investmentstatementendresponse/investmentclosings) { get; set; } | Mendapatkan atau mengatur koleksi [`InvestmentClosing`](../investmentclosing). |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

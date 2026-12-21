@@ -1,23 +1,23 @@
 ---
-title: AdditionalStateTaxWithheldAggregate.StateIncome
-second_title: Aspose.Finance untuk Referensi .NET API
-description: AdditionalStateTaxWithheldAggregate Properti. Mendapat atau menetapkan besaran pendapatan negara.
+title: "StateIncome"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur jumlah pendapatan negara bagian."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.tax1099/additionalstatetaxwithheldaggregate/stateincome/
 ---
 ## AdditionalStateTaxWithheldAggregate.StateIncome property
 
-Mendapat atau menetapkan besaran pendapatan negara.
+Mendapatkan atau mengatur jumlah pendapatan negara bagian.
 
 ```csharp
 public string StateIncome { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AdditionalStateTaxWithheldAggregate](../)
-* ruang nama [Aspose.Finance.Ofx.Tax1099](../../additionalstatetaxwithheldaggregate/)
-* perakitan [Aspose.Finance](../../../)
+* class [AdditionalStateTaxWithheldAggregate](../../additionalstatetaxwithheldaggregate)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../additionalstatetaxwithheldaggregate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

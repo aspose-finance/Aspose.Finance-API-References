@@ -1,14 +1,14 @@
 ---
-title: Class ImageMessageSetV1
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Profile.ImageMessageSetV1 kelas. Kumpulan pesan gambar versi 1.
+title: "ImageMessageSetV1"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Versi 1 dari set pesan gambar."
 type: docs
 weight: 4530
 url: /id/net/aspose.finance.ofx.profile/imagemessagesetv1/
 ---
 ## ImageMessageSetV1 class
 
-Kumpulan pesan gambar versi 1.
+Versi 1 dari set pesan gambar.
 
 ```csharp
 public class ImageMessageSetV1 : AbstractMessageSetVersion
@@ -16,22 +16,22 @@ public class ImageMessageSetV1 : AbstractMessageSetVersion
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ImageMessageSetV1](imagemessagesetv1/)() | Menginisialisasi instance baru dari`ImageMessageSetV1` kelas. |
+| [ImageMessageSetV1](imagemessagesetv1)() | Menginisialisasi instance baru dari kelas [`ImageMessageSetV1`](../imagemessagesetv1). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [DefaultImageDelay](../../aspose.finance.ofx.profile/imagemessagesetv1/defaultimagedelay/) { get; set; } | Mendapat atau menyetel jumlah hari kalender default dari ServerDate (untuk gambar laporan) atau PostedDate (untuk gambar transaksi) saat gambar akan tersedia. |
-| [DefaultImageTtl](../../aspose.finance.ofx.profile/imagemessagesetv1/defaultimagettl/) { get; set; } | Mendapat atau menyetel jumlah default hari kalender gambar akan tetap tersedia di host setelah gambar tersedia. |
-| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore/) { get; set; } | Mendapat atau menyetel[`MessageSetCore`](../abstractmessagesetversion/messagesetcore/) . |
+| [DefaultImageDelay](../../aspose.finance.ofx.profile/imagemessagesetv1/defaultimagedelay) { get; set; } | Mendapatkan atau mengatur jumlah hari kalender default sejak ServerDate (untuk gambar pernyataan) atau PostedDate (untuk gambar transaksi) ketika gambar akan tersedia. |
+| [DefaultImageTtl](../../aspose.finance.ofx.profile/imagemessagesetv1/defaultimagettl) { get; set; } | Mendapatkan atau mengatur jumlah hari kalender default gambar akan tetap tersedia di host setelah gambar tersedia. |
+| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | Mendapatkan atau mengatur [`MessageSetCore`](../abstractmessagesetversion/messagesetcore). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractMessageSetVersion](../abstractmessagesetversion/)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractMessageSetVersion](../abstractmessagesetversion)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

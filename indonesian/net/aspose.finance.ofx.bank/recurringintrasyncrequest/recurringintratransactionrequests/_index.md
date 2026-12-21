@@ -1,24 +1,24 @@
 ---
-title: RecurringIntraSyncRequest.RecurringIntraTransactionRequests
-second_title: Aspose.Finance untuk Referensi .NET API
-description: RecurringIntraSyncRequest Properti. Mendapat atau menyetel koleksi dariRecurringIntraTransactionRequest .
+title: "RecurringIntraTransactionRequests"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi RecurringIntraTransactionRequestaspose.finance.ofx.bank/recurringintratransactionrequest."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.bank/recurringintrasyncrequest/recurringintratransactionrequests/
 ---
 ## RecurringIntraSyncRequest.RecurringIntraTransactionRequests property
 
-Mendapat atau menyetel koleksi dari[`RecurringIntraTransactionRequest`](../../recurringintratransactionrequest/) .
+Mendapatkan atau mengatur koleksi [`RecurringIntraTransactionRequest`](../../recurringintratransactionrequest).
 
 ```csharp
 public List<RecurringIntraTransactionRequest> RecurringIntraTransactionRequests { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [RecurringIntraTransactionRequest](../../recurringintratransactionrequest/)
-* class [RecurringIntraSyncRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../recurringintrasyncrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [RecurringIntraTransactionRequest](../../recurringintratransactionrequest)
+* class [RecurringIntraSyncRequest](../../recurringintrasyncrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../recurringintrasyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

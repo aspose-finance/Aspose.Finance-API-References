@@ -1,23 +1,23 @@
 ---
-title: StatementImage.PrefetchUrls
-second_title: Aspose.Finance untuk Referensi .NET API
-description: StatementImage Properti. Mendapat atau menyetel url prefetch.
+title: "PrefetchUrls"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur URL prefetch."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.billerdelivery/statementimage/prefetchurls/
 ---
 ## StatementImage.PrefetchUrls property
 
-Mendapat atau menyetel url prefetch.
+Mendapatkan atau mengatur URL prefetch.
 
 ```csharp
 public List<string> PrefetchUrls { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [StatementImage](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../statementimage/)
-* perakitan [Aspose.Finance](../../../)
+* class [StatementImage](../../statementimage)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../statementimage)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

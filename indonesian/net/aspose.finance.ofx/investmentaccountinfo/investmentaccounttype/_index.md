@@ -1,24 +1,24 @@
 ---
-title: InvestmentAccountInfo.InvestmentAccountType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentAccountInfo Properti. Mendapat atau menetapkan jenis akun.
+title: "InvestmentAccountType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tipe akun."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx/investmentaccountinfo/investmentaccounttype/
 ---
 ## InvestmentAccountInfo.InvestmentAccountType property
 
-Mendapat atau menetapkan jenis akun.
+Mendapatkan atau mengatur tipe akun.
 
 ```csharp
 public InvestmentAccountEnum InvestmentAccountType { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [InvestmentAccountEnum](../../investmentaccountenum/)
-* class [InvestmentAccountInfo](../)
-* ruang nama [Aspose.Finance.Ofx](../../investmentaccountinfo/)
-* perakitan [Aspose.Finance](../../../)
+* enum [InvestmentAccountEnum](../../investmentaccountenum)
+* class [InvestmentAccountInfo](../../investmentaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../investmentaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

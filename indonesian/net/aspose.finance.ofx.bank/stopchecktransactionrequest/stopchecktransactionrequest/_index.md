@@ -1,23 +1,23 @@
 ---
-title: StopCheckTransactionRequest.StopCheckTransactionRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: StopCheckTransactionRequest konstruktor. Menginisialisasi instance baru dariStopCheckTransactionRequest kelas.
+title: "StopCheckTransactionRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas StopCheckTransactionRequestaspose.finance.ofx.bank/stopchecktransactionrequest."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.bank/stopchecktransactionrequest/stopchecktransactionrequest/
 ---
 ## StopCheckTransactionRequest constructor
 
-Menginisialisasi instance baru dari[`StopCheckTransactionRequest`](../) kelas.
+Menginisialisasi instance baru dari kelas [`StopCheckTransactionRequest`](../../stopchecktransactionrequest).
 
 ```csharp
 public StopCheckTransactionRequest()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [StopCheckTransactionRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../stopchecktransactionrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [StopCheckTransactionRequest](../../stopchecktransactionrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../stopchecktransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

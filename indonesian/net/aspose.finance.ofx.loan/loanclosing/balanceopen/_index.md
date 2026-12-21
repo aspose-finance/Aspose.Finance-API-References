@@ -1,23 +1,23 @@
 ---
-title: LoanClosing.BalanceOpen
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LoanClosing Properti. Mendapat atau menetapkan saldo pernyataan pembukaan.
+title: "BalanceOpen"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur saldo pernyataan pembukaan."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.loan/loanclosing/balanceopen/
 ---
 ## LoanClosing.BalanceOpen property
 
-Mendapat atau menetapkan saldo pernyataan pembukaan.
+Mendapatkan atau mengatur saldo pernyataan pembukaan.
 
 ```csharp
 public string BalanceOpen { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LoanClosing](../)
-* ruang nama [Aspose.Finance.Ofx.Loan](../../loanclosing/)
-* perakitan [Aspose.Finance](../../../)
+* class [LoanClosing](../../loanclosing)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanclosing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

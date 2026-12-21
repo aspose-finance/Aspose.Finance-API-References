@@ -1,27 +1,27 @@
 ---
-title: LinkbaseRefCollection.AddLabelLinkbaseRef
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LinkbaseRefCollection metode. Tambahkan aLabelLinkbaseRefke koleksi.
+title: "AddLabelLinkbaseRef"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Tambahkan sebuah LabelLinkbaseRefaspose.finance.xbrl/labellinkbaseref ke koleksi."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.xbrl/linkbaserefcollection/addlabellinkbaseref/
 ---
 ## LinkbaseRefCollection.AddLabelLinkbaseRef method
 
-Tambahkan a[`LabelLinkbaseRef`](../../labellinkbaseref/)ke koleksi.
+Tambahkan sebuah [`LabelLinkbaseRef`](../../labellinkbaseref) ke koleksi.
 
 ```csharp
 public void AddLabelLinkbaseRef(string href)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| href | String | Label linkbase href. |
+| href | String | Href linkbase label. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [LinkbaseRefCollection](../)
-* ruang nama [Aspose.Finance.Xbrl](../../linkbaserefcollection/)
-* perakitan [Aspose.Finance](../../../)
+* class [LinkbaseRefCollection](../../linkbaserefcollection)
+* namespace [Aspose.Finance.Xbrl](../../linkbaserefcollection)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

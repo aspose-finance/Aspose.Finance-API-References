@@ -1,23 +1,23 @@
 ---
-title: StatementTransaction.ReferenceNumber
-second_title: Aspose.Finance untuk Referensi .NET API
-description: StatementTransaction Properti. Mendapat atau menetapkan nomor referensi yang mengidentifikasi transaksi secara unik.
+title: "ReferenceNumber"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nomor referensi yang secara unik mengidentifikasi transaksi."
 type: docs
 weight: 180
 url: /id/net/aspose.finance.ofx/statementtransaction/referencenumber/
 ---
 ## StatementTransaction.ReferenceNumber property
 
-Mendapat atau menetapkan nomor referensi yang mengidentifikasi transaksi secara unik.
+Mendapatkan atau mengatur nomor referensi yang secara unik mengidentifikasi transaksi.
 
 ```csharp
 public string ReferenceNumber { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [StatementTransaction](../)
-* ruang nama [Aspose.Finance.Ofx](../../statementtransaction/)
-* perakitan [Aspose.Finance](../../../)
+* class [StatementTransaction](../../statementtransaction)
+* namespace [Aspose.Finance.Ofx](../../statementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

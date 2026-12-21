@@ -1,32 +1,32 @@
 ---
-title: XbrlInstance.GetRoleTypeByURI
-second_title: Aspose.Finance untuk Referensi .NET API
-description: XbrlInstance metode. Mendapat RoleType yang memiliki uri. yang ditentukan
+title: "GetRoleTypeByURI"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan RoleType yang memiliki uri yang ditentukan."
 type: docs
 weight: 220
 url: /id/net/aspose.finance.xbrl/xbrlinstance/getroletypebyuri/
 ---
 ## XbrlInstance.GetRoleTypeByURI method
 
-Mendapat RoleType yang memiliki uri. yang ditentukan
+Mendapatkan RoleType yang memiliki uri yang ditentukan.
 
 ```csharp
 public RoleType GetRoleTypeByURI(string roleTypeUri)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| roleTypeUri | String | Jenis peran uri. |
+| roleTypeUri | String | URI tipe peran. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Tipe Peran.
+RoleType.
 
-### Lihat juga
+### Lihat Juga
 
-* class [RoleType](../../roletype/)
-* class [XbrlInstance](../)
-* ruang nama [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* perakitan [Aspose.Finance](../../../)
+* class [RoleType](../../roletype)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

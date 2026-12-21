@@ -1,23 +1,23 @@
 ---
-title: MatchInfo.MaxMatchAmount
-second_title: Aspose.Finance untuk Referensi .NET API
-description: MatchInfo Properti. Mendapat atau menetapkan jumlah kontribusi pemberi kerja maksimum dalam setiap tahun.
+title: "MaxMatchAmount"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur jumlah kontribusi maksimum pemberi kerja dalam tahun apa pun."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx.investment/matchinfo/maxmatchamount/
 ---
 ## MatchInfo.MaxMatchAmount property
 
-Mendapat atau menetapkan jumlah kontribusi pemberi kerja maksimum dalam setiap tahun.
+Mendapatkan atau mengatur jumlah kontribusi maksimum pemberi kerja dalam tahun apa pun.
 
 ```csharp
 public string MaxMatchAmount { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [MatchInfo](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../matchinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [MatchInfo](../../matchinfo)
+* namespace [Aspose.Finance.Ofx.Investment](../../matchinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

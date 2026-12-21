@@ -1,14 +1,14 @@
 ---
-title: Class AvailableBalance
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.AvailableBalance kelas. Tersedia kelas saldo.
+title: "AvailableBalance"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas saldo tersedia."
 type: docs
 weight: 220
 url: /id/net/aspose.finance.ofx/availablebalance/
 ---
 ## AvailableBalance class
 
-Tersedia kelas saldo.
+Kelas saldo tersedia.
 
 ```csharp
 public class AvailableBalance
@@ -16,20 +16,20 @@ public class AvailableBalance
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [AvailableBalance](availablebalance/)() | Menginisialisasi instance baru dari`AvailableBalance` kelas. |
+| [AvailableBalance](availablebalance)() | Menginisialisasi instance baru dari kelas [`AvailableBalance`](../availablebalance). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BalanceAmount](../../aspose.finance.ofx/availablebalance/balanceamount/) { get; set; } | Mendapat atau menetapkan jumlah saldo yang tersedia. |
-| [DateAsOf](../../aspose.finance.ofx/availablebalance/dateasof/) { get; set; } | Mendapat atau menetapkan tanggal saldo. |
+| [BalanceAmount](../../aspose.finance.ofx/availablebalance/balanceamount) { get; set; } | Mendapatkan atau mengatur jumlah saldo tersedia. |
+| [DateAsOf](../../aspose.finance.ofx/availablebalance/dateasof) { get; set; } | Mendapatkan atau mengatur tanggal saldo. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

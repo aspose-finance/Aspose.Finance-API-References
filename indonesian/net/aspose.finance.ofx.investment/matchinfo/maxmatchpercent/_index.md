@@ -1,23 +1,23 @@
 ---
-title: MatchInfo.MaxMatchPercent
-second_title: Aspose.Finance untuk Referensi .NET API
-description: MatchInfo Properti. Mendapat atau menetapkan persentase kontribusi pemberi kerja maksimum saat ini.
+title: "MaxMatchPercent"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur persentase maksimum kontribusi pemberi kerja saat ini."
 type: docs
 weight: 60
 url: /id/net/aspose.finance.ofx.investment/matchinfo/maxmatchpercent/
 ---
 ## MatchInfo.MaxMatchPercent property
 
-Mendapat atau menetapkan persentase kontribusi pemberi kerja maksimum saat ini.
+Mendapatkan atau mengatur persentase maksimum kontribusi pemberi kerja saat ini.
 
 ```csharp
 public string MaxMatchPercent { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [MatchInfo](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../matchinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [MatchInfo](../../matchinfo)
+* namespace [Aspose.Finance.Ofx.Investment](../../matchinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

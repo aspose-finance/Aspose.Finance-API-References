@@ -1,14 +1,14 @@
 ---
-title: Class StatementEndResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Bank.StatementEndResponse kelas. Kelas respons pernyataan penutup.
+title: "StatementEndResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas respons pernyataan penutupan."
 type: docs
 weight: 640
 url: /id/net/aspose.finance.ofx.bank/statementendresponse/
 ---
 ## StatementEndResponse class
 
-Kelas respons pernyataan penutup.
+Kelas respons pernyataan penutupan.
 
 ```csharp
 public class StatementEndResponse
@@ -16,21 +16,21 @@ public class StatementEndResponse
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [StatementEndResponse](statementendresponse/)() | Menginisialisasi instance baru dari`StatementEndResponse` kelas. |
+| [StatementEndResponse](statementendresponse)() | Menginisialisasi instance baru dari kelas [`StatementEndResponse`](../statementendresponse). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BankAccountFrom](../../aspose.finance.ofx.bank/statementendresponse/bankaccountfrom/) { get; set; } | Mendapat atau mengatur dari[`BankAccount`](../../aspose.finance.ofx/bankaccount/) . |
-| [Closings](../../aspose.finance.ofx.bank/statementendresponse/closings/) { get; set; } | Mendapat atau menyetel koleksi dari[`Closing`](../closing/) . |
-| [Currency](../../aspose.finance.ofx.bank/statementendresponse/currency/) { get; set; } | Mendapat atau menyetel mata uang default yang digunakan untuk menutup informasi. |
+| [BankAccountFrom](../../aspose.finance.ofx.bank/statementendresponse/bankaccountfrom) { get; set; } | Mendapatkan atau mengatur nilai from dari [`BankAccount`](../../aspose.finance.ofx/bankaccount). |
+| [Closings](../../aspose.finance.ofx.bank/statementendresponse/closings) { get; set; } | Mendapatkan atau mengatur koleksi [`Closing`](../closing). |
+| [Currency](../../aspose.finance.ofx.bank/statementendresponse/currency) { get; set; } | Mendapatkan atau mengatur mata uang default yang digunakan untuk informasi penutupan. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

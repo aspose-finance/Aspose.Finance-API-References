@@ -1,27 +1,27 @@
 ---
-title: XbrlInstanceCollection.Add
-second_title: Aspose.Finance untuk Referensi .NET API
-description: XbrlInstanceCollection metode. Tambahkan aXbrlInstanceke koleksi.
+title: "Tambah"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Tambahkan XbrlInstanceaspose.finance.xbrl/xbrlinstance ke koleksi."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.xbrl/xbrlinstancecollection/add/
 ---
 ## XbrlInstanceCollection.Add method
 
-Tambahkan a[`XbrlInstance`](../../xbrlinstance/)ke koleksi.
+Tambahkan [`XbrlInstance`](../../xbrlinstance) ke koleksi.
 
 ```csharp
 public int Add()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-[`XbrlInstance`](../../xbrlinstance/) indeks objek.
+[`XbrlInstance`](../../xbrlinstance) object index.
 
-### Lihat juga
+### Lihat Juga
 
-* class [XbrlInstanceCollection](../)
-* ruang nama [Aspose.Finance.Xbrl](../../xbrlinstancecollection/)
-* perakitan [Aspose.Finance](../../../)
+* class [XbrlInstanceCollection](../../xbrlinstancecollection)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstancecollection)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

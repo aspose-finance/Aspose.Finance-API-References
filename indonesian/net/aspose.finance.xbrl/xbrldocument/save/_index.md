@@ -1,7 +1,7 @@
 ---
-title: XbrlDocument.Save
-second_title: Aspose.Finance untuk Referensi .NET API
-description: XbrlDocument metode. Membuat dan menyimpan file XBRL ke disk.
+title: "Simpan"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Membuat dan menyimpan file XBRL ke disk."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.xbrl/xbrldocument/save/
@@ -14,15 +14,15 @@ Membuat dan menyimpan file XBRL ke disk.
 public void Save(string fileName)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | fileName | String | Nama file yang dibuat. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [XbrlDocument](../)
-* ruang nama [Aspose.Finance.Xbrl](../../xbrldocument/)
-* perakitan [Aspose.Finance](../../../)
+* class [XbrlDocument](../../xbrldocument)
+* namespace [Aspose.Finance.Xbrl](../../xbrldocument)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
@@ -34,17 +34,17 @@ Simpan XbrlDocument ke disk.
 public void Save(string fileName, SaveOptions saveOptions)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | fileName | String | Nama file. |
-| saveOptions | SaveOptions | Opsi simpan. |
+| saveOptions | SaveOptions | Opsi penyimpanan. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [SaveOptions](../../saveoptions/)
-* class [XbrlDocument](../)
-* ruang nama [Aspose.Finance.Xbrl](../../xbrldocument/)
-* perakitan [Aspose.Finance](../../../)
+* class [SaveOptions](../../saveoptions)
+* class [XbrlDocument](../../xbrldocument)
+* namespace [Aspose.Finance.Xbrl](../../xbrldocument)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
@@ -56,16 +56,16 @@ Simpan XbrlDocument ke aliran.
 public void Save(Stream stream, SaveOptions saveOptions)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | stream | Stream | Aliran file. |
-| saveOptions | SaveOptions | Opsi simpan. |
+| saveOptions | SaveOptions | Opsi penyimpanan. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [SaveOptions](../../saveoptions/)
-* class [XbrlDocument](../)
-* ruang nama [Aspose.Finance.Xbrl](../../xbrldocument/)
-* perakitan [Aspose.Finance](../../../)
+* class [SaveOptions](../../saveoptions)
+* class [XbrlDocument](../../xbrldocument)
+* namespace [Aspose.Finance.Xbrl](../../xbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

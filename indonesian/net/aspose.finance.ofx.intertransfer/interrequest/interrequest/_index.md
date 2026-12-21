@@ -1,23 +1,23 @@
 ---
-title: InterRequest.InterRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InterRequest konstruktor. Menginisialisasi instance baru dariInterRequest kelas.
+title: "InterRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas InterRequestaspose.finance.ofx.intertransfer/interrequest."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.intertransfer/interrequest/interrequest/
 ---
 ## InterRequest constructor
 
-Menginisialisasi instance baru dari[`InterRequest`](../) kelas.
+Menginisialisasi instance baru dari kelas [`InterRequest`](../../interrequest).
 
 ```csharp
 public InterRequest()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InterRequest](../)
-* ruang nama [Aspose.Finance.Ofx.InterTransfer](../../interrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [InterRequest](../../interrequest)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../interrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

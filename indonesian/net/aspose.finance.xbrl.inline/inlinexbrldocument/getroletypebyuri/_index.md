@@ -1,32 +1,32 @@
 ---
-title: InlineXbrlDocument.GetRoleTypeByURI
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InlineXbrlDocument metode. Mendapat RoleType yang memiliki uri. yang ditentukan
+title: "GetRoleTypeByURI"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan RoleType yang memiliki uri yang ditentukan."
 type: docs
 weight: 230
 url: /id/net/aspose.finance.xbrl.inline/inlinexbrldocument/getroletypebyuri/
 ---
 ## InlineXbrlDocument.GetRoleTypeByURI method
 
-Mendapat RoleType yang memiliki uri. yang ditentukan
+Mendapatkan RoleType yang memiliki uri yang ditentukan.
 
 ```csharp
 public RoleType GetRoleTypeByURI(string roleTypeUri)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| roleTypeUri | String | Jenis peran uri. |
+| roleTypeUri | String | URI tipe peran. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Tipe Peran.
+RoleType.
 
-### Lihat juga
+### Lihat Juga
 
-* class [RoleType](../../../aspose.finance.xbrl/roletype/)
-* class [InlineXbrlDocument](../)
-* ruang nama [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* perakitan [Aspose.Finance](../../../)
+* class [RoleType](../../../aspose.finance.xbrl/roletype)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

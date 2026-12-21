@@ -1,7 +1,7 @@
 ---
-title: Class IOConfig
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Xbrl.IOConfig kelas. 
+title: "IOConfig"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: 
 type: docs
 weight: 7690
 url: /id/net/aspose.finance.xbrl/ioconfig/
@@ -14,13 +14,13 @@ public class IOConfig
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [IOConfig](ioconfig/)() | Konstruktor default. |
+| [IOConfig](ioconfig)() | Konstruktor default. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

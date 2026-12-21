@@ -1,23 +1,23 @@
 ---
-title: MessageSetCore.Url
-second_title: Aspose.Finance untuk Referensi .NET API
-description: MessageSetCore Properti. Mendapat atau menetapkan URL tujuan pengiriman pesan dalam kumpulan ini.
+title: "Url"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur URL tempat pesan dalam set ini akan dikirim."
 type: docs
 weight: 110
 url: /id/net/aspose.finance.ofx.profile/messagesetcore/url/
 ---
 ## MessageSetCore.Url property
 
-Mendapat atau menetapkan URL tujuan pengiriman pesan dalam kumpulan ini.
+Mendapatkan atau mengatur URL tempat pesan dalam set ini akan dikirim.
 
 ```csharp
 public string Url { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [MessageSetCore](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../messagesetcore/)
-* perakitan [Aspose.Finance](../../../)
+* class [MessageSetCore](../../messagesetcore)
+* namespace [Aspose.Finance.Ofx.Profile](../../messagesetcore)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

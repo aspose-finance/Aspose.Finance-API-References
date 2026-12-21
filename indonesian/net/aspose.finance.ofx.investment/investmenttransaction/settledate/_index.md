@@ -1,23 +1,23 @@
 ---
-title: InvestmentTransaction.SettleDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentTransaction Properti. Mendapat atau menetapkan tanggal penyelesaian untuk stock split tanggal eksekusi.
+title: "SettleDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal penyelesaian untuk tanggal eksekusi pemisahan saham."
 type: docs
 weight: 60
 url: /id/net/aspose.finance.ofx.investment/investmenttransaction/settledate/
 ---
 ## InvestmentTransaction.SettleDate property
 
-Mendapat atau menetapkan tanggal penyelesaian; untuk stock split, tanggal eksekusi.
+Mendapatkan atau mengatur tanggal penyelesaian; untuk pemecahan saham, tanggal eksekusi.
 
 ```csharp
 public string SettleDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InvestmentTransaction](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../investmenttransaction/)
-* perakitan [Aspose.Finance](../../../)
+* class [InvestmentTransaction](../../investmenttransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmenttransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

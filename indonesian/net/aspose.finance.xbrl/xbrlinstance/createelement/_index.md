@@ -1,7 +1,7 @@
 ---
-title: XbrlInstance.CreateElement
-second_title: Aspose.Finance untuk Referensi .NET API
-description: XbrlInstance metode. Buat elemen baru.
+title: "CreateElement"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Buat elemen baru."
 type: docs
 weight: 130
 url: /id/net/aspose.finance.xbrl/xbrlinstance/createelement/
@@ -14,21 +14,21 @@ Buat elemen baru.
 public Element CreateElement(string namespaceUri, string name, string prefix = null)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| namespaceUri | String | URI ruang nama. |
-| name | String | Nama lokal. |
-| prefix | String | Awalan namespace. |
+| namespaceUri | String | URI namespace. |
+| nama | String | Nama lokal. |
+| prefiks | String | Prefiks namespace. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
 Elemen.
 
-### Lihat juga
+### Lihat Juga
 
-* class [Element](../../../aspose.finance.xbrl.dom/element/)
-* class [XbrlInstance](../)
-* ruang nama [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* perakitan [Aspose.Finance](../../../)
+* class [Element](../../../aspose.finance.xbrl.dom/element)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

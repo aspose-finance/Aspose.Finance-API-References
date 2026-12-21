@@ -1,23 +1,23 @@
 ---
-title: IntraCancellationRequest.IntraCancellationRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: IntraCancellationRequest konstruktor. Menginisialisasi instance baru dariIntraCancellationRequest kelas.
+title: "IntraCancellationRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas IntraCancellationRequestaspose.finance.ofx.bank/intracancellationrequest."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.bank/intracancellationrequest/intracancellationrequest/
 ---
 ## IntraCancellationRequest constructor
 
-Menginisialisasi instance baru dari[`IntraCancellationRequest`](../) kelas.
+Menginisialisasi instance baru dari kelas [`IntraCancellationRequest`](../../intracancellationrequest).
 
 ```csharp
 public IntraCancellationRequest()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [IntraCancellationRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../intracancellationrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [IntraCancellationRequest](../../intracancellationrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../intracancellationrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

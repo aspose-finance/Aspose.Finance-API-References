@@ -1,14 +1,14 @@
 ---
-title: Class StateTaxWithheldAggregate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Tax1099.StateTaxWithheldAggregate kelas. kelas pemotongan pajak negara bagian.
+title: "StateTaxWithheldAggregate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas pemotongan pajak negara bagian."
 type: docs
 weight: 6000
 url: /id/net/aspose.finance.ofx.tax1099/statetaxwithheldaggregate/
 ---
 ## StateTaxWithheldAggregate class
 
-kelas pemotongan pajak negara bagian.
+Kelas pemotongan pajak negara bagian.
 
 ```csharp
 public class StateTaxWithheldAggregate
@@ -16,22 +16,22 @@ public class StateTaxWithheldAggregate
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [StateTaxWithheldAggregate](statetaxwithheldaggregate/)() | Menginisialisasi instance baru dari`StateTaxWithheldAggregate` kelas. |
+| [StateTaxWithheldAggregate](statetaxwithheldaggregate)() | Menginisialisasi instance baru dari kelas [`StateTaxWithheldAggregate`](../statetaxwithheldaggregate). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Amount](../../aspose.finance.ofx.tax1099/statetaxwithheldaggregate/amount/) { get; set; } | Mendapat atau menetapkan jumlah yang ditahan. |
-| [PayerState](../../aspose.finance.ofx.tax1099/statetaxwithheldaggregate/payerstate/) { get; set; } | Mendapat atau menetapkan kode negara pembayar. |
-| [PayerStateId](../../aspose.finance.ofx.tax1099/statetaxwithheldaggregate/payerstateid/) { get; set; } | Mendapat atau menetapkan nomor ID negara pembayar. |
-| [StateDistribution](../../aspose.finance.ofx.tax1099/statetaxwithheldaggregate/statedistribution/) { get; set; } | Mendapat atau menyetel distribusi status. |
+| [Amount](../../aspose.finance.ofx.tax1099/statetaxwithheldaggregate/amount) { get; set; } | Mendapatkan atau mengatur jumlah yang dipotong. |
+| [PayerState](../../aspose.finance.ofx.tax1099/statetaxwithheldaggregate/payerstate) { get; set; } | Mendapatkan atau mengatur kode negara bagian pembayar. |
+| [PayerStateId](../../aspose.finance.ofx.tax1099/statetaxwithheldaggregate/payerstateid) { get; set; } | Mendapatkan atau mengatur nomor ID negara bagian pembayar. |
+| [StateDistribution](../../aspose.finance.ofx.tax1099/statetaxwithheldaggregate/statedistribution) { get; set; } | Mendapatkan atau mengatur distribusi negara bagian. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

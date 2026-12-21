@@ -1,24 +1,24 @@
 ---
-title: StatementEndResponse.Closings
-second_title: Aspose.Finance untuk Referensi .NET API
-description: StatementEndResponse Properti. Mendapat atau menyetel koleksi dariClosing .
+title: "Penutupan"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi Closingaspose.finance.ofx.bank/closing."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.bank/statementendresponse/closings/
 ---
 ## StatementEndResponse.Closings property
 
-Mendapat atau menyetel koleksi dari[`Closing`](../../closing/) .
+Mendapatkan atau mengatur koleksi [`Closing`](../../closing).
 
 ```csharp
 public List<Closing> Closings { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Closing](../../closing/)
-* class [StatementEndResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../statementendresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [Closing](../../closing)
+* class [StatementEndResponse](../../statementendresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../statementendresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: BankTransactionList.StartDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BankTransactionList Properti. Mendapat atau menetapkan tanggal mulai untuk data transaksi.
+title: "StartDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal mulai untuk data transaksi."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx/banktransactionlist/startdate/
 ---
 ## BankTransactionList.StartDate property
 
-Mendapat atau menetapkan tanggal mulai untuk data transaksi.
+Mendapatkan atau mengatur tanggal mulai untuk data transaksi.
 
 ```csharp
 public string StartDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [BankTransactionList](../)
-* ruang nama [Aspose.Finance.Ofx](../../banktransactionlist/)
-* perakitan [Aspose.Finance](../../../)
+* class [BankTransactionList](../../banktransactionlist)
+* namespace [Aspose.Finance.Ofx](../../banktransactionlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

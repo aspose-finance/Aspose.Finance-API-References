@@ -1,24 +1,24 @@
 ---
-title: LoanAccountInfo.AccountClassification
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LoanAccountInfo Properti. Mendapat atau menetapkan klasifikasi akun.
+title: "AccountClassification"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur klasifikasi akun."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx/loanaccountinfo/accountclassification/
 ---
 ## LoanAccountInfo.AccountClassification property
 
-Mendapat atau menetapkan klasifikasi akun.
+Mendapatkan atau mengatur klasifikasi akun.
 
 ```csharp
 public AccountClassificationEnum AccountClassification { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [AccountClassificationEnum](../../accountclassificationenum/)
-* class [LoanAccountInfo](../)
-* ruang nama [Aspose.Finance.Ofx](../../loanaccountinfo/)
-* perakitan [Aspose.Finance](../../../)
+* enum [AccountClassificationEnum](../../accountclassificationenum)
+* class [LoanAccountInfo](../../loanaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../loanaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

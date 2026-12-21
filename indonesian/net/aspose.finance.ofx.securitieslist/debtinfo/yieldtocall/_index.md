@@ -1,23 +1,23 @@
 ---
-title: DebtInfo.YieldToCall
-second_title: Aspose.Finance untuk Referensi .NET API
-description: DebtInfo Properti. Mendapat atau menyetel hasil ke panggilan berikutnya.
+title: "YieldToCall"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur hasil hingga panggilan berikutnya."
 type: docs
 weight: 130
 url: /id/net/aspose.finance.ofx.securitieslist/debtinfo/yieldtocall/
 ---
 ## DebtInfo.YieldToCall property
 
-Mendapat atau menyetel hasil ke panggilan berikutnya.
+Mendapatkan atau mengatur hasil hingga panggilan berikutnya.
 
 ```csharp
 public string YieldToCall { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [DebtInfo](../)
-* ruang nama [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [DebtInfo](../../debtinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

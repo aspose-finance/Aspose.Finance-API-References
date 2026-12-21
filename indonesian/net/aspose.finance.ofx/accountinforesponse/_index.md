@@ -1,7 +1,7 @@
 ---
-title: Class AccountInfoResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.AccountInfoResponse kelas. Kelas respons informasi akun.
+title: "AccountInfoResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas respons informasi akun."
 type: docs
 weight: 200
 url: /id/net/aspose.finance.ofx/accountinforesponse/
@@ -16,20 +16,20 @@ public class AccountInfoResponse
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [AccountInfoResponse](accountinforesponse/)() | Menginisialisasi instance baru dari`AccountInfoResponse` kelas. |
+| [AccountInfoResponse](accountinforesponse)() | Menginisialisasi instance baru dari kelas [`AccountInfoResponse`](../accountinforesponse). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [AccountInfos](../../aspose.finance.ofx/accountinforesponse/accountinfos/) { get; set; } | Mendapat atau menyetel koleksi dari[`AccountInfo`](../accountinfo/) . |
-| [AccountUpdateDate](../../aspose.finance.ofx/accountinforesponse/accountupdatedate/) { get; set; } | Mendapat atau mengatur tanggal dan waktu pembaruan terakhir untuk informasi akun di server. |
+| [AccountInfos](../../aspose.finance.ofx/accountinforesponse/accountinfos) { get; set; } | Mendapatkan atau mengatur koleksi [`AccountInfo`](../accountinfo). |
+| [AccountUpdateDate](../../aspose.finance.ofx/accountinforesponse/accountupdatedate) { get; set; } | Mendapatkan atau mengatur tanggal dan waktu pembaruan terakhir informasi akun di server. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

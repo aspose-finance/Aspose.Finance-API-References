@@ -1,24 +1,24 @@
 ---
-title: StatementResponse.BalanceList
-second_title: Aspose.Finance untuk Referensi .NET API
-description: StatementResponse Properti. Mendapat atau menyetel koleksi dariBalance .
+title: "BalanceList"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi Balanceaspose.finance.ofx/balance."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.bank/statementresponse/balancelist/
 ---
 ## StatementResponse.BalanceList property
 
-Mendapat atau menyetel koleksi dari[`Balance`](../../../aspose.finance.ofx/balance/) .
+Mendapatkan atau mengatur koleksi [`Balance`](../../../aspose.finance.ofx/balance).
 
 ```csharp
 public List<Balance> BalanceList { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Balance](../../../aspose.finance.ofx/balance/)
-* class [StatementResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../statementresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [Balance](../../../aspose.finance.ofx/balance)
+* class [StatementResponse](../../statementresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../statementresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

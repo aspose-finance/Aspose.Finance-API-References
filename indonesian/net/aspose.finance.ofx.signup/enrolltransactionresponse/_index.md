@@ -1,7 +1,7 @@
 ---
-title: Class EnrollTransactionResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Signup.EnrollTransactionResponse kelas. Kelas respons transaksi pendaftaran.
+title: "EnrollTransactionResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas respons transaksi pendaftaran."
 type: docs
 weight: 5660
 url: /id/net/aspose.finance.ofx.signup/enrolltransactionresponse/
@@ -16,24 +16,24 @@ public class EnrollTransactionResponse : AbstractTransactionResponse
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [EnrollTransactionResponse](enrolltransactionresponse/)() | Menginisialisasi instance baru dari`EnrollTransactionResponse` kelas. |
+| [EnrollTransactionResponse](enrolltransactionresponse)() | Menginisialisasi instance baru dari kelas [`EnrollTransactionResponse`](../enrolltransactionresponse). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie/) { get; set; } | Mendapat atau menyetel data yang akan di-echo dalam respons transaksi |
-| [EnrollResponse](../../aspose.finance.ofx.signup/enrolltransactionresponse/enrollresponse/) { get; set; } | Mendapat atau menyetel[`EnrollResponse`](./enrollresponse/) . |
-| [OfxExtension](../../aspose.finance.ofx.signup/enrolltransactionresponse/ofxextension/) { get; set; } | Mendapat atau menyetel[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status/) { get; set; } | Mendapat atau menyetel[`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status/) . |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid/) { get; set; } | Mendapatkan atau menyetel ID unik global yang ditetapkan klien untuk transaksi ini. |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie) { get; set; } | Mendapatkan atau mengatur data yang akan diulang dalam respons transaksi |
+| [EnrollResponse](../../aspose.finance.ofx.signup/enrolltransactionresponse/enrollresponse) { get; set; } | Mendapatkan atau mengatur [`EnrollResponse`](./enrollresponse). |
+| [OfxExtension](../../aspose.finance.ofx.signup/enrolltransactionresponse/ofxextension) { get; set; } | Mendapatkan atau mengatur [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status) { get; set; } | Mendapatkan atau mengatur [`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status). |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | Mendapatkan atau mengatur ID unik global yang ditetapkan klien untuk transaksi ini. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractTransactionResponse](../../aspose.finance.ofx/abstracttransactionresponse/)
-* ruang nama [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractTransactionResponse](../../aspose.finance.ofx/abstracttransactionresponse)
+* namespace [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

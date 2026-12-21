@@ -1,7 +1,7 @@
 ---
-title: Class BorrowerAddress
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Tax1098.BorrowerAddress kelas. Kelas alamat peminjam.
+title: "BorrowerAddress"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas alamat peminjam."
 type: docs
 weight: 5760
 url: /id/net/aspose.finance.ofx.tax1098/borroweraddress/
@@ -16,25 +16,25 @@ public class BorrowerAddress
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BorrowerAddress](borroweraddress/)() | Menginisialisasi instance baru dari`BorrowerAddress` kelas. |
+| [BorrowerAddress](borroweraddress)() | Menginisialisasi instance baru dari kelas [`BorrowerAddress`](../borroweraddress). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Address1](../../aspose.finance.ofx.tax1098/borroweraddress/address1/) { get; set; } | Mendapat atau menetapkan alamat peminjam, baris 1. |
-| [Address2](../../aspose.finance.ofx.tax1098/borroweraddress/address2/) { get; set; } | Mendapat atau menetapkan alamat peminjam, baris 2. |
-| [Address3](../../aspose.finance.ofx.tax1098/borroweraddress/address3/) { get; set; } | Mendapat atau menetapkan alamat peminjam, baris 3. |
-| [BorrowerName](../../aspose.finance.ofx.tax1098/borroweraddress/borrowername/) { get; set; } | Mendapat atau menetapkan nama peminjam. |
-| [City](../../aspose.finance.ofx.tax1098/borroweraddress/city/) { get; set; } | Mendapat atau mengatur kota alamat peminjam. |
-| [PostalCode](../../aspose.finance.ofx.tax1098/borroweraddress/postalcode/) { get; set; } | Mendapat atau menetapkan kode pos alamat peminjam. |
-| [State](../../aspose.finance.ofx.tax1098/borroweraddress/state/) { get; set; } | Mendapat atau menyetel status alamat peminjam. |
+| [Address1](../../aspose.finance.ofx.tax1098/borroweraddress/address1) { get; set; } | Mendapatkan atau mengatur alamat peminjam, baris 1. |
+| [Address2](../../aspose.finance.ofx.tax1098/borroweraddress/address2) { get; set; } | Mendapatkan atau mengatur alamat peminjam, baris 2. |
+| [Address3](../../aspose.finance.ofx.tax1098/borroweraddress/address3) { get; set; } | Mendapatkan atau mengatur alamat peminjam, baris 3. |
+| [BorrowerName](../../aspose.finance.ofx.tax1098/borroweraddress/borrowername) { get; set; } | Mendapatkan atau mengatur nama peminjam. |
+| [City](../../aspose.finance.ofx.tax1098/borroweraddress/city) { get; set; } | Mendapatkan atau mengatur kota alamat peminjam. |
+| [PostalCode](../../aspose.finance.ofx.tax1098/borroweraddress/postalcode) { get; set; } | Mendapatkan atau mengatur kode pos alamat peminjam. |
+| [State](../../aspose.finance.ofx.tax1098/borroweraddress/state) { get; set; } | Mendapatkan atau mengatur negara bagian alamat peminjam. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Tax1098](../../aspose.finance.ofx.tax1098/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../aspose.finance.ofx.tax1098)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

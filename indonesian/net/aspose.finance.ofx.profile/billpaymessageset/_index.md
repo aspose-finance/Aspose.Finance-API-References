@@ -1,7 +1,7 @@
 ---
-title: Class BillPayMessageSet
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Profile.BillPayMessageSet kelas. Set pesan pembayaran tagihan.
+title: "BillPayMessageSet"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Set pesan pembayaran tagihan."
 type: docs
 weight: 4410
 url: /id/net/aspose.finance.ofx.profile/billpaymessageset/
@@ -16,20 +16,20 @@ public class BillPayMessageSet : AbstractMessageSet
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BillPayMessageSet](billpaymessageset/)() | Menginisialisasi instance baru dari`BillPayMessageSet` kelas. |
+| [BillPayMessageSet](billpaymessageset)() | Menginisialisasi instance baru dari kelas [`BillPayMessageSet`](../billpaymessageset). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BillPayMessageSetV1](../../aspose.finance.ofx.profile/billpaymessageset/billpaymessagesetv1/) { get; set; } | Mendapat atau menyetel[`BillPayMessageSetV1`](./billpaymessagesetv1/) . |
+| [BillPayMessageSetV1](../../aspose.finance.ofx.profile/billpaymessageset/billpaymessagesetv1) { get; set; } | Mendapatkan atau mengatur [`BillPayMessageSetV1`](./billpaymessagesetv1). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractMessageSet](../abstractmessageset/)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractMessageSet](../abstractmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,24 +1,24 @@
 ---
-title: WireDestinationBank.ExtBankDescription
-second_title: Aspose.Finance untuk Referensi .NET API
-description: WireDestinationBank Properti. Mendapat atau menyetelExtBankDescription .
+title: "ExtBankDescription"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur ExtBankDescriptionaspose.finance.ofx.wiretransfer/wiredestinationbank/extbankdescription."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.wiretransfer/wiredestinationbank/extbankdescription/
 ---
 ## WireDestinationBank.ExtBankDescription property
 
-Mendapat atau menyetel`ExtBankDescription` .
+Mendapatkan atau mengatur `ExtBankDescription`.
 
 ```csharp
 public ExtBankDescription ExtBankDescription { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ExtBankDescription](../../extbankdescription/)
-* class [WireDestinationBank](../)
-* ruang nama [Aspose.Finance.Ofx.WireTransfer](../../wiredestinationbank/)
-* perakitan [Aspose.Finance](../../../)
+* class [ExtBankDescription](../../extbankdescription)
+* class [WireDestinationBank](../../wiredestinationbank)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../wiredestinationbank)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

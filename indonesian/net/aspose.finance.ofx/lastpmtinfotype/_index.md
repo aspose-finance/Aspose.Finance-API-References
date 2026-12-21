@@ -1,14 +1,14 @@
 ---
-title: Class LastPmtInfoType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.LastPmtInfoType kelas. Kelas jenis informasi pembayaran terakhir.
+title: "LastPmtInfoType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas tipe informasi pembayaran terakhir."
 type: docs
 weight: 3720
 url: /id/net/aspose.finance.ofx/lastpmtinfotype/
 ---
 ## LastPmtInfoType class
 
-Kelas jenis informasi pembayaran terakhir.
+Kelas tipe informasi pembayaran terakhir.
 
 ```csharp
 public class LastPmtInfoType
@@ -16,20 +16,20 @@ public class LastPmtInfoType
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [LastPmtInfoType](lastpmtinfotype/)() | Menginisialisasi instance baru dari`LastPmtInfoType` kelas. |
+| [LastPmtInfoType](lastpmtinfotype)() | Menginisialisasi sebuah instance baru dari kelas [`LastPmtInfoType`](../lastpmtinfotype). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [LastPaymentAmount](../../aspose.finance.ofx/lastpmtinfotype/lastpaymentamount/) { get; set; } | Mendapat atau menetapkan jumlah pembayaran yang diterima untuk akun. |
-| [LastPaymentDate](../../aspose.finance.ofx/lastpmtinfotype/lastpaymentdate/) { get; set; } | Mendapatkan atau menetapkan tanggal pembayaran terakhir diterima untuk akun. |
+| [LastPaymentAmount](../../aspose.finance.ofx/lastpmtinfotype/lastpaymentamount) { get; set; } | Mendapatkan atau mengatur jumlah pembayaran yang diterima untuk akun. |
+| [LastPaymentDate](../../aspose.finance.ofx/lastpmtinfotype/lastpaymentdate) { get; set; } | Mendapatkan atau mengatur tanggal pembayaran terakhir yang diterima untuk akun. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

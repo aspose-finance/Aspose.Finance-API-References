@@ -1,7 +1,7 @@
 ---
-title: Class BillPaymentAccountInfo
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.BillPaymentAccountInfo kelas. OFX menggunakan kelas informasi akun pembayaran untuk mengunduh informasi akun dari FI.
+title: "BillPaymentAccountInfo"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "OFX menggunakan kelas informasi akun pembayaran untuk mengunduh informasi akun dari FI."
 type: docs
 weight: 1400
 url: /id/net/aspose.finance.ofx/billpaymentaccountinfo/
@@ -16,21 +16,21 @@ public class BillPaymentAccountInfo : AbstractAccountInfo
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BillPaymentAccountInfo](billpaymentaccountinfo/)() | Menginisialisasi instance baru dari`BillPaymentAccountInfo` kelas. |
+| [BillPaymentAccountInfo](billpaymentaccountinfo)() | Menginisialisasi sebuah instance baru dari kelas [`BillPaymentAccountInfo`](../billpaymentaccountinfo). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BankAccountFrom](../../aspose.finance.ofx/billpaymentaccountinfo/bankaccountfrom/) { get; set; } | Mendapat atau mengatur dari[`BankAccount`](../bankaccount/) . |
-| [ServiceStatus](../../aspose.finance.ofx/billpaymentaccountinfo/servicestatus/) { get; set; } | Mendapat atau menyetel status akun. |
+| [BankAccountFrom](../../aspose.finance.ofx/billpaymentaccountinfo/bankaccountfrom) { get; set; } | Mendapatkan atau mengatur nilai dari [`BankAccount`](../bankaccount). |
+| [ServiceStatus](../../aspose.finance.ofx/billpaymentaccountinfo/servicestatus) { get; set; } | Mendapatkan atau mengatur status akun. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractAccountInfo](../abstractaccountinfo/)
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractAccountInfo](../abstractaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

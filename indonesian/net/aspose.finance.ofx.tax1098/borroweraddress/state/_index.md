@@ -1,23 +1,23 @@
 ---
-title: BorrowerAddress.State
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BorrowerAddress Properti. Mendapat atau menyetel status alamat peminjam.
+title: "State"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur negara bagian alamat peminjam."
 type: docs
 weight: 80
 url: /id/net/aspose.finance.ofx.tax1098/borroweraddress/state/
 ---
 ## BorrowerAddress.State property
 
-Mendapat atau menyetel status alamat peminjam.
+Mendapatkan atau mengatur negara bagian alamat peminjam.
 
 ```csharp
 public string State { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [BorrowerAddress](../)
-* ruang nama [Aspose.Finance.Ofx.Tax1098](../../borroweraddress/)
-* perakitan [Aspose.Finance](../../../)
+* class [BorrowerAddress](../../borroweraddress)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../borroweraddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

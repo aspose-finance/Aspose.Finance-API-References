@@ -1,7 +1,7 @@
 ---
-title: SaveOptions.SaveOptions
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SaveOptions konstruktor. Konstruktor default.
+title: "SaveOptions"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Konstruktor default."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx/saveoptions/saveoptions/
@@ -14,10 +14,10 @@ Konstruktor default.
 public SaveOptions()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [SaveOptions](../)
-* ruang nama [Aspose.Finance.Ofx](../../saveoptions/)
-* perakitan [Aspose.Finance](../../../)
+* class [SaveOptions](../../saveoptions)
+* namespace [Aspose.Finance.Ofx](../../saveoptions)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

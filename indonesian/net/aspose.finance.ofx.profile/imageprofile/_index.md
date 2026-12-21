@@ -1,7 +1,7 @@
 ---
-title: Class ImageProfile
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Profile.ImageProfile kelas. Kelas profil gambar.
+title: "ImageProfile"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas profil gambar."
 type: docs
 weight: 4540
 url: /id/net/aspose.finance.ofx.profile/imageprofile/
@@ -16,20 +16,20 @@ public class ImageProfile
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ImageProfile](imageprofile/)() | Menginisialisasi instance baru dari`ImageProfile` kelas. |
+| [ImageProfile](imageprofile)() | Menginisialisasi sebuah instance baru dari kelas [`ImageProfile`](../imageprofile). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ClosingImageAvailable](../../aspose.finance.ofx.profile/imageprofile/closingimageavailable/) { get; set; } | Mendapat atau menyetel apakah server mendukung gambar pernyataan penutup. |
-| [TransactionImageAvailable](../../aspose.finance.ofx.profile/imageprofile/transactionimageavailable/) { get; set; } | Mendapat atau menyetel apakah server mendukung gambar transaksi. |
+| [ClosingImageAvailable](../../aspose.finance.ofx.profile/imageprofile/closingimageavailable) { get; set; } | Mendapatkan atau mengatur apakah server mendukung gambar pernyataan penutupan. |
+| [TransactionImageAvailable](../../aspose.finance.ofx.profile/imageprofile/transactionimageavailable) { get; set; } | Mendapatkan atau mengatur apakah server mendukung gambar transaksi. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

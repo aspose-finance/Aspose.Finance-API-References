@@ -1,24 +1,24 @@
 ---
-title: InvestmentClosing.ImageData
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentClosing Properti. Mendapat atau menyetelImageData .
+title: "ImageData"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur ImageDataaspose.finance.ofx.investment/investmentclosing/imagedata."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.investment/investmentclosing/imagedata/
 ---
 ## InvestmentClosing.ImageData property
 
-Mendapat atau menyetel`ImageData` .
+Mendapatkan atau mengatur `ImageData`.
 
 ```csharp
 public ImageData ImageData { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ImageData](../../../aspose.finance.ofx/imagedata/)
-* class [InvestmentClosing](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../investmentclosing/)
-* perakitan [Aspose.Finance](../../../)
+* class [ImageData](../../../aspose.finance.ofx/imagedata)
+* class [InvestmentClosing](../../investmentclosing)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentclosing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

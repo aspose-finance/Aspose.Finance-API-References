@@ -1,23 +1,23 @@
 ---
-title: Concept.Id
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Concept Properti. Dapatkan atau tetapkan id konsep.
+title: "Id"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur id dari konsep."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.xbrl/concept/id/
 ---
 ## Concept.Id property
 
-Dapatkan atau tetapkan id konsep.
+Mendapatkan atau mengatur id dari konsep.
 
 ```csharp
 public string Id { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Concept](../)
-* ruang nama [Aspose.Finance.Xbrl](../../concept/)
-* perakitan [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* namespace [Aspose.Finance.Xbrl](../../concept)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

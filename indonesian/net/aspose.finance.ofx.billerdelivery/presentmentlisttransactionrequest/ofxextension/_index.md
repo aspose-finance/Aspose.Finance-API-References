@@ -1,24 +1,24 @@
 ---
-title: PresentmentListTransactionRequest.OfxExtension
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentmentListTransactionRequest Properti. Mendapat atau menyetelOfxExtensionType .
+title: "OfxExtension"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur OfxExtensionTypeaspose.finance.ofx/ofxextensiontype."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.billerdelivery/presentmentlisttransactionrequest/ofxextension/
 ---
 ## PresentmentListTransactionRequest.OfxExtension property
 
-Mendapat atau menyetel[`OfxExtensionType`](../../../aspose.finance.ofx/ofxextensiontype/) .
+Mendapatkan atau mengatur [`OfxExtensionType`](../../../aspose.finance.ofx/ofxextensiontype).
 
 ```csharp
 public OfxExtensionType OfxExtension { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [OfxExtensionType](../../../aspose.finance.ofx/ofxextensiontype/)
-* class [PresentmentListTransactionRequest](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlisttransactionrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [OfxExtensionType](../../../aspose.finance.ofx/ofxextensiontype)
+* class [PresentmentListTransactionRequest](../../presentmentlisttransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlisttransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

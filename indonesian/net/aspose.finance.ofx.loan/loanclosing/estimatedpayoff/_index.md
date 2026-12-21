@@ -1,24 +1,24 @@
 ---
-title: LoanClosing.EstimatedPayoff
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LoanClosing Properti. Mendapat atau menyetelEstimatedPayoff .
+title: "EstimatedPayoff"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur EstimatedPayoffaspose.finance.ofx.loan/loanclosing/estimatedpayoff."
 type: docs
 weight: 90
 url: /id/net/aspose.finance.ofx.loan/loanclosing/estimatedpayoff/
 ---
 ## LoanClosing.EstimatedPayoff property
 
-Mendapat atau menyetel`EstimatedPayoff` .
+Mendapatkan atau mengatur `EstimatedPayoff`.
 
 ```csharp
 public EstimatedPayoff EstimatedPayoff { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [EstimatedPayoff](../../estimatedpayoff/)
-* class [LoanClosing](../)
-* ruang nama [Aspose.Finance.Ofx.Loan](../../loanclosing/)
-* perakitan [Aspose.Finance](../../../)
+* class [EstimatedPayoff](../../estimatedpayoff)
+* class [LoanClosing](../../loanclosing)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanclosing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

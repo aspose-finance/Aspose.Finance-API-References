@@ -1,23 +1,23 @@
 ---
-title: Tax1099DIV_V100.RecipientAccount
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Tax1099DIV_V100 Properti. Mendapat atau menetapkan nomor rekening penerima.
+title: "RecipientAccount"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nomor akun penerima."
 type: docs
 weight: 170
 url: /id/net/aspose.finance.ofx.tax1099/tax1099div_v100/recipientaccount/
 ---
 ## Tax1099DIV_V100.RecipientAccount property
 
-Mendapat atau menetapkan nomor rekening penerima.
+Mendapatkan atau mengatur nomor akun penerima.
 
 ```csharp
 public string RecipientAccount { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Tax1099DIV_V100](../)
-* ruang nama [Aspose.Finance.Ofx.Tax1099](../../tax1099div_v100/)
-* perakitan [Aspose.Finance](../../../)
+* class [Tax1099DIV_V100](../../tax1099div_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099div_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

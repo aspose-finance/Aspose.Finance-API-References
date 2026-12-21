@@ -1,14 +1,14 @@
 ---
-title: Enum BillTypeEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.BillerDelivery.BillTypeEnum enum. Jenis tagihan enum.
+title: "BillTypeEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum tipe tagihan."
 type: docs
 weight: 1570
 url: /id/net/aspose.finance.ofx.billerdelivery/billtypeenum/
 ---
 ## BillTypeEnum enumeration
 
-Jenis tagihan enum.
+Enum tipe tagihan.
 
 ```csharp
 public enum BillTypeEnum
@@ -16,15 +16,15 @@ public enum BillTypeEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| BILL | `0` | Faktur sejumlah tagihan yang harus dibayar. |
-| STATEMENT | `1` | Riwayat aktivitas rekening dengan biller yang tidak terutang. |
-| NOTICE | `2` | Surat generik baik dari biller atau penerbit tagihan yang tidak dapat dibayar. |
+| BILL | `0` | Faktur dengan jumlah yang harus dibayar kepada penagih dan dapat dibayar. |
+| STATEMENT | `1` | Riwayat aktivitas pada akun dengan penagih yang tidak dapat dibayar. |
+| NOTICE | `2` | Surat umum dari penagih atau penerbit tagihan yang tidak dapat dibayar. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

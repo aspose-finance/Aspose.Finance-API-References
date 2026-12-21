@@ -1,23 +1,23 @@
 ---
-title: BillerInfo.State
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BillerInfo Properti. Mendapat atau mengatur status biller.
+title: "State"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur negara bagian penagih."
 type: docs
 weight: 200
 url: /id/net/aspose.finance.ofx.billerdirectory/billerinfo/state/
 ---
 ## BillerInfo.State property
 
-Mendapat atau mengatur status biller.
+Mendapatkan atau mengatur negara bagian penagih.
 
 ```csharp
 public string State { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [BillerInfo](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [BillerInfo](../../billerinfo)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,24 +1,24 @@
 ---
-title: OpenOrderSellOption.OptionSellType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: OpenOrderSellOption Properti. Mendapat atau menetapkan jenis penjualan.
+title: "OptionSellType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tipe penjualan."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.investment/openorderselloption/optionselltype/
 ---
 ## OpenOrderSellOption.OptionSellType property
 
-Mendapat atau menetapkan jenis penjualan.
+Mendapatkan atau mengatur tipe penjualan.
 
 ```csharp
 public OptionSellEnum OptionSellType { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [OptionSellEnum](../../optionsellenum/)
-* class [OpenOrderSellOption](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../openorderselloption/)
-* perakitan [Aspose.Finance](../../../)
+* enum [OptionSellEnum](../../optionsellenum)
+* class [OpenOrderSellOption](../../openorderselloption)
+* namespace [Aspose.Finance.Ofx.Investment](../../openorderselloption)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

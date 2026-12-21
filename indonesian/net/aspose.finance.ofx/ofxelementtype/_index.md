@@ -1,14 +1,14 @@
 ---
-title: Class OfxElementType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.OfxElementType kelas. Kelas elemen khusus ofx.
+title: "OfxElementType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas elemen khusus Ofx."
 type: docs
 weight: 4190
 url: /id/net/aspose.finance.ofx/ofxelementtype/
 ---
 ## OfxElementType class
 
-Kelas elemen khusus ofx.
+Kelas elemen khusus Ofx.
 
 ```csharp
 public class OfxElementType
@@ -16,22 +16,22 @@ public class OfxElementType
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [OfxElementType](ofxelementtype/)() | Menginisialisasi instance baru dari`OfxElementType` kelas. |
+| [OfxElementType](ofxelementtype)() | Menginisialisasi instance baru dari kelas [`OfxElementType`](../ofxelementtype). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Name](../../aspose.finance.ofx/ofxelementtype/name/) { get; set; } | Mendapat atau menyetel nama tampilan yang mudah digunakan untuk elemen khusus |
-| [TagName](../../aspose.finance.ofx/ofxelementtype/tagname/) { get; set; } | Mendapat atau menyetel nama elemen khusus. |
-| [TagType](../../aspose.finance.ofx/ofxelementtype/tagtype/) { get; set; } | Mendapat atau menetapkan jenis OFX apa pun yang ditentukan (tanggal, jumlah, dll.) atau format standar untuk menentukan bidang alfa atau numerik. |
-| [TagValue](../../aspose.finance.ofx/ofxelementtype/tagvalue/) { get; set; } | Mendapat atau menyetel nilai data elemen khusus. |
+| [Name](../../aspose.finance.ofx/ofxelementtype/name) { get; set; } | Mendapatkan atau mengatur nama tampilan yang ramah pengguna untuk elemen khusus |
+| [TagName](../../aspose.finance.ofx/ofxelementtype/tagname) { get; set; } | Mendapatkan atau mengatur nama elemen khusus. |
+| [TagType](../../aspose.finance.ofx/ofxelementtype/tagtype) { get; set; } | Mendapatkan atau mengatur tipe OFX apa pun yang didefinisikan (tanggal, jumlah, dll.) atau format standar untuk mendefinisikan bidang alfanumerik atau numerik. |
+| [TagValue](../../aspose.finance.ofx/ofxelementtype/tagvalue) { get; set; } | Mendapatkan atau mengatur nilai data elemen khusus. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: RecurringPaymentCancelRequest.ReferenceServerId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: RecurringPaymentCancelRequest Properti. Mendapat atau menyetel ID yang ditetapkan oleh server untuk pembayaran yang dibatalkan.
+title: "ReferenceServerId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur ID yang diberikan oleh server kepada pembayaran yang dibatalkan."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.billpay/recurringpaymentcancelrequest/referenceserverid/
 ---
 ## RecurringPaymentCancelRequest.ReferenceServerId property
 
-Mendapat atau menyetel ID yang ditetapkan oleh server untuk pembayaran yang dibatalkan.
+Mendapatkan atau mengatur ID yang diberikan oleh server kepada pembayaran yang dibatalkan.
 
 ```csharp
 public string ReferenceServerId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [RecurringPaymentCancelRequest](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../recurringpaymentcancelrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [RecurringPaymentCancelRequest](../../recurringpaymentcancelrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymentcancelrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

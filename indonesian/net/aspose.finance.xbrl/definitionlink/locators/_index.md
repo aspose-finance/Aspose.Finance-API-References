@@ -1,24 +1,24 @@
 ---
-title: DefinitionLink.Locators
-second_title: Aspose.Finance untuk Referensi .NET API
-description: DefinitionLink Properti. Mendapat koleksiLoc .
+title: "Locators"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan koleksi Locaspose.finance.xbrl/loc."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.xbrl/definitionlink/locators/
 ---
 ## DefinitionLink.Locators property
 
-Mendapat koleksi[`Loc`](../../loc/) .
+Mendapatkan koleksi [`Loc`](../../loc).
 
 ```csharp
 public List<Loc> Locators { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Loc](../../loc/)
-* class [DefinitionLink](../)
-* ruang nama [Aspose.Finance.Xbrl](../../definitionlink/)
-* perakitan [Aspose.Finance](../../../)
+* class [Loc](../../loc)
+* class [DefinitionLink](../../definitionlink)
+* namespace [Aspose.Finance.Xbrl](../../definitionlink)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: InterCancellationRequest.ServerId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InterCancellationRequest Properti. Mendapat atau menyetel ID transfer untuk dibatalkan.
+title: "ServerId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur ID transfer yang akan dibatalkan."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.intertransfer/intercancellationrequest/serverid/
 ---
 ## InterCancellationRequest.ServerId property
 
-Mendapat atau menyetel ID transfer untuk dibatalkan.
+Mendapatkan atau mengatur ID transfer yang akan dibatalkan.
 
 ```csharp
 public string ServerId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InterCancellationRequest](../)
-* ruang nama [Aspose.Finance.Ofx.InterTransfer](../../intercancellationrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [InterCancellationRequest](../../intercancellationrequest)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../intercancellationrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

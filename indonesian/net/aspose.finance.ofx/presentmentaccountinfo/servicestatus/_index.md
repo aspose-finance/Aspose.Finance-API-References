@@ -1,24 +1,24 @@
 ---
-title: PresentmentAccountInfo.ServiceStatus
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentmentAccountInfo Properti. Mendapat atau menyetel status layanan Penyajian Tagihan untuk akun ini.
+title: "ServiceStatus"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur status layanan Penyajian Tagihan untuk akun ini."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx/presentmentaccountinfo/servicestatus/
 ---
 ## PresentmentAccountInfo.ServiceStatus property
 
-Mendapat atau menyetel status layanan Penyajian Tagihan untuk akun ini.
+Mendapatkan atau mengatur status layanan Penyajian Tagihan untuk akun ini.
 
 ```csharp
 public ServiceStatus2Enum ServiceStatus { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [ServiceStatus2Enum](../../servicestatus2enum/)
-* class [PresentmentAccountInfo](../)
-* ruang nama [Aspose.Finance.Ofx](../../presentmentaccountinfo/)
-* perakitan [Aspose.Finance](../../../)
+* enum [ServiceStatus2Enum](../../servicestatus2enum)
+* class [PresentmentAccountInfo](../../presentmentaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../presentmentaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

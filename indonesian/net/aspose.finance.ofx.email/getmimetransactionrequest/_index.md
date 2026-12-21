@@ -1,14 +1,14 @@
 ---
-title: Class GetMimeTransactionRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Email.GetMimeTransactionRequest kelas. MIME dapatkan kelas permintaan transaksi.
+title: "GetMimeTransactionRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas permintaan transaksi get MIME."
 type: docs
 weight: 2140
 url: /id/net/aspose.finance.ofx.email/getmimetransactionrequest/
 ---
 ## GetMimeTransactionRequest class
 
-MIME dapatkan kelas permintaan transaksi.
+Kelas permintaan transaksi get MIME.
 
 ```csharp
 public class GetMimeTransactionRequest : AbstractTransactionRequest
@@ -16,24 +16,24 @@ public class GetMimeTransactionRequest : AbstractTransactionRequest
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [GetMimeTransactionRequest](getmimetransactionrequest/)() | Menginisialisasi instance baru dari`GetMimeTransactionRequest` kelas. |
+| [GetMimeTransactionRequest](getmimetransactionrequest)() | Menginisialisasi sebuah instance baru dari kelas [`GetMimeTransactionRequest`](../getmimetransactionrequest). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie/) { get; set; } | Mendapat atau menyetel data yang akan di-echo dalam respons transaksi |
-| [GetMimeRequest](../../aspose.finance.ofx.email/getmimetransactionrequest/getmimerequest/) { get; set; } | Mendapat atau menyetel[`GetMimeRequest`](./getmimerequest/) . |
-| [OfxExtension](../../aspose.finance.ofx.email/getmimetransactionrequest/ofxextension/) { get; set; } | Mendapat atau menyetel[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber/) { get; set; } | Mendapat atau menetapkan nomor otorisasi transaksi. |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid/) { get; set; } | Mendapat atau menyetel ID unik global yang ditetapkan klien untuk transaksi ini |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | Mendapatkan atau mengatur data yang akan diulang dalam respons transaksi |
+| [GetMimeRequest](../../aspose.finance.ofx.email/getmimetransactionrequest/getmimerequest) { get; set; } | Mendapatkan atau mengatur [`GetMimeRequest`](./getmimerequest). |
+| [OfxExtension](../../aspose.finance.ofx.email/getmimetransactionrequest/ofxextension) { get; set; } | Mendapatkan atau mengatur [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | Mendapatkan atau mengatur nomor otorisasi transaksi. |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | Mendapatkan atau mengatur ID unik global yang ditetapkan klien untuk transaksi ini |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest/)
-* ruang nama [Aspose.Finance.Ofx.Email](../../aspose.finance.ofx.email/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
+* namespace [Aspose.Finance.Ofx.Email](../../aspose.finance.ofx.email)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

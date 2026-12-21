@@ -1,23 +1,23 @@
 ---
-title: CreditCardClosing.FinancialInstitutionTransactionId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: CreditCardClosing Properti. Mendapat atau menyetel pengidentifikasi unik untuk pernyataan ini.
+title: "FinancialInstitutionTransactionId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur pengidentifikasi unik untuk pernyataan ini."
 type: docs
 weight: 110
 url: /id/net/aspose.finance.ofx.creditcard/creditcardclosing/financialinstitutiontransactionid/
 ---
 ## CreditCardClosing.FinancialInstitutionTransactionId property
 
-Mendapat atau menyetel pengidentifikasi unik untuk pernyataan ini.
+Mendapatkan atau mengatur pengidentifikasi unik untuk pernyataan ini.
 
 ```csharp
 public string FinancialInstitutionTransactionId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [CreditCardClosing](../)
-* ruang nama [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing/)
-* perakitan [Aspose.Finance](../../../)
+* class [CreditCardClosing](../../creditcardclosing)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

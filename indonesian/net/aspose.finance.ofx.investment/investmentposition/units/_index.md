@@ -1,23 +1,23 @@
 ---
-title: InvestmentPosition.Units
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentPosition Properti. Mendapat atau mengatur unit.
+title: "Units"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur unit."
 type: docs
 weight: 120
 url: /id/net/aspose.finance.ofx.investment/investmentposition/units/
 ---
 ## InvestmentPosition.Units property
 
-Mendapat atau mengatur unit.
+Mendapatkan atau mengatur unit.
 
 ```csharp
 public string Units { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InvestmentPosition](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../investmentposition/)
-* perakitan [Aspose.Finance](../../../)
+* class [InvestmentPosition](../../investmentposition)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentposition)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: PresentmentMailSyncResponse.PresentmentMailSyncResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentmentMailSyncResponse konstruktor. Menginisialisasi instance baru dariPresentmentMailSyncResponse kelas.
+title: "PresentmentMailSyncResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas PresentmentMailSyncResponseaspose.finance.ofx.billerdelivery/presentmentmailsyncresponse."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.billerdelivery/presentmentmailsyncresponse/presentmentmailsyncresponse/
 ---
 ## PresentmentMailSyncResponse constructor
 
-Menginisialisasi instance baru dari[`PresentmentMailSyncResponse`](../) kelas.
+Menginisialisasi instance baru dari kelas [`PresentmentMailSyncResponse`](../../presentmentmailsyncresponse).
 
 ```csharp
 public PresentmentMailSyncResponse()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PresentmentMailSyncResponse](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../presentmentmailsyncresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [PresentmentMailSyncResponse](../../presentmentmailsyncresponse)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentmailsyncresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

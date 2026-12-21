@@ -1,23 +1,23 @@
 ---
-title: MessageSetCore.MessageSetCore
-second_title: Aspose.Finance untuk Referensi .NET API
-description: MessageSetCore konstruktor. Menginisialisasi instance baru dariMessageSetCore kelas.
+title: "MessageSetCore"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi sebuah instance baru dari kelas MessageSetCoreaspose.finance.ofx.profile/messagesetcore."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.profile/messagesetcore/messagesetcore/
 ---
 ## MessageSetCore constructor
 
-Menginisialisasi instance baru dari[`MessageSetCore`](../) kelas.
+Menginisialisasi sebuah instance baru dari kelas [`MessageSetCore`](../../messagesetcore).
 
 ```csharp
 public MessageSetCore()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [MessageSetCore](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../messagesetcore/)
-* perakitan [Aspose.Finance](../../../)
+* class [MessageSetCore](../../messagesetcore)
+* namespace [Aspose.Finance.Ofx.Profile](../../messagesetcore)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

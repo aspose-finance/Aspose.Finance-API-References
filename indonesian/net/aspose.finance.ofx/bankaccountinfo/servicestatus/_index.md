@@ -1,24 +1,24 @@
 ---
-title: BankAccountInfo.ServiceStatus
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BankAccountInfo Properti. Mendapat atau menyetel status akun.
+title: "ServiceStatus"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur status akun."
 type: docs
 weight: 90
 url: /id/net/aspose.finance.ofx/bankaccountinfo/servicestatus/
 ---
 ## BankAccountInfo.ServiceStatus property
 
-Mendapat atau menyetel status akun.
+Mendapatkan atau mengatur status akun.
 
 ```csharp
 public ServiceStatusEnum ServiceStatus { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [ServiceStatusEnum](../../servicestatusenum/)
-* class [BankAccountInfo](../)
-* ruang nama [Aspose.Finance.Ofx](../../bankaccountinfo/)
-* perakitan [Aspose.Finance](../../../)
+* enum [ServiceStatusEnum](../../servicestatusenum)
+* class [BankAccountInfo](../../bankaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../bankaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

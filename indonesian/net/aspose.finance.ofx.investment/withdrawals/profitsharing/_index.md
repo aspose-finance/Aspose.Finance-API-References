@@ -1,23 +1,23 @@
 ---
-title: Withdrawals.ProfitSharing
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Withdrawals Properti. Mendapat atau menetapkan penarikan bagi hasil.
+title: "ProfitSharing"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur penarikan pembagian keuntungan."
 type: docs
 weight: 70
 url: /id/net/aspose.finance.ofx.investment/withdrawals/profitsharing/
 ---
 ## Withdrawals.ProfitSharing property
 
-Mendapat atau menetapkan penarikan bagi hasil.
+Mendapatkan atau mengatur penarikan pembagian keuntungan.
 
 ```csharp
 public string ProfitSharing { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Withdrawals](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../withdrawals/)
-* perakitan [Aspose.Finance](../../../)
+* class [Withdrawals](../../withdrawals)
+* namespace [Aspose.Finance.Ofx.Investment](../../withdrawals)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

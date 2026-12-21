@@ -1,14 +1,14 @@
 ---
-title: Enum LoanRateEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.LoanRateEnum enum. Enum jenis suku bunga pinjaman.
+title: "LoanRateEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum tipe suku bunga pinjaman."
 type: docs
 weight: 4110
 url: /id/net/aspose.finance.ofx/loanrateenum/
 ---
 ## LoanRateEnum enumeration
 
-Enum jenis suku bunga pinjaman.
+Enum tipe suku bunga pinjaman.
 
 ```csharp
 public enum LoanRateEnum
@@ -16,15 +16,15 @@ public enum LoanRateEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| FIXED | `0` | Bunga tetap selama masa pinjaman |
+| FIXED | `0` | Suku bunga tetap selama masa pinjaman |
 | FLOATING | `1` | Suku bunga mengambang |
-| ARM | `2` | Tingkat hipotek yang dapat disesuaikan |
+| ARM | `2` | Hipotek dengan suku bunga dapat disesuaikan |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

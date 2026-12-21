@@ -1,14 +1,14 @@
 ---
-title: Class InterModRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.InterTransfer.InterModRequest kelas. kelas permintaan modifikasi transfer antar bank.
+title: "InterModRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas permintaan modifikasi transfer antarbank."
 type: docs
 weight: 2420
 url: /id/net/aspose.finance.ofx.intertransfer/intermodrequest/
 ---
 ## InterModRequest class
 
-kelas permintaan modifikasi transfer antar bank.
+Kelas permintaan modifikasi transfer antarbank.
 
 ```csharp
 public class InterModRequest : AbstractInterRequest
@@ -16,21 +16,21 @@ public class InterModRequest : AbstractInterRequest
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [InterModRequest](intermodrequest/)() | Menginisialisasi instance baru dari`InterModRequest` kelas. |
+| [InterModRequest](intermodrequest)() | Menginisialisasi instance baru dari kelas [`InterModRequest`](../intermodrequest). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ServerId](../../aspose.finance.ofx.intertransfer/intermodrequest/serverid/) { get; set; } | Mendapat atau menyetel ID yang ditetapkan oleh server untuk transfer yang sedang dimodifikasi. |
-| [TransferInfo](../../aspose.finance.ofx.intertransfer/intermodrequest/transferinfo/) { get; set; } | Mendapat atau menyetel[`TransferInfo`](./transferinfo/) . |
+| [ServerId](../../aspose.finance.ofx.intertransfer/intermodrequest/serverid) { get; set; } | Mendapatkan atau mengatur ID yang diberikan oleh server kepada transfer yang sedang dimodifikasi. |
+| [TransferInfo](../../aspose.finance.ofx.intertransfer/intermodrequest/transferinfo) { get; set; } | Mendapatkan atau mengatur [`TransferInfo`](./transferinfo). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractInterRequest](../abstractinterrequest/)
-* ruang nama [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractInterRequest](../abstractinterrequest)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

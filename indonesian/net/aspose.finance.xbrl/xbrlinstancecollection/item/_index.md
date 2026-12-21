@@ -1,32 +1,32 @@
 ---
-title: XbrlInstanceCollection.Item
-second_title: Aspose.Finance untuk Referensi .NET API
-description: XbrlInstanceCollection Properti. Mendapat dan menyetelXbrlInstance item pada indeks yang ditentukan dalam koleksi.
+title: "Item"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan dan mengatur item XbrlInstanceaspose.finance.xbrl/xbrlinstance pada indeks yang ditentukan dalam koleksi."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.xbrl/xbrlinstancecollection/item/
 ---
 ## XbrlInstanceCollection indexer
 
-Mendapat dan menyetel[`XbrlInstance`](../../xbrlinstance/) item pada indeks yang ditentukan dalam koleksi.
+Mendapatkan dan mengatur item [`XbrlInstance`](../../xbrlinstance) pada indeks yang ditentukan dalam koleksi.
 
 ```csharp
 public XbrlInstance this[int index] { get; set; }
 ```
 
-| Parameter | Keterangan |
+| Parameter | Deskripsi |
 | --- | --- |
-| index | Indeks elemen berbasis nol. |
+| indeks | Indeks berbasis nol dari elemen. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
 Elemen pada indeks yang ditentukan.
 
-### Lihat juga
+### Lihat Juga
 
-* class [XbrlInstance](../../xbrlinstance/)
-* class [XbrlInstanceCollection](../)
-* ruang nama [Aspose.Finance.Xbrl](../../xbrlinstancecollection/)
-* perakitan [Aspose.Finance](../../../)
+* class [XbrlInstance](../../xbrlinstance)
+* class [XbrlInstanceCollection](../../xbrlinstancecollection)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstancecollection)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

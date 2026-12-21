@@ -1,23 +1,23 @@
 ---
-title: ReturnOfCapital.ReturnOfCapital
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ReturnOfCapital konstruktor. Menginisialisasi instance baru dariReturnOfCapital kelas.
+title: "ReturnOfCapital"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari ReturnOfCapitalaspose.finance.ofx.investment/returnofcapital class."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.investment/returnofcapital/returnofcapital/
 ---
 ## ReturnOfCapital constructor
 
-Menginisialisasi instance baru dari[`ReturnOfCapital`](../) kelas.
+Menginisialisasi instance baru dari [`ReturnOfCapital`](../../returnofcapital) class.
 
 ```csharp
 public ReturnOfCapital()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ReturnOfCapital](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../returnofcapital/)
-* perakitan [Aspose.Finance](../../../)
+* class [ReturnOfCapital](../../returnofcapital)
+* namespace [Aspose.Finance.Ofx.Investment](../../returnofcapital)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

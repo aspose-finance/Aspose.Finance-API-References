@@ -1,23 +1,23 @@
 ---
-title: SecurityListTransactionResponse.SecurityListResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SecurityListTransactionResponse Properti. Mendapat atau menyetel respons daftar keamanan.
+title: "SecurityListResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur respons daftar sekuritas."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.securitieslist/securitylisttransactionresponse/securitylistresponse/
 ---
 ## SecurityListTransactionResponse.SecurityListResponse property
 
-Mendapat atau menyetel respons daftar keamanan.
+Mendapatkan atau mengatur respons daftar sekuritas.
 
 ```csharp
 public string SecurityListResponse { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [SecurityListTransactionResponse](../)
-* ruang nama [Aspose.Finance.Ofx.SecuritiesList](../../securitylisttransactionresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [SecurityListTransactionResponse](../../securitylisttransactionresponse)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../securitylisttransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

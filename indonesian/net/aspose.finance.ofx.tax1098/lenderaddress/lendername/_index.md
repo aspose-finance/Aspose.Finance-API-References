@@ -1,23 +1,23 @@
 ---
-title: LenderAddress.LenderName
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LenderAddress Properti. Mendapat atau menetapkan nama pemberi pinjaman.
+title: "LenderName"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nama pemberi pinjaman."
 type: docs
 weight: 60
 url: /id/net/aspose.finance.ofx.tax1098/lenderaddress/lendername/
 ---
 ## LenderAddress.LenderName property
 
-Mendapat atau menetapkan nama pemberi pinjaman.
+Mendapatkan atau mengatur nama pemberi pinjaman.
 
 ```csharp
 public string LenderName { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LenderAddress](../)
-* ruang nama [Aspose.Finance.Ofx.Tax1098](../../lenderaddress/)
-* perakitan [Aspose.Finance](../../../)
+* class [LenderAddress](../../lenderaddress)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../lenderaddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

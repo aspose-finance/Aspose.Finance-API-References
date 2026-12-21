@@ -1,23 +1,23 @@
 ---
-title: LocalTaxWithheldAggregate.LocalTaxWithheldAggregate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LocalTaxWithheldAggregate konstruktor. Menginisialisasi instance baru dariLocalTaxWithheldAggregate kelas.
+title: "LocalTaxWithheldAggregate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi sebuah instance baru dari kelas LocalTaxWithheldAggregateaspose.finance.ofx.tax1099/localtaxwithheldaggregate."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.tax1099/localtaxwithheldaggregate/localtaxwithheldaggregate/
 ---
 ## LocalTaxWithheldAggregate constructor
 
-Menginisialisasi instance baru dari[`LocalTaxWithheldAggregate`](../) kelas.
+Menginisialisasi sebuah instance baru dari kelas [`LocalTaxWithheldAggregate`](../../localtaxwithheldaggregate).
 
 ```csharp
 public LocalTaxWithheldAggregate()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LocalTaxWithheldAggregate](../)
-* ruang nama [Aspose.Finance.Ofx.Tax1099](../../localtaxwithheldaggregate/)
-* perakitan [Aspose.Finance](../../../)
+* class [LocalTaxWithheldAggregate](../../localtaxwithheldaggregate)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../localtaxwithheldaggregate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

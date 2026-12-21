@@ -1,24 +1,24 @@
 ---
-title: PaymentMailSyncRequest.PaymentMailTransactionRequests
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PaymentMailSyncRequest Properti. Mendapat atau menyetel koleksi dariPaymentMailTransactionRequest .
+title: "PaymentMailTransactionRequests"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi PaymentMailTransactionRequestaspose.finance.ofx.billpay/paymentmailtransactionrequest."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.billpay/paymentmailsyncrequest/paymentmailtransactionrequests/
 ---
 ## PaymentMailSyncRequest.PaymentMailTransactionRequests property
 
-Mendapat atau menyetel koleksi dari[`PaymentMailTransactionRequest`](../../paymentmailtransactionrequest/) .
+Mendapatkan atau mengatur koleksi [`PaymentMailTransactionRequest`](../../paymentmailtransactionrequest).
 
 ```csharp
 public List<PaymentMailTransactionRequest> PaymentMailTransactionRequests { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PaymentMailTransactionRequest](../../paymentmailtransactionrequest/)
-* class [PaymentMailSyncRequest](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../paymentmailsyncrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [PaymentMailTransactionRequest](../../paymentmailtransactionrequest)
+* class [PaymentMailSyncRequest](../../paymentmailsyncrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentmailsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: InlineRelationship.Arcrole
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InlineRelationship Properti. Mendapat atau mengatur arcrole dariInlineRelationship .
+title: "Arcrole"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur arcrole dari InlineRelationshipaspose.finance.xbrl.inline/inlinerelationship."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.xbrl.inline/inlinerelationship/arcrole/
 ---
 ## InlineRelationship.Arcrole property
 
-Mendapat atau mengatur arcrole dari[`InlineRelationship`](../) .
+Mendapatkan atau mengatur arcrole dari [`InlineRelationship`](../../inlinerelationship).
 
 ```csharp
 public string Arcrole { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InlineRelationship](../)
-* ruang nama [Aspose.Finance.Xbrl.Inline](../../inlinerelationship/)
-* perakitan [Aspose.Finance](../../../)
+* class [InlineRelationship](../../inlinerelationship)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinerelationship)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

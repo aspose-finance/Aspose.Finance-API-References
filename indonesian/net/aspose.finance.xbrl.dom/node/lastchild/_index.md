@@ -1,23 +1,23 @@
 ---
-title: Node.LastChild
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Node Properti. Mendapat anak terakhir dari node ini. Jika tidak ada simpul seperti itu ini mengembalikan nol.
+title: "LastChild"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan anak terakhir dari node ini. Jika tidak ada node semacam itu, mengembalikan null."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.xbrl.dom/node/lastchild/
 ---
 ## Node.LastChild property
 
-Mendapat anak terakhir dari node ini. Jika tidak ada simpul seperti itu, ini mengembalikan nol.
+Mendapatkan anak terakhir dari node ini. Jika tidak ada node tersebut, ini mengembalikan null.
 
 ```csharp
 public Node LastChild { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Node](../)
-* ruang nama [Aspose.Finance.Xbrl.Dom](../../node/)
-* perakitan [Aspose.Finance](../../../)
+* class [Node](../../node)
+* namespace [Aspose.Finance.Xbrl.Dom](../../node)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

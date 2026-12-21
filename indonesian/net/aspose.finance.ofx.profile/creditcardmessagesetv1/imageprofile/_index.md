@@ -1,24 +1,24 @@
 ---
-title: CreditcardMessageSetV1.ImageProfile
-second_title: Aspose.Finance untuk Referensi .NET API
-description: CreditcardMessageSetV1 Properti. Mendapat atau menyetelImageProfile .
+title: "ImageProfile"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur ImageProfileaspose.finance.ofx.profile/creditcardmessagesetv1/imageprofile."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.profile/creditcardmessagesetv1/imageprofile/
 ---
 ## CreditcardMessageSetV1.ImageProfile property
 
-Mendapat atau menyetel`ImageProfile` .
+Mendapatkan atau mengatur `ImageProfile`.
 
 ```csharp
 public ImageProfile ImageProfile { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ImageProfile](../../imageprofile/)
-* class [CreditcardMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../creditcardmessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [ImageProfile](../../imageprofile)
+* class [CreditcardMessageSetV1](../../creditcardmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../creditcardmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

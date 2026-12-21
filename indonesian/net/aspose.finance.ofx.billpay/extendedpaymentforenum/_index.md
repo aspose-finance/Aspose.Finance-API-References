@@ -1,14 +1,14 @@
 ---
-title: Enum ExtendedPaymentForEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.BillPay.ExtendedPaymentForEnum enum. Pembayaran untuk tipe enum.
+title: "ExtendedPaymentForEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum tipe pembayaran."
 type: docs
 weight: 920
 url: /id/net/aspose.finance.ofx.billpay/extendedpaymentforenum/
 ---
 ## ExtendedPaymentForEnum enumeration
 
-Pembayaran untuk tipe enum.
+Enum tipe pembayaran.
 
 ```csharp
 public enum ExtendedPaymentForEnum
@@ -16,14 +16,14 @@ public enum ExtendedPaymentForEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| INDIVIDUAL | `0` | Individu |
-| BUSINESS | `1` | Bisnis |
+| INDIVIDUAL | `0` | Individual |
+| BUSINESS | `1` | Business |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

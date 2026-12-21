@@ -1,24 +1,24 @@
 ---
-title: RecurringPaymentResponse.ExtendedPayee
-second_title: Aspose.Finance untuk Referensi .NET API
-description: RecurringPaymentResponse Properti. Mendapat atau menyetelExtendedPayee .
+title: "ExtendedPayee"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur ExtendedPayeeaspose.finance.ofx.billpay/recurringpaymentresponse/extendedpayee."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.billpay/recurringpaymentresponse/extendedpayee/
 ---
 ## RecurringPaymentResponse.ExtendedPayee property
 
-Mendapat atau menyetel`ExtendedPayee` .
+Mendapatkan atau mengatur `ExtendedPayee`.
 
 ```csharp
 public ExtendedPayee ExtendedPayee { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ExtendedPayee](../../extendedpayee/)
-* class [RecurringPaymentResponse](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../recurringpaymentresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [ExtendedPayee](../../extendedpayee)
+* class [RecurringPaymentResponse](../../recurringpaymentresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymentresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

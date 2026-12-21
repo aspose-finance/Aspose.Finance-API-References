@@ -1,6 +1,6 @@
 ---
-title: Aspose.Finance.Ofx.Profile
-second_title: Aspose.Finance untuk Referensi .NET API
+title: "Aspose.Finance.Ofx.Profile"
+second_title: "Aspose.Finance untuk .NET Referensi API"
 description: 
 type: docs
 weight: 130
@@ -10,70 +10,70 @@ url: /id/net/aspose.finance.ofx.profile/
 
 ## Kelas
 
-| Kelas | Keterangan |
+| Kelas | Deskripsi |
 | --- | --- |
-| [AbstractMessageSet](./abstractmessageset/) | Kelas dasar abstrak dari kumpulan pesan terkait kelas. |
-| [AbstractMessageSetVersion](./abstractmessagesetversion/) | Kelas dasar abstrak dari kelas terkait penerapan set pesan |
-| [BankMessageSet](./bankmessageset/) | Kumpulan pesan untuk perbankan. |
-| [BankMessageSetV1](./bankmessagesetv1/) | Versi 1 kumpulan pesan bank. |
-| [BillPayMessageSet](./billpaymessageset/) | Set pesan pembayaran tagihan. |
-| [BillPayMessageSetV1](./billpaymessagesetv1/) | Kumpulan pesan pembayaran tagihan versi 1. |
-| [ClientEnroll](./clientenroll/) | Pendaftaran berbasis klien didukung. |
-| [CreditcardMessageSet](./creditcardmessageset/) | Kelas kumpulan pesan kartu kredit. |
-| [CreditcardMessageSetV1](./creditcardmessagesetv1/) | Set pesan kartu kredit versi 1 |
-| [EmailMessageSet](./emailmessageset/) | Kumpulan pesan email. |
-| [EmailMessageSetV1](./emailmessagesetv1/) | Kumpulan pesan email versi 1. |
-| [EmailProfile](./emailprofile/) | Kelas profil email. |
-| [ImageMessageSet](./imagemessageset/) | Kumpulan pesan gambar. |
-| [ImageMessageSetV1](./imagemessagesetv1/) | Kumpulan pesan gambar versi 1. |
-| [ImageProfile](./imageprofile/) | Kelas profil gambar. |
-| [InterTransferMessageSet](./intertransfermessageset/) | Kumpulan pesan transfer antar bank. |
-| [InterTransferMessageSetV1](./intertransfermessagesetv1/) | Set pesan transfer antar bank Versi 1. |
-| [InvestmentStatementMessageSet](./investmentstatementmessageset/) | Set pesan pernyataan investasi. |
-| [InvestmentStatementMessageSetV1](./investmentstatementmessagesetv1/) | Kumpulan pesan pernyataan investasi versi 1. |
-| [LoanMessageSet](./loanmessageset/) | Kumpulan pesan pinjaman. |
-| [LoanMessageSetV1](./loanmessagesetv1/) | Kumpulan pesan pinjaman versi 1. |
-| [MessageSetCore](./messagesetcore/) | Kelas informasi kumpulan pesan umum. |
-| [MessageSetList](./messagesetlist/) | kelas informasi daftar kumpulan pesan. |
-| [OtherEnroll](./otherenroll/) | Beberapa proses pendaftaran lainnya |
-| [PresentmentDirMessageSet](./presentmentdirmessageset/) | Set pesan direktori Biller. |
-| [PresentmentDirMessageSetV1](./presentmentdirmessagesetv1/) | Versi 1 set pesan direktori biller. |
-| [PresentmentDirProfile](./presentmentdirprofile/) | Kelas profil direktori Biller. |
-| [PresentmentDlvMessageSet](./presentmentdlvmessageset/) | Set pesan pengiriman tagihan. |
-| [PresentmentDlvMessageSetV1](./presentmentdlvmessagesetv1/) | Kumpulan pesan pengiriman tagihan versi 1. |
-| [PresentmentDlvProfile](./presentmentdlvprofile/) | Kelas profil pengiriman tagihan. |
-| [ProfileMessageSet](./profilemessageset/) | Kumpulan pesan profil. |
-| [ProfileMessageSetV1](./profilemessagesetv1/) |  |
-| [ProfileRequest](./profilerequest/) | Permintaan profil menunjukkan komponen profil mana yang diinginkan klien. Ini juga menunjukkan kemampuan perutean klien. Profil yang dikembalikan oleh FI harus kompatibel dengan gaya perutean yang diminta, atau server mengembalikan kesalahan. |
-| [ProfileResponse](./profileresponse/) | Kelas respons profil. |
-| [ProfileTransactionRequest](./profiletransactionrequest/) | Kelas permintaan transaksi profil. |
-| [ProfileTransactionResponse](./profiletransactionresponse/) | Kelas respons transaksi profil. |
-| [SecurityListMessageSet](./securitylistmessageset/) | Kumpulan pesan informasi keamanan. |
-| [SecurityListMessageSetV1](./securitylistmessagesetv1/) | Kumpulan pesan informasi keamanan Versi 1. |
-| [SignonInfo](./signoninfo/) | Kelas informasi signon. |
-| [SignonMessageSet](./signonmessageset/) | Kumpulan pesan masuk. |
-| [SignonMessageSetV1](./signonmessagesetv1/) | Versi 1 kumpulan pesan masuk. |
-| [SignupMessageSet](./signupmessageset/) | Kumpulan pesan pendaftaran. |
-| [SignupMessageSetV1](./signupmessagesetv1/) | Versi 1 kumpulan pesan pendaftaran. |
-| [StopCheckProfile](./stopcheckprofile/) | Berhenti memeriksa kelas profil. |
-| [Tax1098MessageSet](./tax1098messageset/) | Kumpulan pesan pajak 1098. |
-| [Tax1098MessageSetV1](./tax1098messagesetv1/) | Versi 1 kumpulan pesan pajak 1098.. |
-| [Tax1099MessageSet](./tax1099messageset/) | Kumpulan pesan pajak 1099. |
-| [Tax1099MessageSetV1](./tax1099messagesetv1/) | Versi 1 kumpulan pesan pajak 1099. |
-| [TaxW2MessageSet](./taxw2messageset/) | kumpulan pesan Pajak W2. |
-| [TaxW2MessageSetV1](./taxw2messagesetv1/) | Versi 1 set pesan pajak W2. |
-| [TransferProfile](./transferprofile/) | Kelas profil transfer intrabank. |
-| [WebEnroll](./webenroll/) | Pendaftaran berbasis web didukung. |
-| [WireTransferMessageSet](./wiretransfermessageset/) | Set pesan transfer kawat. |
-| [WireTransferMessageSetV1](./wiretransfermessagesetv1/) | Kumpulan pesan transfer kawat Versi 1. |
-## Pencacahan
+| [AbstractMessageSet](./abstractmessageset) | Kelas dasar abstrak untuk kelas terkait set pesan. |
+| [AbstractMessageSetVersion](./abstractmessagesetversion) | Kelas dasar abstrak untuk kelas terkait implementasi set pesan |
+| [BankMessageSet](./bankmessageset) | Set pesan untuk perbankan. |
+| [BankMessageSetV1](./bankmessagesetv1) | Versi 1 dari set pesan bank. |
+| [BillPayMessageSet](./billpaymessageset) | Set pesan pembayaran tagihan. |
+| [BillPayMessageSetV1](./billpaymessagesetv1) | Versi 1 dari set pesan pembayaran tagihan. |
+| [ClientEnroll](./clientenroll) | Pendaftaran berbasis klien didukung. |
+| [CreditcardMessageSet](./creditcardmessageset) | Kelas set pesan kartu kredit. |
+| [CreditcardMessageSetV1](./creditcardmessagesetv1) | Versi 1 dari set pesan kartu kredit |
+| [EmailMessageSet](./emailmessageset) | Set pesan email. |
+| [EmailMessageSetV1](./emailmessagesetv1) | Versi 1 dari set pesan email. |
+| [EmailProfile](./emailprofile) | Kelas profil email. |
+| [ImageMessageSet](./imagemessageset) | Set pesan gambar. |
+| [ImageMessageSetV1](./imagemessagesetv1) | Versi 1 dari set pesan gambar. |
+| [ImageProfile](./imageprofile) | Kelas profil gambar. |
+| [InterTransferMessageSet](./intertransfermessageset) | Set pesan transfer antarbank. |
+| [InterTransferMessageSetV1](./intertransfermessagesetv1) | Versi 1 dari set pesan transfer antarbank. |
+| [InvestmentStatementMessageSet](./investmentstatementmessageset) | Set pesan pernyataan investasi. |
+| [InvestmentStatementMessageSetV1](./investmentstatementmessagesetv1) | Versi 1 dari set pesan pernyataan investasi. |
+| [LoanMessageSet](./loanmessageset) | Set pesan pinjaman. |
+| [LoanMessageSetV1](./loanmessagesetv1) | Versi 1 dari set pesan pinjaman. |
+| [MessageSetCore](./messagesetcore) | Kelas informasi set pesan umum. |
+| [MessageSetList](./messagesetlist) | kelas informasi daftar set pesan. |
+| [OtherEnroll](./otherenroll) | Beberapa proses pendaftaran lain |
+| [PresentmentDirMessageSet](./presentmentdirmessageset) | Set pesan direktori penagih. |
+| [PresentmentDirMessageSetV1](./presentmentdirmessagesetv1) | Versi 1 dari set pesan direktori penagih. |
+| [PresentmentDirProfile](./presentmentdirprofile) | Kelas profil direktori penagih. |
+| [PresentmentDlvMessageSet](./presentmentdlvmessageset) | Set pesan pengiriman penagih. |
+| [PresentmentDlvMessageSetV1](./presentmentdlvmessagesetv1) | Versi 1 dari set pesan pengiriman penagih. |
+| [PresentmentDlvProfile](./presentmentdlvprofile) | Kelas profil pengiriman penagih. |
+| [ProfileMessageSet](./profilemessageset) | Set pesan profil. |
+| [ProfileMessageSetV1](./profilemessagesetv1) |  |
+| [ProfileRequest](./profilerequest) | Permintaan profil menunjukkan komponen profil mana yang diinginkan klien. Itu juga menunjukkan apa kemampuan routing klien. Profil yang dikembalikan oleh FI harus kompatibel dengan gaya routing yang diminta, atau server mengembalikan kesalahan. |
+| [ProfileResponse](./profileresponse) | Kelas respons profil. |
+| [ProfileTransactionRequest](./profiletransactionrequest) | Kelas permintaan transaksi profil. |
+| [ProfileTransactionResponse](./profiletransactionresponse) | Kelas respons transaksi profil. |
+| [SecurityListMessageSet](./securitylistmessageset) | Set pesan informasi keamanan. |
+| [SecurityListMessageSetV1](./securitylistmessagesetv1) | Versi 1 dari set pesan informasi keamanan. |
+| [SignonInfo](./signoninfo) | Kelas informasi masuk. |
+| [SignonMessageSet](./signonmessageset) | Set pesan masuk. |
+| [SignonMessageSetV1](./signonmessagesetv1) | Versi 1 dari set pesan masuk. |
+| [SignupMessageSet](./signupmessageset) | Set pesan pendaftaran. |
+| [SignupMessageSetV1](./signupmessagesetv1) | Versi 1 dari set pesan pendaftaran. |
+| [StopCheckProfile](./stopcheckprofile) | Kelas profil pemeriksaan berhenti. |
+| [Tax1098MessageSet](./tax1098messageset) | Set pesan pajak 1098. |
+| [Tax1098MessageSetV1](./tax1098messagesetv1) | Versi 1 dari set pesan pajak 1098.. |
+| [Tax1099MessageSet](./tax1099messageset) | Set pesan pajak 1099. |
+| [Tax1099MessageSetV1](./tax1099messagesetv1) | Versi 1 dari set pesan pajak 1099. |
+| [TaxW2MessageSet](./taxw2messageset) | Set pesan pajak W2. |
+| [TaxW2MessageSetV1](./taxw2messagesetv1) | Versi 1 dari set pesan pajak W2. |
+| [TransferProfile](./transferprofile) | Kelas profil transfer intrabank. |
+| [WebEnroll](./webenroll) | Pendaftaran berbasis web didukung. |
+| [WireTransferMessageSet](./wiretransfermessageset) | Set pesan transfer kawat. |
+| [WireTransferMessageSetV1](./wiretransfermessagesetv1) | Versi 1 dari set pesan transfer kawat. |
+## Enumerasi
 
-| Pencacahan | Keterangan |
+| Enumerasi | Deskripsi |
 | --- | --- |
-| [CharTypeEnum](./chartypeenum/) | Ketik enum karakter yang diperbolehkan dalam kata sandi. |
-| [ClientRoutingEnum](./clientroutingenum/) | Enum perutean klien. |
-| [DaysEnum](./daysenum/) | Jumlah hari dalam seminggu. |
-| [SecurityEnum](./securityenum/) | Tingkat keamanan enum. |
-| [SyncEnum](./syncenum/) | Enum mode sinkronisasi. |
+| [CharTypeEnum](./chartypeenum) | Enum tipe karakter yang diizinkan dalam kata sandi. |
+| [ClientRoutingEnum](./clientroutingenum) | Enum perutean klien. |
+| [DaysEnum](./daysenum) | Enum hari dalam minggu. |
+| [SecurityEnum](./securityenum) | Enum tingkat keamanan. |
+| [SyncEnum](./syncenum) | Enum mode sinkronisasi. |
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

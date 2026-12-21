@@ -1,23 +1,23 @@
 ---
-title: Fact.Id
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Fact Properti. Mendapat atau menyetel id dari fakta.
+title: "Id"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur id fakta."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.xbrl/fact/id/
 ---
 ## Fact.Id property
 
-Mendapat atau menyetel id dari fakta.
+Mendapatkan atau mengatur id fakta.
 
 ```csharp
 public string Id { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Fact](../)
-* ruang nama [Aspose.Finance.Xbrl](../../fact/)
-* perakitan [Aspose.Finance](../../../)
+* class [Fact](../../fact)
+* namespace [Aspose.Finance.Xbrl](../../fact)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

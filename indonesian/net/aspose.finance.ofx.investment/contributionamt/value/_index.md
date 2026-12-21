@@ -1,23 +1,23 @@
 ---
-title: ContributionAmt.Value
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ContributionAmt Properti. Mendapat atau menetapkan nilai.
+title: "Nilai"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nilai."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.investment/contributionamt/value/
 ---
 ## ContributionAmt.Value property
 
-Mendapat atau menetapkan nilai.
+Mendapatkan atau mengatur nilai.
 
 ```csharp
 public string Value { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ContributionAmt](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../contributionamt/)
-* perakitan [Aspose.Finance](../../../)
+* class [ContributionAmt](../../contributionamt)
+* namespace [Aspose.Finance.Ofx.Investment](../../contributionamt)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

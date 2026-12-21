@@ -1,24 +1,24 @@
 ---
-title: PresentmentNotifyResponse.PresentmentDeliveryId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentmentNotifyResponse Properti. Mendapat atau menyetelPresentmentDeliveryId .
+title: "PresentmentDeliveryId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur PresentmentDeliveryIdaspose.finance.ofx.billerdelivery/presentmentnotifyresponse/presentmentdeliveryid."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.billerdelivery/presentmentnotifyresponse/presentmentdeliveryid/
 ---
 ## PresentmentNotifyResponse.PresentmentDeliveryId property
 
-Mendapat atau menyetel`PresentmentDeliveryId` .
+Mendapatkan atau mengatur `PresentmentDeliveryId`.
 
 ```csharp
 public PresentmentDeliveryId PresentmentDeliveryId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PresentmentDeliveryId](../../presentmentdeliveryid/)
-* class [PresentmentNotifyResponse](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../presentmentnotifyresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [PresentmentDeliveryId](../../presentmentdeliveryid)
+* class [PresentmentNotifyResponse](../../presentmentnotifyresponse)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentnotifyresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

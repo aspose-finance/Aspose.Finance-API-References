@@ -1,24 +1,24 @@
 ---
-title: OpenOrderSellMutualFund.SellType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: OpenOrderSellMutualFund Properti. Mendapat atau menetapkan jenis penjualan.
+title: "SellType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tipe penjualan."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.investment/openordersellmutualfund/selltype/
 ---
 ## OpenOrderSellMutualFund.SellType property
 
-Mendapat atau menetapkan jenis penjualan.
+Mendapatkan atau mengatur tipe penjualan.
 
 ```csharp
 public SellTypeEnum SellType { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [SellTypeEnum](../../selltypeenum/)
-* class [OpenOrderSellMutualFund](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../openordersellmutualfund/)
-* perakitan [Aspose.Finance](../../../)
+* enum [SellTypeEnum](../../selltypeenum)
+* class [OpenOrderSellMutualFund](../../openordersellmutualfund)
+* namespace [Aspose.Finance.Ofx.Investment](../../openordersellmutualfund)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

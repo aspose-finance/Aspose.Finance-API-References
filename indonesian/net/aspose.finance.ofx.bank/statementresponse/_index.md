@@ -1,7 +1,7 @@
 ---
-title: Class StatementResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Bank.StatementResponse kelas. Kelas respons pernyataan.
+title: "StatementResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas respons pernyataan."
 type: docs
 weight: 680
 url: /id/net/aspose.finance.ofx.bank/statementresponse/
@@ -16,28 +16,28 @@ public class StatementResponse
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [StatementResponse](statementresponse/)() | Menginisialisasi instance baru dari`StatementResponse` kelas. |
+| [StatementResponse](statementresponse)() | Menginisialisasi sebuah instance baru dari kelas [`StatementResponse`](../statementresponse). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [AvailableBalance](../../aspose.finance.ofx.bank/statementresponse/availablebalance/) { get; set; } | Mendapat atau mengatur dari[`AvailableBalance`](./availablebalance/) . |
-| [BalanceList](../../aspose.finance.ofx.bank/statementresponse/balancelist/) { get; set; } | Mendapat atau menyetel koleksi dari[`Balance`](../../aspose.finance.ofx/balance/) . |
-| [BankAccountFrom](../../aspose.finance.ofx.bank/statementresponse/bankaccountfrom/) { get; set; } | Mendapat atau mengatur dari[`BankAccount`](../../aspose.finance.ofx/bankaccount/) . |
-| [BankTransactionList](../../aspose.finance.ofx.bank/statementresponse/banktransactionlist/) { get; set; } | Mendapat atau mengatur dari[`BankTransactionList`](./banktransactionlist/) . |
-| [CashAdvanceBalanceAmount](../../aspose.finance.ofx.bank/statementresponse/cashadvancebalanceamount/) { get; set; } | Mendapat atau menetapkan jumlah saldo saat ini untuk penarikan tunai pada saat pengunduhan. Hanya berlaku untuk akun CREDITLINE. |
-| [Currency](../../aspose.finance.ofx.bank/statementresponse/currency/) { get; set; } | Mendapat atau menetapkan mata uang default untuk pernyataan tersebut. |
-| [InterestRate](../../aspose.finance.ofx.bank/statementresponse/interestrate/) { get; set; } | Mendapatkan atau menetapkan suku bunga saat ini yang berlaku pada saat pengunduhan. |
-| [LedgerBalance](../../aspose.finance.ofx.bank/statementresponse/ledgerbalance/) { get; set; } | Mendapat atau mengatur dari[`LedgerBalance`](./ledgerbalance/) . |
-| [MarketingInformation](../../aspose.finance.ofx.bank/statementresponse/marketinginformation/) { get; set; } | Mendapat atau menetapkan informasi pemasaran. |
-| [PendingTransactionList](../../aspose.finance.ofx.bank/statementresponse/pendingtransactionlist/) { get; set; } | Mendapat atau mengatur dari[`PendingTransactionList`](./pendingtransactionlist/) . |
+| [AvailableBalance](../../aspose.finance.ofx.bank/statementresponse/availablebalance) { get; set; } | Mendapatkan atau mengatur nilai from dari [`AvailableBalance`](./availablebalance). |
+| [BalanceList](../../aspose.finance.ofx.bank/statementresponse/balancelist) { get; set; } | Mendapatkan atau mengatur koleksi [`Balance`](../../aspose.finance.ofx/balance). |
+| [BankAccountFrom](../../aspose.finance.ofx.bank/statementresponse/bankaccountfrom) { get; set; } | Mendapatkan atau mengatur nilai from dari [`BankAccount`](../../aspose.finance.ofx/bankaccount). |
+| [BankTransactionList](../../aspose.finance.ofx.bank/statementresponse/banktransactionlist) { get; set; } | Mendapatkan atau mengatur nilai from dari [`BankTransactionList`](./banktransactionlist). |
+| [CashAdvanceBalanceAmount](../../aspose.finance.ofx.bank/statementresponse/cashadvancebalanceamount) { get; set; } | Mendapatkan atau mengatur jumlah saldo saat ini untuk uang muka pada saat unduhan. Hanya berlaku untuk akun CREDITLINE. |
+| [Currency](../../aspose.finance.ofx.bank/statementresponse/currency) { get; set; } | Mendapatkan atau mengatur mata uang default untuk pernyataan. |
+| [InterestRate](../../aspose.finance.ofx.bank/statementresponse/interestrate) { get; set; } | Mendapatkan atau mengatur suku bunga saat ini yang berlaku pada saat unduhan. |
+| [LedgerBalance](../../aspose.finance.ofx.bank/statementresponse/ledgerbalance) { get; set; } | Mendapatkan atau mengatur nilai from dari [`LedgerBalance`](./ledgerbalance). |
+| [MarketingInformation](../../aspose.finance.ofx.bank/statementresponse/marketinginformation) { get; set; } | Mendapatkan atau mengatur informasi pemasaran. |
+| [PendingTransactionList](../../aspose.finance.ofx.bank/statementresponse/pendingtransactionlist) { get; set; } | Mendapatkan atau mengatur nilai from dari [`PendingTransactionList`](./pendingtransactionlist). |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: LastPmtInfoType.LastPaymentDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LastPmtInfoType Properti. Mendapatkan atau menetapkan tanggal pembayaran terakhir diterima untuk akun.
+title: "LastPaymentDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal pembayaran terakhir yang diterima untuk akun."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx/lastpmtinfotype/lastpaymentdate/
 ---
 ## LastPmtInfoType.LastPaymentDate property
 
-Mendapatkan atau menetapkan tanggal pembayaran terakhir diterima untuk akun.
+Mendapatkan atau mengatur tanggal pembayaran terakhir yang diterima untuk akun.
 
 ```csharp
 public string LastPaymentDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LastPmtInfoType](../)
-* ruang nama [Aspose.Finance.Ofx](../../lastpmtinfotype/)
-* perakitan [Aspose.Finance](../../../)
+* class [LastPmtInfoType](../../lastpmtinfotype)
+* namespace [Aspose.Finance.Ofx](../../lastpmtinfotype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

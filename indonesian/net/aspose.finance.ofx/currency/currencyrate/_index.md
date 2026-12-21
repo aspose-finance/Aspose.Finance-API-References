@@ -1,7 +1,7 @@
 ---
-title: Currency.CurrencyRate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Currency Properti. Mendapatkan atau mengatur rasio dalam notasi desimal.
+title: "CurrencyRate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur rasio dalam notasi desimal."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx/currency/currencyrate/
@@ -14,10 +14,10 @@ Mendapatkan atau mengatur rasio, dalam notasi desimal.
 public string CurrencyRate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Currency](../)
-* ruang nama [Aspose.Finance.Ofx](../../currency/)
-* perakitan [Aspose.Finance](../../../)
+* class [Currency](../../currency)
+* namespace [Aspose.Finance.Ofx](../../currency)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

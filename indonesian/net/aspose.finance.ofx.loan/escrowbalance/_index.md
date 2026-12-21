@@ -1,14 +1,14 @@
 ---
-title: Class EscrowBalance
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Loan.EscrowBalance kelas. Kelas saldo eskro.
+title: "EscrowBalance"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas saldo escrow."
 type: docs
 weight: 3830
 url: /id/net/aspose.finance.ofx.loan/escrowbalance/
 ---
 ## EscrowBalance class
 
-Kelas saldo eskro.
+Kelas saldo escrow.
 
 ```csharp
 public class EscrowBalance
@@ -16,25 +16,25 @@ public class EscrowBalance
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [EscrowBalance](escrowbalance/)() | Menginisialisasi instance baru dari`EscrowBalance` kelas. |
+| [EscrowBalance](escrowbalance)() | Menginisialisasi instance baru dari kelas [`EscrowBalance`](../escrowbalance). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BalanceAmount](../../aspose.finance.ofx.loan/escrowbalance/balanceamount/) { get; set; } | Mendapat atau menetapkan jumlah total yang disimpan di escrow. |
-| [DateAsOf](../../aspose.finance.ofx.loan/escrowbalance/dateasof/) { get; set; } | Mendapat atau mengatur tanggal saldo escrow |
-| [EscrowFeesBalance](../../aspose.finance.ofx.loan/escrowbalance/escrowfeesbalance/) { get; set; } | Mendapat atau menetapkan saldo biaya yang disimpan di escrow. |
-| [EscrowInsuranceBalance](../../aspose.finance.ofx.loan/escrowbalance/escrowinsurancebalance/) { get; set; } | Mendapat atau mengatur saldo asuransi yang disimpan di escrow. |
-| [EscrowOtherBalance](../../aspose.finance.ofx.loan/escrowbalance/escrowotherbalance/) { get; set; } | Mendapat atau mengatur saldo dari jumlah lain yang disimpan di escrow. |
-| [EscrowPMIBalance](../../aspose.finance.ofx.loan/escrowbalance/escrowpmibalance/) { get; set; } | Mendapat atau mengatur saldo PMI yang disimpan di escrow. |
-| [EscrowTaxBalance](../../aspose.finance.ofx.loan/escrowbalance/escrowtaxbalance/) { get; set; } | Mendapat atau menetapkan saldo pajak yang ditahan di escrow. |
+| [BalanceAmount](../../aspose.finance.ofx.loan/escrowbalance/balanceamount) { get; set; } | Mendapatkan atau mengatur jumlah total yang disimpan dalam escrow. |
+| [DateAsOf](../../aspose.finance.ofx.loan/escrowbalance/dateasof) { get; set; } | Mendapatkan atau mengatur tanggal saldo escrow |
+| [EscrowFeesBalance](../../aspose.finance.ofx.loan/escrowbalance/escrowfeesbalance) { get; set; } | Mendapatkan atau mengatur saldo biaya yang disimpan dalam escrow. |
+| [EscrowInsuranceBalance](../../aspose.finance.ofx.loan/escrowbalance/escrowinsurancebalance) { get; set; } | Mendapatkan atau mengatur saldo asuransi yang disimpan dalam escrow. |
+| [EscrowOtherBalance](../../aspose.finance.ofx.loan/escrowbalance/escrowotherbalance) { get; set; } | Mendapatkan atau mengatur saldo jumlah lain yang disimpan dalam escrow. |
+| [EscrowPMIBalance](../../aspose.finance.ofx.loan/escrowbalance/escrowpmibalance) { get; set; } | Mendapatkan atau mengatur saldo PMI yang disimpan dalam escrow. |
+| [EscrowTaxBalance](../../aspose.finance.ofx.loan/escrowbalance/escrowtaxbalance) { get; set; } | Mendapatkan atau mengatur saldo pajak yang disimpan dalam escrow. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

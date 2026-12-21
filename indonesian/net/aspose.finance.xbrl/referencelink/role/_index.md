@@ -1,23 +1,23 @@
 ---
-title: ReferenceLink.Role
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ReferenceLink Properti. Mendapat atau menetapkan peran.
+title: "Peran"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur peran."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.xbrl/referencelink/role/
 ---
 ## ReferenceLink.Role property
 
-Mendapat atau menetapkan peran.
+Mendapatkan atau mengatur peran.
 
 ```csharp
 public string Role { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ReferenceLink](../)
-* ruang nama [Aspose.Finance.Xbrl](../../referencelink/)
-* perakitan [Aspose.Finance](../../../)
+* class [ReferenceLink](../../referencelink)
+* namespace [Aspose.Finance.Xbrl](../../referencelink)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

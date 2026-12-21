@@ -1,24 +1,24 @@
 ---
-title: LoanTransactionAmount.EscrowAmount
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LoanTransactionAmount Properti. Mendapat atau menyetelEscrowAmount untuk hipotek.
+title: "EscrowAmount"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur Common.EscrowAmount untuk hipotek."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx/loantransactionamount/escrowamount/
 ---
 ## LoanTransactionAmount.EscrowAmount property
 
-Mendapat atau menyetel`EscrowAmount` untuk hipotek.
+Mendapatkan atau mengatur !:Common.EscrowAmount untuk hipotek.
 
 ```csharp
 public EscrowAmount EscrowAmount { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [EscrowAmount](../../escrowamount/)
-* class [LoanTransactionAmount](../)
-* ruang nama [Aspose.Finance.Ofx](../../loantransactionamount/)
-* perakitan [Aspose.Finance](../../../)
+* class [EscrowAmount](../../escrowamount)
+* class [LoanTransactionAmount](../../loantransactionamount)
+* namespace [Aspose.Finance.Ofx](../../loantransactionamount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

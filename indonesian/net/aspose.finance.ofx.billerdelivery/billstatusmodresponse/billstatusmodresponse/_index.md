@@ -1,23 +1,23 @@
 ---
-title: BillStatusModResponse.BillStatusModResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BillStatusModResponse konstruktor. Menginisialisasi instance baru dariBillStatusModResponse kelas.
+title: "BillStatusModResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari BillStatusModResponseaspose.finance.ofx.billerdelivery/billstatusmodresponse class."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.billerdelivery/billstatusmodresponse/billstatusmodresponse/
 ---
 ## BillStatusModResponse constructor
 
-Menginisialisasi instance baru dari[`BillStatusModResponse`](../) kelas.
+Menginisialisasi instance baru dari [`BillStatusModResponse`](../../billstatusmodresponse) class.
 
 ```csharp
 public BillStatusModResponse()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [BillStatusModResponse](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../billstatusmodresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [BillStatusModResponse](../../billstatusmodresponse)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billstatusmodresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

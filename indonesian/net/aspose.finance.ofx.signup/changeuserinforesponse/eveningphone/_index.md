@@ -1,23 +1,23 @@
 ---
-title: ChangeUserInfoResponse.EveningPhone
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ChangeUserInfoResponse Properti. Mendapat atau menyetel nomor telepon malam.
+title: "TeleponMalam"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nomor telepon malam."
 type: docs
 weight: 90
 url: /id/net/aspose.finance.ofx.signup/changeuserinforesponse/eveningphone/
 ---
 ## ChangeUserInfoResponse.EveningPhone property
 
-Mendapat atau menyetel nomor telepon malam.
+Mendapatkan atau mengatur nomor telepon malam.
 
 ```csharp
 public string EveningPhone { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ChangeUserInfoResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Signup](../../changeuserinforesponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [ChangeUserInfoResponse](../../changeuserinforesponse)
+* namespace [Aspose.Finance.Ofx.Signup](../../changeuserinforesponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

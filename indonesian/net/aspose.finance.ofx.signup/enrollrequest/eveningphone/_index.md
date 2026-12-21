@@ -1,23 +1,23 @@
 ---
-title: EnrollRequest.EveningPhone
-second_title: Aspose.Finance untuk Referensi .NET API
-description: EnrollRequest Properti. Mendapat atau menyetel nomor telepon malam.
+title: "TeleponMalam"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nomor telepon malam."
 type: docs
 weight: 110
 url: /id/net/aspose.finance.ofx.signup/enrollrequest/eveningphone/
 ---
 ## EnrollRequest.EveningPhone property
 
-Mendapat atau menyetel nomor telepon malam.
+Mendapatkan atau mengatur nomor telepon malam.
 
 ```csharp
 public string EveningPhone { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [EnrollRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Signup](../../enrollrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [EnrollRequest](../../enrollrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../enrollrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

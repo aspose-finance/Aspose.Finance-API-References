@@ -1,23 +1,23 @@
 ---
-title: GeneralSecurityInfo.Memo
-second_title: Aspose.Finance untuk Referensi .NET API
-description: GeneralSecurityInfo Properti. Mendapat atau menyetel memo.
+title: "Memo"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur memo."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx.securitieslist/generalsecurityinfo/memo/
 ---
 ## GeneralSecurityInfo.Memo property
 
-Mendapat atau menyetel memo.
+Mendapatkan atau mengatur memo.
 
 ```csharp
 public string Memo { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [GeneralSecurityInfo](../)
-* ruang nama [Aspose.Finance.Ofx.SecuritiesList](../../generalsecurityinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [GeneralSecurityInfo](../../generalsecurityinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../generalsecurityinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

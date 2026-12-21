@@ -1,14 +1,14 @@
 ---
-title: Enum CorrectiveActionEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.CorrectiveActionEnum enum. Tindakan perbaikan enum.
+title: "CorrectiveActionEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum tindakan korektif."
 type: docs
 weight: 1940
 url: /id/net/aspose.finance.ofx/correctiveactionenum/
 ---
 ## CorrectiveActionEnum enumeration
 
-Tindakan perbaikan enum.
+Enum tindakan korektif.
 
 ```csharp
 public enum CorrectiveActionEnum
@@ -16,14 +16,14 @@ public enum CorrectiveActionEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| REPLACE | `0` | Ganti |
-| DELETE | `1` | Hapus |
+| REPLACE | `0` | Replace |
+| DELETE | `1` | Delete |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

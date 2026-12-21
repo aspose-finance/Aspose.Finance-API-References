@@ -1,23 +1,23 @@
 ---
-title: PresentmentNotifyTransactionResponse.PresentmentNotifyTransactionResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentmentNotifyTransactionResponse konstruktor. Menginisialisasi instance baru dariPresentmentNotifyTransactionResponse kelas.
+title: "PresentmentNotifyTransactionResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas PresentmentNotifyTransactionResponseaspose.finance.ofx.billerdelivery/presentmentnotifytransactionresponse."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.billerdelivery/presentmentnotifytransactionresponse/presentmentnotifytransactionresponse/
 ---
 ## PresentmentNotifyTransactionResponse constructor
 
-Menginisialisasi instance baru dari[`PresentmentNotifyTransactionResponse`](../) kelas.
+Menginisialisasi instance baru dari kelas [`PresentmentNotifyTransactionResponse`](../../presentmentnotifytransactionresponse).
 
 ```csharp
 public PresentmentNotifyTransactionResponse()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PresentmentNotifyTransactionResponse](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../presentmentnotifytransactionresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [PresentmentNotifyTransactionResponse](../../presentmentnotifytransactionresponse)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentnotifytransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

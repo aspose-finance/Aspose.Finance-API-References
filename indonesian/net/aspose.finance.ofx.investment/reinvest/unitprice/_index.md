@@ -1,23 +1,23 @@
 ---
-title: Reinvest.UnitPrice
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Reinvest Properti. Mendapat atau menetapkan harga per unit yang sering dikutip. Tidak termasuk markup/markdown. Harga saham untuk saham reksa dana dan lainlain. Persentase par untuk obligasi. Per saham bukan kontrak untuk opsi.
+title: "UnitPrice"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur harga per unit yang biasanya dikutip. Tidak termasuk markup/markdown. Harga saham untuk saham, reksa dana, dan lainnya. Persentase nilai nominal untuk obligasi. Per saham, bukan kontrak untuk opsi."
 type: docs
 weight: 140
 url: /id/net/aspose.finance.ofx.investment/reinvest/unitprice/
 ---
 ## Reinvest.UnitPrice property
 
-Mendapat atau menetapkan harga per unit yang sering dikutip. Tidak termasuk markup/markdown. Harga saham untuk saham, reksa dana, dan lain-lain. Persentase par untuk obligasi. Per saham (bukan kontrak) untuk opsi.
+Mendapatkan atau mengatur harga per unit yang umum dikutip. Tidak termasuk markup/markdown. Harga saham untuk saham, reksa dana, dan lainnya. Persentase nilai nominal untuk obligasi. Per saham (bukan kontrak) untuk opsi.
 
 ```csharp
 public string UnitPrice { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Reinvest](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../reinvest/)
-* perakitan [Aspose.Finance](../../../)
+* class [Reinvest](../../reinvest)
+* namespace [Aspose.Finance.Ofx.Investment](../../reinvest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

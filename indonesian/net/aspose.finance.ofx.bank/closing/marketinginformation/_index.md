@@ -1,23 +1,23 @@
 ---
-title: Closing.MarketingInformation
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Closing Properti. Mendapat atau menetapkan informasi pemasaran.
+title: "MarketingInformation"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur informasi pemasaran."
 type: docs
 weight: 140
 url: /id/net/aspose.finance.ofx.bank/closing/marketinginformation/
 ---
 ## Closing.MarketingInformation property
 
-Mendapat atau menetapkan informasi pemasaran.
+Mendapatkan atau mengatur informasi pemasaran.
 
 ```csharp
 public string MarketingInformation { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Closing](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../closing/)
-* perakitan [Aspose.Finance](../../../)
+* class [Closing](../../closing)
+* namespace [Aspose.Finance.Ofx.Bank](../../closing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: Class XbrlDocument
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Xbrl.XbrlDocument kelas. Dokumen XBRL yang berisi satu atau lebih instance XBRL.
+title: "XbrlDocument"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Dokumen XBRL yang berisi satu atau lebih instance XBRL."
 type: docs
 weight: 8220
 url: /id/net/aspose.finance.xbrl/xbrldocument/
@@ -16,31 +16,29 @@ public class XbrlDocument
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [XbrlDocument](xbrldocument/#constructor)() | Menginisialisasi instance baru dari kelas XbrlDocument |
-| [XbrlDocument](xbrldocument/#constructor_1)(Stream) | Menginisialisasi instance baru dari kelas XbrlDocument dan membukanya dengan aliran.. |
-| [XbrlDocument](xbrldocument/#constructor_3)(string) | Menginisialisasi instance baru kelas XbrlDocument dan membuka file. |
-| [XbrlDocument](xbrldocument/#constructor_2)(Stream, LoadOptions) | Menginisialisasi instance baru dari kelas XbrlDocument dan membukanya dengan aliran.. |
-| [XbrlDocument](xbrldocument/#constructor_4)(string, LoadOptions) | Menginisialisasi instance baru kelas XbrlDocument dan membuka file. |
+| [XbrlDocument](xbrldocument#constructor)() | Menginisialisasi instance baru dari kelas XbrlDocument. |
+| [XbrlDocument](xbrldocument#constructor_1)(string) | Menginisialisasi instance baru dari kelas XbrlDocument dan membuka sebuah file. |
+| [XbrlDocument](xbrldocument#constructor_2)(string, LoadOptions) | Menginisialisasi instance baru dari kelas XbrlDocument dan membuka sebuah file. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [XbrlInstances](../../aspose.finance.xbrl/xbrldocument/xbrlinstances/) { get; } | Mendapatkan koleksi instance XBRL |
+| [XbrlInstances](../../aspose.finance.xbrl/xbrldocument/xbrlinstances) { get; } | Mendapatkan koleksi instance XBRL. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Save](../../aspose.finance.xbrl/xbrldocument/save/#save_1)(string) | Membuat dan menyimpan file XBRL ke disk. |
-| [Save](../../aspose.finance.xbrl/xbrldocument/save/#save)(Stream, SaveOptions) | Simpan XbrlDocument ke aliran. |
-| [Save](../../aspose.finance.xbrl/xbrldocument/save/#save_2)(string, SaveOptions) | Simpan XbrlDocument ke disk. |
+| [Save](../../aspose.finance.xbrl/xbrldocument/save#save_1)(string) | Membuat dan menyimpan file XBRL ke disk. |
+| [Save](../../aspose.finance.xbrl/xbrldocument/save#save)(Stream, SaveOptions) | Simpan XbrlDocument ke aliran. |
+| [Save](../../aspose.finance.xbrl/xbrldocument/save#save_2)(string, SaveOptions) | Simpan XbrlDocument ke disk. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

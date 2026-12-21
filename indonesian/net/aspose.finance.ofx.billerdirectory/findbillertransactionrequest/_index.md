@@ -1,14 +1,14 @@
 ---
-title: Class FindBillerTransactionRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.BillerDirectory.FindBillerTransactionRequest kelas. Temukan kelas permintaan transaksi biller.
+title: "FindBillerTransactionRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas permintaan transaksi pencarian penagih."
 type: docs
 weight: 1880
 url: /id/net/aspose.finance.ofx.billerdirectory/findbillertransactionrequest/
 ---
 ## FindBillerTransactionRequest class
 
-Temukan kelas permintaan transaksi biller.
+Kelas permintaan transaksi pencarian penagih.
 
 ```csharp
 public class FindBillerTransactionRequest : AbstractTransactionRequest
@@ -16,24 +16,24 @@ public class FindBillerTransactionRequest : AbstractTransactionRequest
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [FindBillerTransactionRequest](findbillertransactionrequest/)() | Menginisialisasi instance baru dari`FindBillerTransactionRequest` kelas. |
+| [FindBillerTransactionRequest](findbillertransactionrequest)() | Menginisialisasi instance baru dari kelas [`FindBillerTransactionRequest`](../findbillertransactionrequest). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie/) { get; set; } | Mendapat atau menyetel data yang akan di-echo dalam respons transaksi |
-| [FindBillerRequest](../../aspose.finance.ofx.billerdirectory/findbillertransactionrequest/findbillerrequest/) { get; set; } | Mendapat atau menyetel[`FindBillerRequest`](./findbillerrequest/) . |
-| [OfxExtension](../../aspose.finance.ofx.billerdirectory/findbillertransactionrequest/ofxextension/) { get; set; } | Mendapat atau menyetel[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber/) { get; set; } | Mendapat atau menetapkan nomor otorisasi transaksi. |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid/) { get; set; } | Mendapat atau menyetel ID unik global yang ditetapkan klien untuk transaksi ini |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | Mendapatkan atau mengatur data yang akan diulang dalam respons transaksi |
+| [FindBillerRequest](../../aspose.finance.ofx.billerdirectory/findbillertransactionrequest/findbillerrequest) { get; set; } | Mendapatkan atau mengatur [`FindBillerRequest`](./findbillerrequest). |
+| [OfxExtension](../../aspose.finance.ofx.billerdirectory/findbillertransactionrequest/ofxextension) { get; set; } | Mendapatkan atau mengatur [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | Mendapatkan atau mengatur nomor otorisasi transaksi. |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | Mendapatkan atau mengatur ID unik global yang ditetapkan klien untuk transaksi ini |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest/)
-* ruang nama [Aspose.Finance.Ofx.BillerDirectory](../../aspose.finance.ofx.billerdirectory/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../aspose.finance.ofx.billerdirectory)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

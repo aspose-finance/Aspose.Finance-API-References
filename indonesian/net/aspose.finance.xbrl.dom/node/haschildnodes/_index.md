@@ -1,23 +1,23 @@
 ---
-title: Node.HasChildNodes
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Node Properti. Mendapat apakah simpul ini memiliki turunan.
+title: "HasChildNodes"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan apakah node ini memiliki anak."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.xbrl.dom/node/haschildnodes/
 ---
 ## Node.HasChildNodes property
 
-Mendapat apakah simpul ini memiliki turunan.
+Mendapatkan apakah node ini memiliki anak.
 
 ```csharp
 public bool HasChildNodes { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Node](../)
-* ruang nama [Aspose.Finance.Xbrl.Dom](../../node/)
-* perakitan [Aspose.Finance](../../../)
+* class [Node](../../node)
+* namespace [Aspose.Finance.Xbrl.Dom](../../node)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

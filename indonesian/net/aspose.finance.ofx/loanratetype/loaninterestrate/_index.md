@@ -1,23 +1,23 @@
 ---
-title: LoanRateType.LoanInterestRate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LoanRateType Properti. Mendapat atau menetapkan suku bunga pinjaman saat ini.
+title: "LoanInterestRate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur suku bunga pinjaman saat ini."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx/loanratetype/loaninterestrate/
 ---
 ## LoanRateType.LoanInterestRate property
 
-Mendapat atau menetapkan suku bunga pinjaman saat ini.
+Mendapatkan atau mengatur suku bunga pinjaman saat ini.
 
 ```csharp
 public string LoanInterestRate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LoanRateType](../)
-* ruang nama [Aspose.Finance.Ofx](../../loanratetype/)
-* perakitan [Aspose.Finance](../../../)
+* class [LoanRateType](../../loanratetype)
+* namespace [Aspose.Finance.Ofx](../../loanratetype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

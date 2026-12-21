@@ -1,23 +1,23 @@
 ---
-title: OfxElementType.TagValue
-second_title: Aspose.Finance untuk Referensi .NET API
-description: OfxElementType Properti. Mendapat atau menyetel nilai data elemen khusus.
+title: "TagValue"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nilai data elemen khusus."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx/ofxelementtype/tagvalue/
 ---
 ## OfxElementType.TagValue property
 
-Mendapat atau menyetel nilai data elemen khusus.
+Mendapatkan atau mengatur nilai data elemen khusus.
 
 ```csharp
 public string TagValue { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [OfxElementType](../)
-* ruang nama [Aspose.Finance.Ofx](../../ofxelementtype/)
-* perakitan [Aspose.Finance](../../../)
+* class [OfxElementType](../../ofxelementtype)
+* namespace [Aspose.Finance.Ofx](../../ofxelementtype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

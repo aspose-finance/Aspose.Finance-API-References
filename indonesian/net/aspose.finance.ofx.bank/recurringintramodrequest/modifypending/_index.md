@@ -1,23 +1,23 @@
 ---
-title: RecurringIntraModRequest.ModifyPending
-second_title: Aspose.Finance untuk Referensi .NET API
-description: RecurringIntraModRequest Properti. Mendapat atau menyetel flag pending modifikasi.
+title: "ModifyPending"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur flag modifikasi tertunda."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.bank/recurringintramodrequest/modifypending/
 ---
 ## RecurringIntraModRequest.ModifyPending property
 
-Mendapat atau menyetel flag pending modifikasi.
+Mendapatkan atau mengatur flag modifikasi tertunda.
 
 ```csharp
 public bool ModifyPending { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [RecurringIntraModRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../recurringintramodrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [RecurringIntraModRequest](../../recurringintramodrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../recurringintramodrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

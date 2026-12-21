@@ -1,58 +1,58 @@
 ---
-title: SchemaRefCollection.Add
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SchemaRefCollection metode. Tambahkan aSchemaRefke koleksi.
+title: "Tambah"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Tambahkan SchemaRefaspose.finance.xbrl/schemaref ke koleksi."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.xbrl/schemarefcollection/add/
 ---
 ## Add(string, string, string) {#add_1}
 
-Tambahkan a[`SchemaRef`](../../schemaref/)ke koleksi.
+Tambahkan [`SchemaRef`](../../schemaref) ke koleksi.
 
 ```csharp
 public int Add(string href, string namespacePrefix, string namspaceUri)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| href | String | Referensi skema URI href. |
+| href | String | URI href referensi skema. |
 | namespacePrefix | String | Awalan namespace referensi skema |
 | namspaceUri | String | URI namespace referensi skema. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-[`SchemaRef`](../../schemaref/) indeks objek.
+[`SchemaRef`](../../schemaref) object index.
 
-### Lihat juga
+### Lihat Juga
 
-* class [SchemaRefCollection](../)
-* ruang nama [Aspose.Finance.Xbrl](../../schemarefcollection/)
-* perakitan [Aspose.Finance](../../../)
+* class [SchemaRefCollection](../../schemarefcollection)
+* namespace [Aspose.Finance.Xbrl](../../schemarefcollection)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
 ## Add(string, string) {#add}
 
-Tambahkan a[`SchemaRef`](../../schemaref/)ke koleksi.
+Tambahkan [`SchemaRef`](../../schemaref) ke koleksi.
 
 ```csharp
 public int Add(string href, string namespacePrefix)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| href | String | Referensi skema URI href. |
+| href | String | URI href referensi skema. |
 | namespacePrefix | String | Awalan namespace referensi skema |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-[`SchemaRef`](../../schemaref/) indeks objek.
+[`SchemaRef`](../../schemaref) object index.
 
-### Lihat juga
+### Lihat Juga
 
-* class [SchemaRefCollection](../)
-* ruang nama [Aspose.Finance.Xbrl](../../schemarefcollection/)
-* perakitan [Aspose.Finance](../../../)
+* class [SchemaRefCollection](../../schemarefcollection)
+* namespace [Aspose.Finance.Xbrl](../../schemarefcollection)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

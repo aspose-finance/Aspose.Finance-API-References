@@ -1,14 +1,14 @@
 ---
-title: Class PaymentProcessingStatus
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.BillPay.PaymentProcessingStatus kelas. Kelas berisi status pemrosesan saat ini untuk pembayaran. Kelas ini dimaksudkan untuk menjelaskan perubahan status pada pembayaran terkait setelah dibuat.
+title: "PaymentProcessingStatus"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas ini berisi status pemrosesan terkini untuk sebuah pembayaran. Kelas ini dimaksudkan untuk menggambarkan perubahan status pada pembayaran terkait setelah dibuat."
 type: docs
 weight: 1210
 url: /id/net/aspose.finance.ofx.billpay/paymentprocessingstatus/
 ---
 ## PaymentProcessingStatus class
 
-Kelas berisi status pemrosesan saat ini untuk pembayaran. Kelas ini dimaksudkan untuk menjelaskan perubahan status pada pembayaran terkait setelah dibuat.
+Kelas ini berisi status pemrosesan terkini untuk sebuah pembayaran. Kelas ini dimaksudkan untuk menggambarkan perubahan status pada pembayaran terkait setelah dibuat.
 
 ```csharp
 public class PaymentProcessingStatus
@@ -16,20 +16,20 @@ public class PaymentProcessingStatus
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [PaymentProcessingStatus](paymentprocessingstatus/)() | Menginisialisasi instance baru dari`PaymentProcessingStatus` kelas. |
+| [PaymentProcessingStatus](paymentprocessingstatus)() | Menginisialisasi sebuah instance baru dari kelas [`PaymentProcessingStatus`](../paymentprocessingstatus). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [PaymentProcessDate](../../aspose.finance.ofx.billpay/paymentprocessingstatus/paymentprocessdate/) { get; set; } | Mendapat atau menetapkan tanggal pemrosesan pembayaran. |
-| [PaymentProcessStatusCode](../../aspose.finance.ofx.billpay/paymentprocessingstatus/paymentprocessstatuscode/) { get; set; } | Mendapat atau menyetel kode status pemrosesan pembayaran. |
+| [PaymentProcessDate](../../aspose.finance.ofx.billpay/paymentprocessingstatus/paymentprocessdate) { get; set; } | Mendapatkan atau mengatur tanggal pemrosesan pembayaran. |
+| [PaymentProcessStatusCode](../../aspose.finance.ofx.billpay/paymentprocessingstatus/paymentprocessstatuscode) { get; set; } | Mendapatkan atau mengatur kode status pemrosesan pembayaran. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

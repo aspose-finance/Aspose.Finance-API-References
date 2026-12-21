@@ -1,23 +1,23 @@
 ---
-title: RecurringPaymentResponse.FinalAmount
-second_title: Aspose.Finance untuk Referensi .NET API
-description: RecurringPaymentResponse Properti. Mendapat atau menetapkan jumlah pembayaran akhir.
+title: "FinalAmount"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur jumlah pembayaran akhir."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.billpay/recurringpaymentresponse/finalamount/
 ---
 ## RecurringPaymentResponse.FinalAmount property
 
-Mendapat atau menetapkan jumlah pembayaran akhir.
+Mendapatkan atau mengatur jumlah pembayaran akhir.
 
 ```csharp
 public string FinalAmount { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [RecurringPaymentResponse](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../recurringpaymentresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [RecurringPaymentResponse](../../recurringpaymentresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymentresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

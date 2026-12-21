@@ -1,23 +1,23 @@
 ---
-title: StatementTransaction.StatementTransaction
-second_title: Aspose.Finance untuk Referensi .NET API
-description: StatementTransaction konstruktor. Menginisialisasi instance baru dariStatementTransaction kelas.
+title: "StatementTransaction"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas StatementTransactionaspose.finance.ofx/statementtransaction."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx/statementtransaction/statementtransaction/
 ---
 ## StatementTransaction constructor
 
-Menginisialisasi instance baru dari[`StatementTransaction`](../) kelas.
+Menginisialisasi instance baru dari kelas [`StatementTransaction`](../../statementtransaction).
 
 ```csharp
 public StatementTransaction()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [StatementTransaction](../)
-* ruang nama [Aspose.Finance.Ofx](../../statementtransaction/)
-* perakitan [Aspose.Finance](../../../)
+* class [StatementTransaction](../../statementtransaction)
+* namespace [Aspose.Finance.Ofx](../../statementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

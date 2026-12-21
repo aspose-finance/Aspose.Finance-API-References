@@ -1,7 +1,7 @@
 ---
-title: Class AccountInfo
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.AccountInfo kelas. Kelas informasi akun.
+title: "AccountInfo"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas informasi akun."
 type: docs
 weight: 180
 url: /id/net/aspose.finance.ofx/accountinfo/
@@ -16,23 +16,23 @@ public class AccountInfo
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [AccountInfo](accountinfo/)() | Menginisialisasi instance baru dari`AccountInfo` kelas. |
+| [AccountInfo](accountinfo)() | Menginisialisasi instance baru dari kelas [`AccountInfo`](../accountinfo). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [AccountInfos](../../aspose.finance.ofx/accountinfo/accountinfos/) { get; set; } | Mendapat atau menyetel koleksi dari[`BankAccountInfo`](../bankaccountinfo/) atau[`LoanAccountInfo`](../loanaccountinfo/) atau[`CreditCardAccountInfo`](../creditcardaccountinfo/) atau[`BillPaymentAccountInfo`](../billpaymentaccountinfo/) atau[`InvestmentAccountInfo`](../investmentaccountinfo/) atau[`PresentmentAccountInfo`](../presentmentaccountinfo/) . |
-| [Description](../../aspose.finance.ofx/accountinfo/description/) { get; set; } | Mendapat atau menyetel deskripsi akun |
-| [HolderInfo](../../aspose.finance.ofx/accountinfo/holderinfo/) { get; set; } | Mendapat atau menyetel[`HolderInfoType`](../holderinfotype/) . |
-| [Name](../../aspose.finance.ofx/accountinfo/name/) { get; set; } | Mendapat atau menyetel nama/nama panggilan yang ditentukan pengguna untuk akun. |
-| [Phone](../../aspose.finance.ofx/accountinfo/phone/) { get; set; } | Mendapat atau menyetel nomor telepon untuk akun tersebut. |
+| [AccountInfos](../../aspose.finance.ofx/accountinfo/accountinfos) { get; set; } | Mendapatkan atau mengatur koleksi [`BankAccountInfo`](../bankaccountinfo) atau [`LoanAccountInfo`](../loanaccountinfo) atau [`CreditCardAccountInfo`](../creditcardaccountinfo) atau [`BillPaymentAccountInfo`](../billpaymentaccountinfo) atau [`InvestmentAccountInfo`](../investmentaccountinfo) atau [`PresentmentAccountInfo`](../presentmentaccountinfo). |
+| [Description](../../aspose.finance.ofx/accountinfo/description) { get; set; } | Mendapatkan atau mengatur deskripsi akun |
+| [HolderInfo](../../aspose.finance.ofx/accountinfo/holderinfo) { get; set; } | Mendapatkan atau mengatur [`HolderInfoType`](../holderinfotype). |
+| [Name](../../aspose.finance.ofx/accountinfo/name) { get; set; } | Mendapatkan atau mengatur nama/alias yang didefinisikan pengguna untuk akun. |
+| [Phone](../../aspose.finance.ofx/accountinfo/phone) { get; set; } | Mendapatkan atau mengatur nomor telepon untuk akun. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

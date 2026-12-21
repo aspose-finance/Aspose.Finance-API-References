@@ -1,23 +1,23 @@
 ---
-title: LocalCacheService.Enable
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LocalCacheService Properti. Mendapat apakah layanan diaktifkan.
+title: "Aktifkan"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan apakah layanan diaktifkan."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.xbrl/localcacheservice/enable/
 ---
 ## LocalCacheService.Enable property
 
-Mendapat apakah layanan diaktifkan.
+Mendapatkan apakah layanan diaktifkan.
 
 ```csharp
 public static bool Enable { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LocalCacheService](../)
-* ruang nama [Aspose.Finance.Xbrl](../../localcacheservice/)
-* perakitan [Aspose.Finance](../../../)
+* class [LocalCacheService](../../localcacheservice)
+* namespace [Aspose.Finance.Xbrl](../../localcacheservice)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

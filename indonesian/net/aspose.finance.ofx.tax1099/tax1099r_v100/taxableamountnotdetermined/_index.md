@@ -1,23 +1,23 @@
 ---
-title: Tax1099R_V100.TaxableAmountNotDetermined
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Tax1099R_V100 Properti. Mendapat atau menetapkan jumlah kena pajak tidak ditentukan
+title: "TaxableAmountNotDetermined"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur jumlah yang dapat dikenakan pajak yang belum ditentukan"
 type: docs
 weight: 220
 url: /id/net/aspose.finance.ofx.tax1099/tax1099r_v100/taxableamountnotdetermined/
 ---
 ## Tax1099R_V100.TaxableAmountNotDetermined property
 
-Mendapat atau menetapkan jumlah kena pajak tidak ditentukan
+Mendapatkan atau mengatur jumlah yang dapat dikenakan pajak yang belum ditentukan
 
 ```csharp
 public bool TaxableAmountNotDetermined { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Tax1099R_V100](../)
-* ruang nama [Aspose.Finance.Ofx.Tax1099](../../tax1099r_v100/)
-* perakitan [Aspose.Finance](../../../)
+* class [Tax1099R_V100](../../tax1099r_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099r_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

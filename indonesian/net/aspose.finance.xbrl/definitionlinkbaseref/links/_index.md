@@ -1,24 +1,24 @@
 ---
-title: DefinitionLinkbaseRef.Links
-second_title: Aspose.Finance untuk Referensi .NET API
-description: DefinitionLinkbaseRef Properti. Mendapat koleksiDefinitionLink .
+title: "Tautan"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan koleksi dari DefinitionLinkaspose.finance.xbrl/definitionlink."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.xbrl/definitionlinkbaseref/links/
 ---
 ## DefinitionLinkbaseRef.Links property
 
-Mendapat koleksi[`DefinitionLink`](../../definitionlink/) .
+Mendapatkan koleksi dari [`DefinitionLink`](../../definitionlink).
 
 ```csharp
 public List<DefinitionLink> Links { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [DefinitionLink](../../definitionlink/)
-* class [DefinitionLinkbaseRef](../)
-* ruang nama [Aspose.Finance.Xbrl](../../definitionlinkbaseref/)
-* perakitan [Aspose.Finance](../../../)
+* class [DefinitionLink](../../definitionlink)
+* class [DefinitionLinkbaseRef](../../definitionlinkbaseref)
+* namespace [Aspose.Finance.Xbrl](../../definitionlinkbaseref)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

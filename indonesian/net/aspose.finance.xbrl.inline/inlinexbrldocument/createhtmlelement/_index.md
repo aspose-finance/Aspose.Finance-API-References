@@ -1,7 +1,7 @@
 ---
-title: InlineXbrlDocument.CreateHtmlElement
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InlineXbrlDocument metode. Membuat elemen Html.
+title: "CreateHtmlElement"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Membuat elemen Html."
 type: docs
 weight: 120
 url: /id/net/aspose.finance.xbrl.inline/inlinexbrldocument/createhtmlelement/
@@ -14,20 +14,20 @@ Membuat elemen Html.
 public HTMLElement CreateHtmlElement(string name, string prefix = null)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| name | String | Nama lokal elemen Html. |
-| prefix | String | Awalan elemen Html. |
+| nama | String | Nama lokal elemen Html. |
+| prefiks | String | Prefiks elemen Html. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
 Elemen Html yang dibuat.
 
-### Lihat juga
+### Lihat Juga
 
-* class [HTMLElement](../../../aspose.finance.xbrl.dom.html/htmlelement/)
-* class [InlineXbrlDocument](../)
-* ruang nama [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* perakitan [Aspose.Finance](../../../)
+* class [HTMLElement](../../../aspose.finance.xbrl.dom.html/htmlelement)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

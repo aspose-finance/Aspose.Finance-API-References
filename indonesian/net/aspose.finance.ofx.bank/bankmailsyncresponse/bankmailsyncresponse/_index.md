@@ -1,23 +1,23 @@
 ---
-title: BankMailSyncResponse.BankMailSyncResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BankMailSyncResponse konstruktor. Menginisialisasi instance baru dariBankMailSyncResponse kelas.
+title: "BankMailSyncResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari BankMailSyncResponseaspose.finance.ofx.bank/bankmailsyncresponse kelas."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.bank/bankmailsyncresponse/bankmailsyncresponse/
 ---
 ## BankMailSyncResponse constructor
 
-Menginisialisasi instance baru dari[`BankMailSyncResponse`](../) kelas.
+Menginisialisasi instance baru dari kelas [`BankMailSyncResponse`](../../bankmailsyncresponse).
 
 ```csharp
 public BankMailSyncResponse()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [BankMailSyncResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../bankmailsyncresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [BankMailSyncResponse](../../bankmailsyncresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../bankmailsyncresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

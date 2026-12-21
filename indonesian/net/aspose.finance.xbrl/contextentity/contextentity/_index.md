@@ -1,28 +1,28 @@
 ---
-title: ContextEntity.ContextEntity
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ContextEntity konstruktor. Menginisialisasi instance baru dariContextEntity kelas.
+title: "ContextEntity"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi sebuah instance baru dari kelas ContextEntityaspose.finance.xbrl/contextentity."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.xbrl/contextentity/contextentity/
 ---
 ## ContextEntity constructor
 
-Menginisialisasi instance baru dari[`ContextEntity`](../) kelas.
+Menginisialisasi sebuah instance baru dari kelas [`ContextEntity`](../../contextentity).
 
 ```csharp
 public ContextEntity(string identifierScheme, string identifier)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| identifierScheme | String | Skema pengenal. |
+| identifierScheme | String | Skema pengidentifikasi. |
 | identifier | String | Pengidentifikasi. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [ContextEntity](../)
-* ruang nama [Aspose.Finance.Xbrl](../../contextentity/)
-* perakitan [Aspose.Finance](../../../)
+* class [ContextEntity](../../contextentity)
+* namespace [Aspose.Finance.Xbrl](../../contextentity)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

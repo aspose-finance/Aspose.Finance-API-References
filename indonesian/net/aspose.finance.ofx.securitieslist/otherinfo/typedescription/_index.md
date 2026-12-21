@@ -1,23 +1,23 @@
 ---
-title: OtherInfo.TypeDescription
-second_title: Aspose.Finance untuk Referensi .NET API
-description: OtherInfo Properti. Mendapat atau menyetel deskripsi jenis keamanan.
+title: "TypeDescription"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur deskripsi tipe sekuritas."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.securitieslist/otherinfo/typedescription/
 ---
 ## OtherInfo.TypeDescription property
 
-Mendapat atau menyetel deskripsi jenis keamanan.
+Mendapatkan atau mengatur deskripsi tipe sekuritas.
 
 ```csharp
 public string TypeDescription { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [OtherInfo](../)
-* ruang nama [Aspose.Finance.Ofx.SecuritiesList](../../otherinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [OtherInfo](../../otherinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../otherinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

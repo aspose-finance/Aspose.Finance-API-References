@@ -1,23 +1,23 @@
 ---
-title: Text.NodeName
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Text Properti. Mendapat nama teks ini.
+title: "NodeName"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan nama teks ini."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.xbrl.dom/text/nodename/
 ---
 ## Text.NodeName property
 
-Mendapat nama teks ini.
+Mendapatkan nama teks ini.
 
 ```csharp
 public override string NodeName { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Text](../)
-* ruang nama [Aspose.Finance.Xbrl.Dom](../../text/)
-* perakitan [Aspose.Finance](../../../)
+* class [Text](../../text)
+* namespace [Aspose.Finance.Xbrl.Dom](../../text)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

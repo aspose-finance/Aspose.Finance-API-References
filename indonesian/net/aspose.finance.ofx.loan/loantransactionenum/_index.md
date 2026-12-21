@@ -1,14 +1,14 @@
 ---
-title: Enum LoanTransactionEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Loan.LoanTransactionEnum enum. Jenis transaksi pinjaman enum.
+title: "LoanTransactionEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum tipe transaksi pinjaman."
 type: docs
 weight: 4010
 url: /id/net/aspose.finance.ofx.loan/loantransactionenum/
 ---
 ## LoanTransactionEnum enumeration
 
-Jenis transaksi pinjaman enum.
+Enum tipe transaksi pinjaman.
 
 ```csharp
 public enum LoanTransactionEnum
@@ -16,20 +16,20 @@ public enum LoanTransactionEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
 | PAYMENT | `0` | Pembayaran Pinjaman - total pokok, bunga, escrow |
 | FEE | `1` | Biaya Pinjaman |
 | LATE | `2` | Biaya Keterlambatan |
-| INT | `3` | Bunga dibebankan, menambah saldo pinjaman |
-| ADVANCE | `4` | Penarikan tunai yang menambah Saldo Pokok |
-| XFER | `5` | Transfer pokok ke/dari rekening lain, pinjaman atau DDA |
-| BALLOON | `6` | Pembayaran Jumlah Balon |
+| INT | `3` | Bunga yang dikenakan, ditambahkan ke saldo pinjaman |
+| ADVANCE | `4` | Uang muka yang ditambahkan ke Saldo Pokok |
+| XFER | `5` | Transfer pokok ke/dari akun lain, pinjaman, atau DDA |
+| BALLOON | `6` | Pembayaran jumlah Balloon |
 | OTHER | `7` | Lainnya |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class TaxW2TransactionResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.TaxW2.TaxW2TransactionResponse kelas. Kelas respons transaksi pajak W2
+title: "TaxW2TransactionResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas respons transaksi Tax W2"
 type: docs
 weight: 6240
 url: /id/net/aspose.finance.ofx.taxw2/taxw2transactionresponse/
 ---
 ## TaxW2TransactionResponse class
 
-Kelas respons transaksi pajak W2
+Kelas respons transaksi Tax W2
 
 ```csharp
 public class TaxW2TransactionResponse : AbstractTransactionResponse
@@ -16,23 +16,23 @@ public class TaxW2TransactionResponse : AbstractTransactionResponse
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [TaxW2TransactionResponse](taxw2transactionresponse/)() | Menginisialisasi instance baru dari`TaxW2TransactionResponse` kelas. |
+| [TaxW2TransactionResponse](taxw2transactionresponse)() | Menginisialisasi instance baru dari kelas [`TaxW2TransactionResponse`](../taxw2transactionresponse). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie/) { get; set; } | Mendapat atau menyetel data yang akan di-echo dalam respons transaksi |
-| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status/) { get; set; } | Mendapat atau menyetel[`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status/) . |
-| [TaxW2Response](../../aspose.finance.ofx.taxw2/taxw2transactionresponse/taxw2response/) { get; set; } | Mendapat atau menyetel[`TaxW2Response`](./taxw2response/) . |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid/) { get; set; } | Mendapatkan atau menyetel ID unik global yang ditetapkan klien untuk transaksi ini. |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie) { get; set; } | Mendapatkan atau mengatur data yang akan diulang dalam respons transaksi |
+| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status) { get; set; } | Mendapatkan atau mengatur [`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status). |
+| [TaxW2Response](../../aspose.finance.ofx.taxw2/taxw2transactionresponse/taxw2response) { get; set; } | Mendapatkan atau mengatur [`TaxW2Response`](./taxw2response). |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | Mendapatkan atau mengatur ID unik global yang ditetapkan klien untuk transaksi ini. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractTransactionResponse](../../aspose.finance.ofx/abstracttransactionresponse/)
-* ruang nama [Aspose.Finance.Ofx.TaxW2](../../aspose.finance.ofx.taxw2/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractTransactionResponse](../../aspose.finance.ofx/abstracttransactionresponse)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../aspose.finance.ofx.taxw2)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

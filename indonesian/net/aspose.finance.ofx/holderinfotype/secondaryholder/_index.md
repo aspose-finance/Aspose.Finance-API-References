@@ -1,24 +1,24 @@
 ---
-title: HolderInfoType.SecondaryHolder
-second_title: Aspose.Finance untuk Referensi .NET API
-description: HolderInfoType Properti. Mendapat atau menyetel sekunder dariAccountHolderType .
+title: "SecondaryHolder"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur sekunder dari AccountHolderTypeaspose.finance.ofx/accountholdertype."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx/holderinfotype/secondaryholder/
 ---
 ## HolderInfoType.SecondaryHolder property
 
-Mendapat atau menyetel sekunder dari[`AccountHolderType`](../../accountholdertype/) .
+Mendapatkan atau mengatur sekunder dari [`AccountHolderType`](../../accountholdertype).
 
 ```csharp
 public AccountHolderType SecondaryHolder { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AccountHolderType](../../accountholdertype/)
-* class [HolderInfoType](../)
-* ruang nama [Aspose.Finance.Ofx](../../holderinfotype/)
-* perakitan [Aspose.Finance](../../../)
+* class [AccountHolderType](../../accountholdertype)
+* class [HolderInfoType](../../holderinfotype)
+* namespace [Aspose.Finance.Ofx](../../holderinfotype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

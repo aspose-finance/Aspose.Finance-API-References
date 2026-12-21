@@ -1,23 +1,23 @@
 ---
-title: NodeList.Length
-second_title: Aspose.Finance untuk Referensi .NET API
-description: NodeList Properti. Mendapat jumlah node dalam daftar.
+title: "Panjang"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan jumlah node dalam daftar."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.xbrl.dom/nodelist/length/
 ---
 ## NodeList.Length property
 
-Mendapat jumlah node dalam daftar.
+Mendapatkan jumlah node dalam daftar.
 
 ```csharp
 public int Length { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [NodeList](../)
-* ruang nama [Aspose.Finance.Xbrl.Dom](../../nodelist/)
-* perakitan [Aspose.Finance](../../../)
+* class [NodeList](../../nodelist)
+* namespace [Aspose.Finance.Xbrl.Dom](../../nodelist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

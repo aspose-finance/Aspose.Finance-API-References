@@ -1,23 +1,23 @@
 ---
-title: LenderAddress.Address3
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LenderAddress Properti. Mendapat atau menetapkan alamat pemberi pinjaman baris 3.
+title: "Alamat3"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur baris alamat pemberi pinjaman 3."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.tax1098/lenderaddress/address3/
 ---
 ## LenderAddress.Address3 property
 
-Mendapat atau menetapkan alamat pemberi pinjaman, baris 3.
+Mendapatkan atau mengatur alamat pemberi pinjaman, baris 3.
 
 ```csharp
 public string Address3 { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LenderAddress](../)
-* ruang nama [Aspose.Finance.Ofx.Tax1098](../../lenderaddress/)
-* perakitan [Aspose.Finance](../../../)
+* class [LenderAddress](../../lenderaddress)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../lenderaddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

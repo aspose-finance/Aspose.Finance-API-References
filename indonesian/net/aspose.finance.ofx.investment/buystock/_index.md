@@ -1,14 +1,14 @@
 ---
-title: Class BuyStock
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Investment.BuyStock kelas. Kelas transaksi beli saham investasi.
+title: "BuyStock"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas transaksi pembelian saham investasi."
 type: docs
 weight: 2730
 url: /id/net/aspose.finance.ofx.investment/buystock/
 ---
 ## BuyStock class
 
-Kelas transaksi beli saham investasi.
+Kelas transaksi pembelian saham investasi.
 
 ```csharp
 public class BuyStock : AbstractInvestmentBuyTransaction
@@ -16,21 +16,21 @@ public class BuyStock : AbstractInvestmentBuyTransaction
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BuyStock](buystock/)() | Menginisialisasi instance baru dari`BuyStock` kelas. |
+| [BuyStock](buystock)() | Menginisialisasi instance baru dari kelas [`BuyStock`](../buystock). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BuyType](../../aspose.finance.ofx.investment/buystock/buytype/) { get; set; } | Mendapat atau menetapkan jenis pembelian. |
-| [InvestmentBuy](../../aspose.finance.ofx.investment/abstractinvestmentbuytransaction/investmentbuy/) { get; set; } | Mendapat atau menyetel[`InvestmentBuy`](../abstractinvestmentbuytransaction/investmentbuy/) . |
+| [BuyType](../../aspose.finance.ofx.investment/buystock/buytype) { get; set; } | Mendapatkan atau mengatur jenis pembelian. |
+| [InvestmentBuy](../../aspose.finance.ofx.investment/abstractinvestmentbuytransaction/investmentbuy) { get; set; } | Mendapatkan atau mengatur [`InvestmentBuy`](../abstractinvestmentbuytransaction/investmentbuy). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractInvestmentBuyTransaction](../abstractinvestmentbuytransaction/)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractInvestmentBuyTransaction](../abstractinvestmentbuytransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

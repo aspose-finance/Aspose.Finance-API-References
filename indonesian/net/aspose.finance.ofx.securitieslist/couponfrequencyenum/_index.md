@@ -1,14 +1,14 @@
 ---
-title: Enum CouponFrequencyEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.SecuritiesList.CouponFrequencyEnum enum. Jumlah frekuensi kupon.
+title: "CouponFrequencyEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum frekuensi kupon."
 type: docs
 weight: 5040
 url: /id/net/aspose.finance.ofx.securitieslist/couponfrequencyenum/
 ---
 ## CouponFrequencyEnum enumeration
 
-Jumlah frekuensi kupon.
+Enum frekuensi kupon.
 
 ```csharp
 public enum CouponFrequencyEnum
@@ -16,17 +16,17 @@ public enum CouponFrequencyEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
 | MONTHLY | `0` | Bulanan |
-| QUARTERLY | `1` | Kuartalan |
-| SEMIANNUAL | `2` | Semesteran |
+| QUARTERLY | `1` | Triwulanan |
+| SEMIANNUAL | `2` | Setengah tahunan |
 | ANNUAL | `3` | Tahunan |
 | OTHER | `4` | Lainnya |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

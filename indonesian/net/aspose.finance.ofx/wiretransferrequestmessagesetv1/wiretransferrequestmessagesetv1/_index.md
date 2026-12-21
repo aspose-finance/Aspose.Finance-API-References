@@ -1,23 +1,23 @@
 ---
-title: WireTransferRequestMessageSetV1.WireTransferRequestMessageSetV1
-second_title: Aspose.Finance untuk Referensi .NET API
-description: WireTransferRequestMessageSetV1 konstruktor. Menginisialisasi instance baru dariWireTransferRequestMessageSetV1 kelas.
+title: "WireTransferRequestMessageSetV1"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi sebuah instance baru dari WireTransferRequestMessageSetV1aspose.finance.ofx/wiretransferrequestmessagesetv1 class."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx/wiretransferrequestmessagesetv1/wiretransferrequestmessagesetv1/
 ---
 ## WireTransferRequestMessageSetV1 constructor
 
-Menginisialisasi instance baru dari[`WireTransferRequestMessageSetV1`](../) kelas.
+Menginisialisasi sebuah instance baru dari [`WireTransferRequestMessageSetV1`](../../wiretransferrequestmessagesetv1) class.
 
 ```csharp
 public WireTransferRequestMessageSetV1()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [WireTransferRequestMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx](../../wiretransferrequestmessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [WireTransferRequestMessageSetV1](../../wiretransferrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../wiretransferrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

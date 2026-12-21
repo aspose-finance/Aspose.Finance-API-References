@@ -1,14 +1,14 @@
 ---
-title: Class RecurringInterSyncRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.InterTransfer.RecurringInterSyncRequest kelas. Kelas permintaan sinkronisasi transaksi antar bank berulang.
+title: "RecurringInterSyncRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas permintaan sinkronisasi transaksi antarbank berulang."
 type: docs
 weight: 2560
 url: /id/net/aspose.finance.ofx.intertransfer/recurringintersyncrequest/
 ---
 ## RecurringInterSyncRequest class
 
-Kelas permintaan sinkronisasi transaksi antar bank berulang.
+Kelas permintaan sinkronisasi transaksi antarbank berulang.
 
 ```csharp
 public class RecurringInterSyncRequest : AbstractSyncRequest
@@ -16,26 +16,26 @@ public class RecurringInterSyncRequest : AbstractSyncRequest
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [RecurringInterSyncRequest](recurringintersyncrequest/)() | Menginisialisasi instance baru dari`RecurringInterSyncRequest` kelas. |
+| [RecurringInterSyncRequest](recurringintersyncrequest)() | Menginisialisasi instance baru dari kelas [`RecurringInterSyncRequest`](../recurringintersyncrequest). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [AccountFrom](../../aspose.finance.ofx.intertransfer/recurringintersyncrequest/accountfrom/) { get; set; } | Mendapat atau mengatur dari[`BankAccount`](../../aspose.finance.ofx/bankaccount/) atau[`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount/) atau[`LoanAccount`](../../aspose.finance.ofx/loanaccount/) . |
-| [OfxExtension](../../aspose.finance.ofx.intertransfer/recurringintersyncrequest/ofxextension/) { get; set; } | Mendapat atau menyetel[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [RecurringInterTransactionRequests](../../aspose.finance.ofx.intertransfer/recurringintersyncrequest/recurringintertransactionrequests/) { get; set; } | Mendapat atau menyetel koleksi dari[`RecurringInterTransactionRequest`](../recurringintertransactionrequest/) . |
-| [Refresh](../../aspose.finance.ofx/abstractsyncrequest/refresh/) { get; set; } | Mendapat atau menyetel apakah meminta penyegaran status saat ini. |
-| [RejectIfMisssing](../../aspose.finance.ofx/abstractsyncrequest/rejectifmisssing/) { get; set; } | Jika ya, jangan proses permintaan jika token klien kedaluwarsa. |
-| [Token](../../aspose.finance.ofx/abstractsyncrequest/token/) { get; set; } | Mendapat atau menyetel token. |
-| [TokenOnly](../../aspose.finance.ofx/abstractsyncrequest/tokenonly/) { get; set; } | Mendapat atau menyetel apakah permintaan hanya untuk token saat ini tanpa riwayat. |
+| [AccountFrom](../../aspose.finance.ofx.intertransfer/recurringintersyncrequest/accountfrom) { get; set; } | Mendapatkan atau mengatur sumber dari [`BankAccount`](../../aspose.finance.ofx/bankaccount) atau [`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount) atau [`LoanAccount`](../../aspose.finance.ofx/loanaccount). |
+| [OfxExtension](../../aspose.finance.ofx.intertransfer/recurringintersyncrequest/ofxextension) { get; set; } | Mendapatkan atau mengatur [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [RecurringInterTransactionRequests](../../aspose.finance.ofx.intertransfer/recurringintersyncrequest/recurringintertransactionrequests) { get; set; } | Mendapatkan atau mengatur koleksi dari [`RecurringInterTransactionRequest`](../recurringintertransactionrequest). |
+| [Refresh](../../aspose.finance.ofx/abstractsyncrequest/refresh) { get; set; } | Mendapatkan atau mengatur apakah permintaan untuk menyegarkan keadaan saat ini. |
+| [RejectIfMisssing](../../aspose.finance.ofx/abstractsyncrequest/rejectifmisssing) { get; set; } | Jika ya, jangan memproses permintaan jika token klien kedaluwarsa. |
+| [Token](../../aspose.finance.ofx/abstractsyncrequest/token) { get; set; } | Mendapatkan atau mengatur token. |
+| [TokenOnly](../../aspose.finance.ofx/abstractsyncrequest/tokenonly) { get; set; } | Mendapatkan atau mengatur apakah permintaan hanya untuk token saat ini tanpa riwayat. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractSyncRequest](../../aspose.finance.ofx/abstractsyncrequest/)
-* ruang nama [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractSyncRequest](../../aspose.finance.ofx/abstractsyncrequest)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

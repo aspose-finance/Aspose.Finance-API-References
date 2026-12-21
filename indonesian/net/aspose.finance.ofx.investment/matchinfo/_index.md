@@ -1,14 +1,14 @@
 ---
-title: Class MatchInfo
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Investment.MatchInfo kelas. Kelas ini berisi informasi kecocokan pemberi kerja.
+title: "MatchInfo"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas ini berisi informasi pencocokan pemberi kerja."
 type: docs
 weight: 3220
 url: /id/net/aspose.finance.ofx.investment/matchinfo/
 ---
 ## MatchInfo class
 
-Kelas ini berisi informasi kecocokan pemberi kerja.
+Kelas ini berisi informasi pencocokan pemberi kerja.
 
 ```csharp
 public class MatchInfo
@@ -16,24 +16,24 @@ public class MatchInfo
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [MatchInfo](matchinfo/)() | Menginisialisasi instance baru dari`MatchInfo` kelas. |
+| [MatchInfo](matchinfo)() | Menginisialisasi sebuah instance baru dari kelas [`MatchInfo`](../matchinfo). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BaseMatchAmount](../../aspose.finance.ofx.investment/matchinfo/basematchamount/) { get; set; } | Mendapat atau menetapkan jumlah dolar tetap yang disumbangkan oleh pemberi kerja jika karyawan berpartisipasi dalam rencana tersebut. |
-| [BaseMatchPercent](../../aspose.finance.ofx.investment/matchinfo/basematchpercent/) { get; set; } | Mendapat atau menetapkan persentase tetap dari gaji karyawan yang cocok jika karyawan berpartisipasi dalam rencana tersebut. |
-| [MatchPercent](../../aspose.finance.ofx.investment/matchinfo/matchpercent/) { get; set; } | Mendapat atau menetapkan persentase kontribusi karyawan yang cocok. |
-| [MaxMatchAmount](../../aspose.finance.ofx.investment/matchinfo/maxmatchamount/) { get; set; } | Mendapat atau menetapkan jumlah kontribusi pemberi kerja maksimum dalam setiap tahun. |
-| [MaxMatchPercent](../../aspose.finance.ofx.investment/matchinfo/maxmatchpercent/) { get; set; } | Mendapat atau menetapkan persentase kontribusi pemberi kerja maksimum saat ini. |
-| [StartOfYear](../../aspose.finance.ofx.investment/matchinfo/startofyear/) { get; set; } | Mendapat atau menyetel spesifikasi saat kontribusi pemberi kerja maks disetel ulang. Beberapa paket memiliki maksimum berdasarkan tahun fiskal perusahaan bukan daripada tahun kalender.Asumsikan tahun kalender jika dihilangkan.Hanya bulan dan hari (MMDD) yang digunakan; tahun(YYYY) dan waktu diabaikan. |
+| [BaseMatchAmount](../../aspose.finance.ofx.investment/matchinfo/basematchamount) { get; set; } | Mendapatkan atau mengatur jumlah dolar tetap yang disumbangkan oleh pemberi kerja jika karyawan berpartisipasi dalam rencana sama sekali. |
+| [BaseMatchPercent](../../aspose.finance.ofx.investment/matchinfo/basematchpercent) { get; set; } | Mendapatkan atau mengatur persentase tetap dari gaji karyawan yang dicocokkan jika karyawan berpartisipasi dalam rencana sama sekali. |
+| [MatchPercent](../../aspose.finance.ofx.investment/matchinfo/matchpercent) { get; set; } | Mendapatkan atau mengatur persentase kontribusi karyawan yang dicocokkan. |
+| [MaxMatchAmount](../../aspose.finance.ofx.investment/matchinfo/maxmatchamount) { get; set; } | Mendapatkan atau mengatur jumlah kontribusi maksimum pemberi kerja dalam tahun apa pun. |
+| [MaxMatchPercent](../../aspose.finance.ofx.investment/matchinfo/maxmatchpercent) { get; set; } | Mendapatkan atau mengatur persentase maksimum kontribusi pemberi kerja saat ini. |
+| [StartOfYear](../../aspose.finance.ofx.investment/matchinfo/startofyear) { get; set; } | Mendapatkan atau mengatur spesifikasi kapan maksimum kontribusi pemberi kerja direset. Beberapa rencana memiliki batas maksimum berdasarkan tahun fiskal perusahaan daripada tahun kalender. Asumsikan tahun kalender jika dihilangkan. Hanya bulan dan hari (MMDD) yang digunakan; tahun (YYYY) dan waktu diabaikan. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

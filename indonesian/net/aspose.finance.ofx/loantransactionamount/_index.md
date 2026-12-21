@@ -1,7 +1,7 @@
 ---
-title: Class LoanTransactionAmount
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.LoanTransactionAmount kelas. Kelas jumlah transaksi pinjaman.
+title: "LoanTransactionAmount"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas jumlah transaksi pinjaman."
 type: docs
 weight: 4150
 url: /id/net/aspose.finance.ofx/loantransactionamount/
@@ -16,22 +16,22 @@ public class LoanTransactionAmount
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [LoanTransactionAmount](loantransactionamount/)() | Menginisialisasi instance baru dari`LoanTransactionAmount` kelas. |
+| [LoanTransactionAmount](loantransactionamount)() | Menginisialisasi instance baru dari kelas [`LoanTransactionAmount`](../loantransactionamount). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [EscrowAmount](../../aspose.finance.ofx/loantransactionamount/escrowamount/) { get; set; } | Mendapat atau menyetel[`EscrowAmount`](./escrowamount/) untuk hipotek. |
-| [Insurance](../../aspose.finance.ofx/loantransactionamount/insurance/) { get; set; } | Mendapat atau menetapkan asuransi jiwa, kecelakaan, kesehatan pinjaman. |
-| [InterestAmount](../../aspose.finance.ofx/loantransactionamount/interestamount/) { get; set; } | Mendapat atau menetapkan jumlah pembayaran yang diterapkan pada bunga. |
-| [PrincipalAmount](../../aspose.finance.ofx/loantransactionamount/principalamount/) { get; set; } | Mendapat atau menetapkan jumlah pembayaran yang diterapkan ke pokok. |
+| [EscrowAmount](../../aspose.finance.ofx/loantransactionamount/escrowamount) { get; set; } | Mendapatkan atau mengatur !:Common.EscrowAmount untuk hipotek. |
+| [Insurance](../../aspose.finance.ofx/loantransactionamount/insurance) { get; set; } | Mendapatkan atau mengatur asuransi jiwa, kecelakaan, kesehatan pada pinjaman. |
+| [InterestAmount](../../aspose.finance.ofx/loantransactionamount/interestamount) { get; set; } | Mendapatkan atau mengatur jumlah pembayaran yang diterapkan pada bunga. |
+| [PrincipalAmount](../../aspose.finance.ofx/loantransactionamount/principalamount) { get; set; } | Mendapatkan atau mengatur jumlah pembayaran yang diterapkan pada pokok. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

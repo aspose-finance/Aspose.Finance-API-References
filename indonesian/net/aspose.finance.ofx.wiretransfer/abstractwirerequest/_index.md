@@ -1,22 +1,22 @@
 ---
-title: Class AbstractWireRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.WireTransfer.AbstractWireRequest kelas. Kelas dasar abstrak untuk kelas terkait permintaan kabel.
+title: "AbstractWireRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas dasar abstrak untuk kelas terkait permintaan wire."
 type: docs
 weight: 6340
 url: /id/net/aspose.finance.ofx.wiretransfer/abstractwirerequest/
 ---
 ## AbstractWireRequest class
 
-Kelas dasar abstrak untuk kelas terkait permintaan kabel.
+Kelas dasar abstrak untuk kelas terkait permintaan wire.
 
 ```csharp
 public abstract class AbstractWireRequest
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.WireTransfer](../../aspose.finance.ofx.wiretransfer/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../aspose.finance.ofx.wiretransfer)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

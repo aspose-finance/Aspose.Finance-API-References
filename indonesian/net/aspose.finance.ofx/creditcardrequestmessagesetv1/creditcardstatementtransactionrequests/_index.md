@@ -1,25 +1,25 @@
 ---
-title: CreditcardRequestMessageSetV1.CreditCardStatementTransactionRequests
-second_title: Aspose.Finance untuk Referensi .NET API
-description: CreditcardRequestMessageSetV1 Properti. Mendapat atau menyetel koleksi dariCreditCardStatementTransactionRequest .
+title: "CreditCardStatementTransactionRequests"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi CreditCardStatementTransactionRequestaspose.finance.ofx.creditcard/creditcardstatementtransactionrequest."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx/creditcardrequestmessagesetv1/creditcardstatementtransactionrequests/
 ---
 ## CreditcardRequestMessageSetV1.CreditCardStatementTransactionRequests property
 
-Mendapat atau menyetel koleksi dari[`CreditCardStatementTransactionRequest`](../../../aspose.finance.ofx.creditcard/creditcardstatementtransactionrequest/) .
+Mendapatkan atau mengatur koleksi [`CreditCardStatementTransactionRequest`](../../../aspose.finance.ofx.creditcard/creditcardstatementtransactionrequest).
 
 ```csharp
 public List<CreditCardStatementTransactionRequest> 
     CreditCardStatementTransactionRequests { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [CreditCardStatementTransactionRequest](../../../aspose.finance.ofx.creditcard/creditcardstatementtransactionrequest/)
-* class [CreditcardRequestMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx](../../creditcardrequestmessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [CreditCardStatementTransactionRequest](../../../aspose.finance.ofx.creditcard/creditcardstatementtransactionrequest)
+* class [CreditcardRequestMessageSetV1](../../creditcardrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../creditcardrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

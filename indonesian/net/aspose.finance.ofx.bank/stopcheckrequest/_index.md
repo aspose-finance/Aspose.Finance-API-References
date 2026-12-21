@@ -1,14 +1,14 @@
 ---
-title: Class StopCheckRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Bank.StopCheckRequest kelas. Hentikan pemeriksaan kelas permintaan.
+title: "StopCheckRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas permintaan pemeriksaan berhenti."
 type: docs
 weight: 720
 url: /id/net/aspose.finance.ofx.bank/stopcheckrequest/
 ---
 ## StopCheckRequest class
 
-Hentikan pemeriksaan kelas permintaan.
+Kelas permintaan pemeriksaan berhenti.
 
 ```csharp
 public class StopCheckRequest
@@ -16,20 +16,20 @@ public class StopCheckRequest
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [StopCheckRequest](stopcheckrequest/)() | Menginisialisasi instance baru dari`StopCheckRequest` kelas. |
+| [StopCheckRequest](stopcheckrequest)() | Menginisialisasi sebuah instance baru dari kelas [`StopCheckRequest`](../stopcheckrequest). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BankAccountFrom](../../aspose.finance.ofx.bank/stopcheckrequest/bankaccountfrom/) { get; set; } | Mendapat atau mengatur dari[`BankAccount`](../../aspose.finance.ofx/bankaccount/) . |
-| [CheckInfo](../../aspose.finance.ofx.bank/stopcheckrequest/checkinfo/) { get; set; } | Mendapat atau menyetel informasi cek,[`CheckRange`](../checkrange/) atau[`CheckDescription`](../checkdescription/) . |
+| [BankAccountFrom](../../aspose.finance.ofx.bank/stopcheckrequest/bankaccountfrom) { get; set; } | Mendapatkan atau mengatur nilai from dari [`BankAccount`](../../aspose.finance.ofx/bankaccount). |
+| [CheckInfo](../../aspose.finance.ofx.bank/stopcheckrequest/checkinfo) { get; set; } | Mendapatkan atau mengatur informasi cek, [`CheckRange`](../checkrange) atau [`CheckDescription`](../checkdescription). |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

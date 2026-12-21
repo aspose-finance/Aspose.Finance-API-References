@@ -1,14 +1,14 @@
 ---
-title: Class AbstractResponseMessageSet
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.AbstractResponseMessageSet kelas. Kelas dasar abstrak untuk semua kelas kumpulan pesan respons.
+title: "AbstractResponseMessageSet"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas dasar abstrak untuk semua kelas set pesan respons."
 type: docs
 weight: 80
 url: /id/net/aspose.finance.ofx/abstractresponsemessageset/
 ---
 ## AbstractResponseMessageSet class
 
-Kelas dasar abstrak untuk semua kelas kumpulan pesan respons.
+Kelas dasar abstrak untuk semua kelas set pesan respons.
 
 ```csharp
 public class AbstractResponseMessageSet : AbstractTopLevelMessageSet
@@ -16,14 +16,14 @@ public class AbstractResponseMessageSet : AbstractTopLevelMessageSet
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [AbstractResponseMessageSet](abstractresponsemessageset/)() | Konstruktor default. |
+| [AbstractResponseMessageSet](abstractresponsemessageset)() | Konstruktor default. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractTopLevelMessageSet](../abstracttoplevelmessageset/)
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractTopLevelMessageSet](../abstracttoplevelmessageset)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

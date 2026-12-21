@@ -1,23 +1,23 @@
 ---
-title: Tax1099OID_V100.ForeignAccountTaxComplianceAct
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Tax1099OID_V100 Properti. Mendapat atau menetapkan UndangUndang Kepatuhan Pajak Rekening Asing.
+title: "ForeignAccountTaxComplianceAct"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur Undang-Undang Kepatuhan Pajak Rekening Asing."
 type: docs
 weight: 70
 url: /id/net/aspose.finance.ofx.tax1099/tax1099oid_v100/foreignaccounttaxcomplianceact/
 ---
 ## Tax1099OID_V100.ForeignAccountTaxComplianceAct property
 
-Mendapat atau menetapkan Undang-Undang Kepatuhan Pajak Rekening Asing.
+Mendapatkan atau mengatur Undang-Undang Kepatuhan Pajak Rekening Asing.
 
 ```csharp
 public bool ForeignAccountTaxComplianceAct { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Tax1099OID_V100](../)
-* ruang nama [Aspose.Finance.Ofx.Tax1099](../../tax1099oid_v100/)
-* perakitan [Aspose.Finance](../../../)
+* class [Tax1099OID_V100](../../tax1099oid_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099oid_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

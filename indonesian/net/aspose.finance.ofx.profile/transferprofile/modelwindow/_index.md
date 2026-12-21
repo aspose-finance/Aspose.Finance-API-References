@@ -1,23 +1,23 @@
 ---
-title: TransferProfile.ModelWindow
-second_title: Aspose.Finance untuk Referensi .NET API
-description: TransferProfile Properti. Mendapat atau menyetel jendela model jumlah hari sebelum transaksi berulang dijadwalkan untuk diproses yang dibuat pada sistem
+title: "ModelWindow"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur jendela model jumlah hari sebelum transaksi berulang dijadwalkan untuk diproses yang diinstansiasi pada sistem"
 type: docs
 weight: 110
 url: /id/net/aspose.finance.ofx.profile/transferprofile/modelwindow/
 ---
 ## TransferProfile.ModelWindow property
 
-Mendapat atau menyetel jendela model, jumlah hari sebelum transaksi berulang dijadwalkan untuk diproses yang dibuat pada sistem
+Mendapatkan atau mengatur jendela model, jumlah hari sebelum transaksi berulang dijadwalkan untuk diproses sehingga diinstansiasi pada sistem
 
 ```csharp
 public string ModelWindow { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [TransferProfile](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../transferprofile/)
-* perakitan [Aspose.Finance](../../../)
+* class [TransferProfile](../../transferprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../transferprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

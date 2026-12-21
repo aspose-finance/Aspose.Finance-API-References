@@ -1,23 +1,23 @@
 ---
-title: MessageSetCore.ServiceProviderName
-second_title: Aspose.Finance untuk Referensi .NET API
-description: MessageSetCore Properti. Mendapat atau menyetel nama penyedia layanan.
+title: "ServiceProviderName"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nama penyedia layanan."
 type: docs
 weight: 70
 url: /id/net/aspose.finance.ofx.profile/messagesetcore/serviceprovidername/
 ---
 ## MessageSetCore.ServiceProviderName property
 
-Mendapat atau menyetel nama penyedia layanan.
+Mendapatkan atau mengatur nama penyedia layanan.
 
 ```csharp
 public string ServiceProviderName { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [MessageSetCore](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../messagesetcore/)
-* perakitan [Aspose.Finance](../../../)
+* class [MessageSetCore](../../messagesetcore)
+* namespace [Aspose.Finance.Ofx.Profile](../../messagesetcore)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

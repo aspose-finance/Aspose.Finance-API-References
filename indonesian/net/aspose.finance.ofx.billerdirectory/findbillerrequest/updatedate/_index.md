@@ -1,23 +1,23 @@
 ---
-title: FindBillerRequest.UpdateDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: FindBillerRequest Properti. Mendapat atau menyetel tanggal dan waktu perubahan terakhir ke entri biller mana pun seperti yang dilaporkan oleh server pada kueri sebelumnya.
+title: "UpdateDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal dan waktu perubahan terakhir pada entri penagih apa pun sebagaimana dilaporkan oleh server pada kueri sebelumnya."
 type: docs
 weight: 140
 url: /id/net/aspose.finance.ofx.billerdirectory/findbillerrequest/updatedate/
 ---
 ## FindBillerRequest.UpdateDate property
 
-Mendapat atau menyetel tanggal dan waktu perubahan terakhir ke entri biller mana pun seperti yang dilaporkan oleh server pada kueri sebelumnya.
+Mendapatkan atau mengatur tanggal dan waktu perubahan terakhir pada entri penagih apa pun sebagaimana dilaporkan oleh server pada kueri sebelumnya.
 
 ```csharp
 public string UpdateDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [FindBillerRequest](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [FindBillerRequest](../../findbillerrequest)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

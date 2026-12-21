@@ -1,24 +1,24 @@
 ---
-title: ChangeUserInfoTransactionResponse.ChangeUserInfoResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ChangeUserInfoTransactionResponse Properti. Mendapat atau menyetelChangeUserInfoResponse .
+title: "ChangeUserInfoResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur ChangeUserInfoResponseaspose.finance.ofx.signup/changeuserinfotransactionresponse/changeuserinforesponse."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.signup/changeuserinfotransactionresponse/changeuserinforesponse/
 ---
 ## ChangeUserInfoTransactionResponse.ChangeUserInfoResponse property
 
-Mendapat atau menyetel`ChangeUserInfoResponse` .
+Mendapatkan atau mengatur `ChangeUserInfoResponse`.
 
 ```csharp
 public ChangeUserInfoResponse ChangeUserInfoResponse { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ChangeUserInfoResponse](../../changeuserinforesponse/)
-* class [ChangeUserInfoTransactionResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Signup](../../changeuserinfotransactionresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [ChangeUserInfoResponse](../../changeuserinforesponse)
+* class [ChangeUserInfoTransactionResponse](../../changeuserinfotransactionresponse)
+* namespace [Aspose.Finance.Ofx.Signup](../../changeuserinfotransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,24 +1,24 @@
 ---
-title: PaymentInquiryTransactionResponse.PaymentInquiryResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PaymentInquiryTransactionResponse Properti. Mendapat atau menyetelPaymentInquiryResponse .
+title: "PaymentInquiryResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur PaymentInquiryResponseaspose.finance.ofx.billpay/paymentinquirytransactionresponse/paymentinquiryresponse."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.billpay/paymentinquirytransactionresponse/paymentinquiryresponse/
 ---
 ## PaymentInquiryTransactionResponse.PaymentInquiryResponse property
 
-Mendapat atau menyetel`PaymentInquiryResponse` .
+Mendapatkan atau mengatur `PaymentInquiryResponse`.
 
 ```csharp
 public PaymentInquiryResponse PaymentInquiryResponse { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PaymentInquiryResponse](../../paymentinquiryresponse/)
-* class [PaymentInquiryTransactionResponse](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../paymentinquirytransactionresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [PaymentInquiryResponse](../../paymentinquiryresponse)
+* class [PaymentInquiryTransactionResponse](../../paymentinquirytransactionresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentinquirytransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

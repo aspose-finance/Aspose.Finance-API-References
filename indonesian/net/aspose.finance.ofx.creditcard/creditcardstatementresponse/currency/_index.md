@@ -1,24 +1,24 @@
 ---
-title: CreditCardStatementResponse.Currency
-second_title: Aspose.Finance untuk Referensi .NET API
-description: CreditCardStatementResponse Properti. Mendapat atau menetapkan mata uang default untuk pernyataan tersebut.
+title: "Currency"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur mata uang default untuk pernyataan."
 type: docs
 weight: 70
 url: /id/net/aspose.finance.ofx.creditcard/creditcardstatementresponse/currency/
 ---
 ## CreditCardStatementResponse.Currency property
 
-Mendapat atau menetapkan mata uang default untuk pernyataan tersebut.
+Mendapatkan atau mengatur mata uang default untuk pernyataan.
 
 ```csharp
 public CurrencyEnum Currency { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [CurrencyEnum](../../../aspose.finance.ofx/currencyenum/)
-* class [CreditCardStatementResponse](../)
-* ruang nama [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementresponse/)
-* perakitan [Aspose.Finance](../../../)
+* enum [CurrencyEnum](../../../aspose.finance.ofx/currencyenum)
+* class [CreditCardStatementResponse](../../creditcardstatementresponse)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

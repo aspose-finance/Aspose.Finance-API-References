@@ -1,24 +1,24 @@
 ---
-title: StopCheckTransactionRequest.StopCheckRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: StopCheckTransactionRequest Properti. Mendapat atau menyetelStopCheckRequest .
+title: "StopCheckRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur StopCheckRequestaspose.finance.ofx.bank/stopchecktransactionrequest/stopcheckrequest."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.bank/stopchecktransactionrequest/stopcheckrequest/
 ---
 ## StopCheckTransactionRequest.StopCheckRequest property
 
-Mendapat atau menyetel`StopCheckRequest` .
+Mendapatkan atau mengatur `StopCheckRequest`.
 
 ```csharp
 public StopCheckRequest StopCheckRequest { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [StopCheckRequest](../../stopcheckrequest/)
-* class [StopCheckTransactionRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../stopchecktransactionrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [StopCheckRequest](../../stopcheckrequest)
+* class [StopCheckTransactionRequest](../../stopchecktransactionrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../stopchecktransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

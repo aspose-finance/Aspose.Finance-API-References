@@ -1,23 +1,23 @@
 ---
-title: BankAccount.AccountKey
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BankAccount Properti. Mendapat atau menyetel checksum.
+title: "AccountKey"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur checksum."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx/bankaccount/accountkey/
 ---
 ## BankAccount.AccountKey property
 
-Mendapat atau menyetel checksum.
+Mendapatkan atau mengatur checksum.
 
 ```csharp
 public string AccountKey { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [BankAccount](../)
-* ruang nama [Aspose.Finance.Ofx](../../bankaccount/)
-* perakitan [Aspose.Finance](../../../)
+* class [BankAccount](../../bankaccount)
+* namespace [Aspose.Finance.Ofx](../../bankaccount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

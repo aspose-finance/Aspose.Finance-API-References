@@ -1,24 +1,24 @@
 ---
-title: WireTransferResponseMessageSetV1.WireSyncResponses
-second_title: Aspose.Finance untuk Referensi .NET API
-description: WireTransferResponseMessageSetV1 Properti. Mendapat atau menyetel koleksi dariWireSyncResponse .
+title: "WireSyncResponses"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi WireSyncResponseaspose.finance.ofx.wiretransfer/wiresyncresponse."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx/wiretransferresponsemessagesetv1/wiresyncresponses/
 ---
 ## WireTransferResponseMessageSetV1.WireSyncResponses property
 
-Mendapat atau menyetel koleksi dari[`WireSyncResponse`](../../../aspose.finance.ofx.wiretransfer/wiresyncresponse/) .
+Mendapatkan atau mengatur koleksi [`WireSyncResponse`](../../../aspose.finance.ofx.wiretransfer/wiresyncresponse).
 
 ```csharp
 public List<WireSyncResponse> WireSyncResponses { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [WireSyncResponse](../../../aspose.finance.ofx.wiretransfer/wiresyncresponse/)
-* class [WireTransferResponseMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx](../../wiretransferresponsemessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [WireSyncResponse](../../../aspose.finance.ofx.wiretransfer/wiresyncresponse)
+* class [WireTransferResponseMessageSetV1](../../wiretransferresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../wiretransferresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

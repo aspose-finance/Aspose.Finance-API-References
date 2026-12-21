@@ -1,23 +1,23 @@
 ---
-title: BillPayMessageSetV1.PaymentByTransfer
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BillPayMessageSetV1 Properti. Mendapat atau menetapkan apakah pembayaran kepada penerima pembayaran diidentifikasi oleh akun tujuan
+title: "PaymentByTransfer"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur apakah pembayaran kepada penerima yang diidentifikasi melalui akun tujuan"
 type: docs
 weight: 140
 url: /id/net/aspose.finance.ofx.profile/billpaymessagesetv1/paymentbytransfer/
 ---
 ## BillPayMessageSetV1.PaymentByTransfer property
 
-Mendapat atau menetapkan apakah pembayaran kepada penerima pembayaran diidentifikasi oleh akun tujuan
+Mendapatkan atau mengatur apakah pembayaran kepada penerima yang diidentifikasi melalui akun tujuan
 
 ```csharp
 public bool PaymentByTransfer { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [BillPayMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../billpaymessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [BillPayMessageSetV1](../../billpaymessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../billpaymessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

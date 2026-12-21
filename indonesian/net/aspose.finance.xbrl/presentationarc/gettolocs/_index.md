@@ -1,28 +1,28 @@
 ---
-title: PresentationArc.GetToLocs
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentationArc metode. Mendapat koleksi dari toLoc dalamPresentationArc .
+title: "GetToLocs"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan koleksi ke Locaspose.finance.xbrl/loc dalam PresentationArcaspose.finance.xbrl/presentationarc."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.xbrl/presentationarc/gettolocs/
 ---
 ## PresentationArc.GetToLocs method
 
-Mendapat koleksi dari to[`Loc`](../../loc/) dalam[`PresentationArc`](../) .
+Mendapatkan koleksi ke [`Loc`](../../loc) dalam [`PresentationArc`](../../presentationarc).
 
 ```csharp
 public List<Loc> GetToLocs()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Koleksi ke[`Loc`](../../loc/).
+Koleksi ke [`Loc`](../../loc).
 
-### Lihat juga
+### Lihat Juga
 
-* class [Loc](../../loc/)
-* class [PresentationArc](../)
-* ruang nama [Aspose.Finance.Xbrl](../../presentationarc/)
-* perakitan [Aspose.Finance](../../../)
+* class [Loc](../../loc)
+* class [PresentationArc](../../presentationarc)
+* namespace [Aspose.Finance.Xbrl](../../presentationarc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

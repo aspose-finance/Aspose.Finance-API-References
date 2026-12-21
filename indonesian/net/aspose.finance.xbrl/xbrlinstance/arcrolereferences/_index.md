@@ -1,24 +1,24 @@
 ---
-title: XbrlInstance.ArcroleReferences
-second_title: Aspose.Finance untuk Referensi .NET API
-description: XbrlInstance Properti. Mendapat atau menyetel koleksi dariArcroleReference objek dalam instance XBRL.
+title: "ArcroleReferences"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi objek ArcroleReferenceaspose.finance.xbrl/arcrolereference dalam instance XBRL."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.xbrl/xbrlinstance/arcrolereferences/
 ---
 ## XbrlInstance.ArcroleReferences property
 
-Mendapat atau menyetel koleksi dari[`ArcroleReference`](../../arcrolereference/) objek dalam instance XBRL.
+Mendapatkan atau mengatur koleksi objek [`ArcroleReference`](../../arcrolereference) dalam instance XBRL.
 
 ```csharp
 public List<ArcroleReference> ArcroleReferences { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ArcroleReference](../../arcrolereference/)
-* class [XbrlInstance](../)
-* ruang nama [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* perakitan [Aspose.Finance](../../../)
+* class [ArcroleReference](../../arcrolereference)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

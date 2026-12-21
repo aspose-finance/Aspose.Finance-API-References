@@ -1,23 +1,23 @@
 ---
-title: StateInfo.StateTaxWithheld
-second_title: Aspose.Finance untuk Referensi .NET API
-description: StateInfo Properti. Mendapat atau menetapkan pemotongan pajak pendapatan negara.
+title: "StateTaxWithheld"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur pajak penghasilan negara yang dipotong."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.taxw2/stateinfo/statetaxwithheld/
 ---
 ## StateInfo.StateTaxWithheld property
 
-Mendapat atau menetapkan pemotongan pajak pendapatan negara.
+Mendapatkan atau mengatur pajak penghasilan negara yang dipotong.
 
 ```csharp
 public string StateTaxWithheld { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [StateInfo](../)
-* ruang nama [Aspose.Finance.Ofx.TaxW2](../../stateinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [StateInfo](../../stateinfo)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../stateinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

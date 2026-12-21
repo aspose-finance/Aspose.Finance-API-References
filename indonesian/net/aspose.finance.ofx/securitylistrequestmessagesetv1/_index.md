@@ -1,14 +1,14 @@
 ---
-title: Class SecurityListRequestMessageSetV1
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.SecurityListRequestMessageSetV1 kelas. Pesan permintaan daftar keamanan menetapkan kelas versi 1.
+title: "SecurityListRequestMessageSetV1"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas set pesan permintaan daftar sekuritas versi 1."
 type: docs
 weight: 5240
 url: /id/net/aspose.finance.ofx/securitylistrequestmessagesetv1/
 ---
 ## SecurityListRequestMessageSetV1 class
 
-Pesan permintaan daftar keamanan menetapkan kelas versi 1.
+Kelas set pesan permintaan daftar sekuritas versi 1.
 
 ```csharp
 public class SecurityListRequestMessageSetV1 : AbstractRequestMessageSet
@@ -16,20 +16,20 @@ public class SecurityListRequestMessageSetV1 : AbstractRequestMessageSet
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [SecurityListRequestMessageSetV1](securitylistrequestmessagesetv1/)() | Menginisialisasi instance baru dari`SecurityListRequestMessageSetV1` kelas. |
+| [SecurityListRequestMessageSetV1](securitylistrequestmessagesetv1)() | Menginisialisasi sebuah instance baru dari kelas [`SecurityListRequestMessageSetV1`](../securitylistrequestmessagesetv1). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [SecurityListTransactionRequests](../../aspose.finance.ofx/securitylistrequestmessagesetv1/securitylisttransactionrequests/) { get; set; } | Mendapat atau menyetel koleksi dari[`SecurityListTransactionRequest`](../../aspose.finance.ofx.securitieslist/securitylisttransactionrequest/) . |
+| [SecurityListTransactionRequests](../../aspose.finance.ofx/securitylistrequestmessagesetv1/securitylisttransactionrequests) { get; set; } | Mendapatkan atau mengatur koleksi [`SecurityListTransactionRequest`](../../aspose.finance.ofx.securitieslist/securitylisttransactionrequest). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractRequestMessageSet](../abstractrequestmessageset/)
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractRequestMessageSet](../abstractrequestmessageset)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

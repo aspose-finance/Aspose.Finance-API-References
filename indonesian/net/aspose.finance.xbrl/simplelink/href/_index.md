@@ -1,23 +1,23 @@
 ---
-title: SimpleLink.Href
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SimpleLink Properti. Mendapat atau menyetel tautan sederhana href URI.
+title: "Href"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur URI href pada tautan sederhana."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.xbrl/simplelink/href/
 ---
 ## SimpleLink.Href property
 
-Mendapat atau menyetel tautan sederhana href URI.
+Mendapatkan atau mengatur URI href pada tautan sederhana.
 
 ```csharp
 public string Href { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [SimpleLink](../)
-* ruang nama [Aspose.Finance.Xbrl](../../simplelink/)
-* perakitan [Aspose.Finance](../../../)
+* class [SimpleLink](../../simplelink)
+* namespace [Aspose.Finance.Xbrl](../../simplelink)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

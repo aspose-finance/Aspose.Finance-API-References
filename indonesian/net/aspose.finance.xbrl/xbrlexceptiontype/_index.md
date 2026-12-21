@@ -1,14 +1,14 @@
 ---
-title: Enum XbrlExceptionType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Xbrl.XbrlExceptionType enum. Merupakan kode jenis pengecualian khusus.
+title: "XbrlExceptionType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mewakili kode tipe pengecualian khusus."
 type: docs
 weight: 8240
 url: /id/net/aspose.finance.xbrl/xbrlexceptiontype/
 ---
 ## XbrlExceptionType enumeration
 
-Merupakan kode jenis pengecualian khusus.
+Mewakili kode tipe pengecualian khusus.
 
 ```csharp
 public enum XbrlExceptionType
@@ -16,13 +16,13 @@ public enum XbrlExceptionType
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
 | InvalidData | `0` | Data tidak valid. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

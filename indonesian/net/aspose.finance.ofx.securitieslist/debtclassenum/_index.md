@@ -1,7 +1,7 @@
 ---
-title: Enum DebtClassEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.SecuritiesList.DebtClassEnum enum. Enum klasifikasi utang.
+title: "DebtClassEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum klasifikasi utang."
 type: docs
 weight: 5050
 url: /id/net/aspose.finance.ofx.securitieslist/debtclassenum/
@@ -16,16 +16,16 @@ public enum DebtClassEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
 | TREASURY | `0` | Perbendaharaan |
-| MUNICIPAL | `1` | Kota |
-| CORPORATE | `2` | Perusahaan |
+| MUNICIPAL | `1` | Munisipal |
+| CORPORATE | `2` | Korporasi |
 | OTHER | `3` | Lainnya |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

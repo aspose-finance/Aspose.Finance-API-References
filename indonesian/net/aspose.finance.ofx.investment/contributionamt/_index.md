@@ -1,7 +1,7 @@
 ---
-title: Class ContributionAmt
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Investment.ContributionAmt kelas. Kelas alokasi jumlah kontribusi.
+title: "ContributionAmt"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas alokasi jumlah kontribusi."
 type: docs
 weight: 2750
 url: /id/net/aspose.finance.ofx.investment/contributionamt/
@@ -16,20 +16,20 @@ public class ContributionAmt
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ContributionAmt](contributionamt/)() | Menginisialisasi instance baru dari`ContributionAmt` kelas. |
+| [ContributionAmt](contributionamt)() | Menginisialisasi instance baru dari kelas [`ContributionAmt`](../contributionamt). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Type](../../aspose.finance.ofx.investment/contributionamt/type/) { get; set; } | Mendapat atau menetapkan jenis jumlah kontribusi. |
-| [Value](../../aspose.finance.ofx.investment/contributionamt/value/) { get; set; } | Mendapat atau menetapkan nilai. |
+| [Type](../../aspose.finance.ofx.investment/contributionamt/type) { get; set; } | Mendapatkan atau mengatur tipe jumlah kontribusi. |
+| [Value](../../aspose.finance.ofx.investment/contributionamt/value) { get; set; } | Mendapatkan atau mengatur nilai. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class PresentmentDlvProfile
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Profile.PresentmentDlvProfile kelas. Kelas profil pengiriman tagihan.
+title: "PresentmentDlvProfile"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas profil pengiriman penagih."
 type: docs
 weight: 4690
 url: /id/net/aspose.finance.ofx.profile/presentmentdlvprofile/
 ---
 ## PresentmentDlvProfile class
 
-Kelas profil pengiriman tagihan.
+Kelas profil pengiriman penagih.
 
 ```csharp
 public class PresentmentDlvProfile
@@ -16,23 +16,23 @@ public class PresentmentDlvProfile
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [PresentmentDlvProfile](presentmentdlvprofile/)() | Menginisialisasi instance baru dari`PresentmentDlvProfile` kelas. |
+| [PresentmentDlvProfile](presentmentdlvprofile)() | Menginisialisasi instance baru dari kelas [`PresentmentDlvProfile`](../presentmentdlvprofile). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [CanSupportGroupId](../../aspose.finance.ofx.profile/presentmentdlvprofile/cansupportgroupid/) { get; set; } | Mendapat atau menyetel apakah mendukung permintaan informasi akun untuk sekelompok pengguna. |
-| [CanSupportImages](../../aspose.finance.ofx.profile/presentmentdlvprofile/cansupportimages/) { get; set; } | Mendapatkan atau menyetel apakah mendukung pengiriman gambar sebagai MIME multibagian. |
-| [CanUpdatePresentmentNameAddress](../../aspose.finance.ofx.profile/presentmentdlvprofile/canupdatepresentmentnameaddress/) { get; set; } | Mendapat atau mengatur apakah mendukung pembaruan[`PresentmentNameAddress`](../../aspose.finance.ofx/presentmentnameaddress/) terkait dengan tagihan tertentu, |
-| [ProcessingDaysOffs](../../aspose.finance.ofx.profile/presentmentdlvprofile/processingdaysoffs/) { get; set; } | Mendapat atau menetapkan hari dalam seminggu saat tidak ada pemrosesan. |
-| [ProcessingEndTime](../../aspose.finance.ofx.profile/presentmentdlvprofile/processingendtime/) { get; set; } | Mendapat atau menyetel waktu hari pemrosesan hari itu berakhir. |
+| [CanSupportGroupId](../../aspose.finance.ofx.profile/presentmentdlvprofile/cansupportgroupid) { get; set; } | Mendapatkan atau mengatur apakah mendukung permintaan informasi akun untuk sekelompok pengguna. |
+| [CanSupportImages](../../aspose.finance.ofx.profile/presentmentdlvprofile/cansupportimages) { get; set; } | Mendapatkan atau mengatur apakah mendukung pengiriman gambar sebagai multipart MIME. |
+| [CanUpdatePresentmentNameAddress](../../aspose.finance.ofx.profile/presentmentdlvprofile/canupdatepresentmentnameaddress) { get; set; } | Mendapatkan atau mengatur apakah mendukung pembaruan [`PresentmentNameAddress`](../../aspose.finance.ofx/presentmentnameaddress) yang terkait dengan tagihan tertentu, |
+| [ProcessingDaysOffs](../../aspose.finance.ofx.profile/presentmentdlvprofile/processingdaysoffs) { get; set; } | Mendapatkan atau mengatur hari dalam seminggu ketika tidak ada pemrosesan. |
+| [ProcessingEndTime](../../aspose.finance.ofx.profile/presentmentdlvprofile/processingendtime) { get; set; } | Mendapatkan atau mengatur waktu pada hari tersebut ketika pemrosesan berakhir. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

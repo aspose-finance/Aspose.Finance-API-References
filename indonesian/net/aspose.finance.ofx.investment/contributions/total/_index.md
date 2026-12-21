@@ -1,23 +1,23 @@
 ---
-title: Contributions.Total
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Contributions Properti. Mendapat atau menetapkan jumlah kontribusi dari semua sumber dana.
+title: "Total"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur jumlah kontribusi dari semua sumber dana."
 type: docs
 weight: 90
 url: /id/net/aspose.finance.ofx.investment/contributions/total/
 ---
 ## Contributions.Total property
 
-Mendapat atau menetapkan jumlah kontribusi dari semua sumber dana.
+Mendapatkan atau mengatur jumlah kontribusi dari semua sumber dana.
 
 ```csharp
 public string Total { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Contributions](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../contributions/)
-* perakitan [Aspose.Finance](../../../)
+* class [Contributions](../../contributions)
+* namespace [Aspose.Finance.Ofx.Investment](../../contributions)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: PinChangeTransactionResponse.PinChangeTransactionResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PinChangeTransactionResponse konstruktor. Menginisialisasi instance baru dariPinChangeTransactionResponse kelas.
+title: "PinChangeTransactionResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari PinChangeTransactionResponseaspose.finance.ofx.signon/pinchangetransactionresponse class."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.signon/pinchangetransactionresponse/pinchangetransactionresponse/
 ---
 ## PinChangeTransactionResponse constructor
 
-Menginisialisasi instance baru dari[`PinChangeTransactionResponse`](../) kelas.
+Menginisialisasi instance baru dari [`PinChangeTransactionResponse`](../../pinchangetransactionresponse) class.
 
 ```csharp
 public PinChangeTransactionResponse()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PinChangeTransactionResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Signon](../../pinchangetransactionresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [PinChangeTransactionResponse](../../pinchangetransactionresponse)
+* namespace [Aspose.Finance.Ofx.Signon](../../pinchangetransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

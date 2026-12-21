@@ -1,14 +1,14 @@
 ---
-title: Enum XlinkType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Xbrl.XlinkType enum. Xlink type enum.
+title: "XlinkType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum tipe Xlink."
 type: docs
 weight: 8280
 url: /id/net/aspose.finance.xbrl/xlinktype/
 ---
 ## XlinkType enumeration
 
-Xlink type enum.
+Enum tipe Xlink.
 
 ```csharp
 public enum XlinkType
@@ -16,19 +16,19 @@ public enum XlinkType
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| Unspecified | `0` | Jenis tautan tidak dikenal. |
-| Simple | `1` | Jenis tautan "sederhana". |
-| Extended | `2` | Jenis tautan "diperpanjang". |
-| Locator | `3` | Jenis link "pencari lokasi". |
-| Arc | `4` | Jenis tautan "busur". |
-| Resource | `5` | Jenis tautan "sumber daya". |
-| Title | `6` | Jenis tautan "judul". |
+| Unspecified | `0` | Tipe tautan yang tidak diketahui. |
+| Simple | `1` | Tipe tautan "simple". |
+| Extended | `2` | Tipe tautan "extended". |
+| Locator | `3` | Tipe tautan "locator". |
+| Arc | `4` | Tipe tautan "arc". |
+| Resource | `5` | Tipe tautan "resource". |
+| Title | `6` | Tipe tautan "title". |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: Transfer.AverageCostBasis
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Transfer Properti. Mendapat atau menetapkan basis biaya ratarata dari posisi ini.
+title: "AverageCostBasis"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur basis biaya rata-rata posisi ini."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.investment/transfer/averagecostbasis/
 ---
 ## Transfer.AverageCostBasis property
 
-Mendapat atau menetapkan basis biaya rata-rata dari posisi ini.
+Mendapatkan atau mengatur basis biaya rata-rata posisi ini.
 
 ```csharp
 public string AverageCostBasis { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Transfer](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../transfer/)
-* perakitan [Aspose.Finance](../../../)
+* class [Transfer](../../transfer)
+* namespace [Aspose.Finance.Ofx.Investment](../../transfer)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

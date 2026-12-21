@@ -1,24 +1,24 @@
 ---
-title: MessageSetList.MessageSets
-second_title: Aspose.Finance untuk Referensi .NET API
-description: MessageSetList Properti. Mendapat atau mengatur kumpulan kumpulan pesan yang menjadi dasarAbstractMessageSet .
+title: "SetPesan"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi set pesan yang berbasis pada AbstractMessageSetaspose.finance.ofx.profile/abstractmessageset."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.profile/messagesetlist/messagesets/
 ---
 ## MessageSetList.MessageSets property
 
-Mendapat atau mengatur kumpulan kumpulan pesan yang menjadi dasar[`AbstractMessageSet`](../../abstractmessageset/) .
+Mendapatkan atau mengatur koleksi set pesan yang berbasis pada [`AbstractMessageSet`](../../abstractmessageset).
 
 ```csharp
 public List<AbstractMessageSet> MessageSets { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractMessageSet](../../abstractmessageset/)
-* class [MessageSetList](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../messagesetlist/)
-* perakitan [Aspose.Finance](../../../)
+* class [AbstractMessageSet](../../abstractmessageset)
+* class [MessageSetList](../../messagesetlist)
+* namespace [Aspose.Finance.Ofx.Profile](../../messagesetlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

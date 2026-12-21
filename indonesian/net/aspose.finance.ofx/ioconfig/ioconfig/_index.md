@@ -1,7 +1,7 @@
 ---
-title: IOConfig.IOConfig
-second_title: Aspose.Finance untuk Referensi .NET API
-description: IOConfig konstruktor. Konstruktor default.
+title: "IOConfig"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Konstruktor default."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx/ioconfig/ioconfig/
@@ -14,10 +14,10 @@ Konstruktor default.
 public IOConfig()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [IOConfig](../)
-* ruang nama [Aspose.Finance.Ofx](../../ioconfig/)
-* perakitan [Aspose.Finance](../../../)
+* class [IOConfig](../../ioconfig)
+* namespace [Aspose.Finance.Ofx](../../ioconfig)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

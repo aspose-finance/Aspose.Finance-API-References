@@ -1,14 +1,14 @@
 ---
-title: Class OfxExtensionType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.OfxExtensionType kelas. kelas ekstensi OFX.
+title: "OfxExtensionType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas ekstensi OFX."
 type: docs
 weight: 4220
 url: /id/net/aspose.finance.ofx/ofxextensiontype/
 ---
 ## OfxExtensionType class
 
-kelas ekstensi OFX.
+Kelas ekstensi OFX.
 
 ```csharp
 public class OfxExtensionType
@@ -16,19 +16,19 @@ public class OfxExtensionType
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [OfxExtensionType](ofxextensiontype/)() | Menginisialisasi instance baru dari`OfxExtensionType` kelas. |
+| [OfxExtensionType](ofxextensiontype)() | Menginisialisasi instance baru dari kelas [`OfxExtensionType`](../ofxextensiontype). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [OfxElements](../../aspose.finance.ofx/ofxextensiontype/ofxelements/) { get; set; } | Mendapat atau menyetel koleksi dari[`OfxElementType`](../ofxelementtype/) . |
+| [OfxElements](../../aspose.finance.ofx/ofxextensiontype/ofxelements) { get; set; } | Mendapatkan atau mengatur koleksi [`OfxElementType`](../ofxelementtype). |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

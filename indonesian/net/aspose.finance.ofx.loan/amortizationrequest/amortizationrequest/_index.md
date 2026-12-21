@@ -1,23 +1,23 @@
 ---
-title: AmortizationRequest.AmortizationRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: AmortizationRequest konstruktor. Menginisialisasi instance baru dariAmortizationRequest kelas.
+title: "AmortizationRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari AmortizationRequestaspose.finance.ofx.loan/amortizationrequest kelas."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.loan/amortizationrequest/amortizationrequest/
 ---
 ## AmortizationRequest constructor
 
-Menginisialisasi instance baru dari[`AmortizationRequest`](../) kelas.
+Menginisialisasi instance baru dari [`AmortizationRequest`](../../amortizationrequest) kelas.
 
 ```csharp
 public AmortizationRequest()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AmortizationRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Loan](../../amortizationrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [AmortizationRequest](../../amortizationrequest)
+* namespace [Aspose.Finance.Ofx.Loan](../../amortizationrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

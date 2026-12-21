@@ -1,23 +1,23 @@
 ---
-title: PeriodToDate.EndDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PeriodToDate Properti. Mendapat atau menetapkan tanggal akhir untuk informasi periodeketanggal.
+title: "EndDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal akhir untuk informasi periode‑sampai‑tanggal."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.investment/periodtodate/enddate/
 ---
 ## PeriodToDate.EndDate property
 
-Mendapat atau menetapkan tanggal akhir untuk informasi periode-ke-tanggal.
+Mendapatkan atau mengatur tanggal akhir untuk informasi periode‑sampai‑tanggal.
 
 ```csharp
 public string EndDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PeriodToDate](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../periodtodate/)
-* perakitan [Aspose.Finance](../../../)
+* class [PeriodToDate](../../periodtodate)
+* namespace [Aspose.Finance.Ofx.Investment](../../periodtodate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

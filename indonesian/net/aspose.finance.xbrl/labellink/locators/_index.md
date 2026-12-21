@@ -1,24 +1,24 @@
 ---
-title: LabelLink.Locators
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LabelLink Properti. Mendapat koleksiLoc .
+title: "Locators"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan koleksi Locaspose.finance.xbrl/loc."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.xbrl/labellink/locators/
 ---
 ## LabelLink.Locators property
 
-Mendapat koleksi[`Loc`](../../loc/) .
+Mendapatkan koleksi [`Loc`](../../loc).
 
 ```csharp
 public List<Loc> Locators { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Loc](../../loc/)
-* class [LabelLink](../)
-* ruang nama [Aspose.Finance.Xbrl](../../labellink/)
-* perakitan [Aspose.Finance](../../../)
+* class [Loc](../../loc)
+* class [LabelLink](../../labellink)
+* namespace [Aspose.Finance.Xbrl](../../labellink)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

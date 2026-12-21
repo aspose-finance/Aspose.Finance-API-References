@@ -1,23 +1,23 @@
 ---
-title: Arc.Order
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Arc Properti. Mendapat atau mengatur urutan arc.
+title: "Order"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur urutan dari arc."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.xbrl/arc/order/
 ---
 ## Arc.Order property
 
-Mendapat atau mengatur urutan arc.
+Mendapatkan atau mengatur urutan dari arc.
 
 ```csharp
 public decimal Order { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Arc](../)
-* ruang nama [Aspose.Finance.Xbrl](../../arc/)
-* perakitan [Aspose.Finance](../../../)
+* class [Arc](../../arc)
+* namespace [Aspose.Finance.Xbrl](../../arc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: Class AbstractRequestMessageSet
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.AbstractRequestMessageSet kelas. Kelas dasar abstrak untuk semua kelas kumpulan pesan permintaan.
+title: "AbstractRequestMessageSet"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas dasar abstrak untuk semua kelas set pesan permintaan."
 type: docs
 weight: 60
 url: /id/net/aspose.finance.ofx/abstractrequestmessageset/
 ---
 ## AbstractRequestMessageSet class
 
-Kelas dasar abstrak untuk semua kelas kumpulan pesan permintaan.
+Kelas dasar abstrak untuk semua kelas set pesan permintaan.
 
 ```csharp
 public abstract class AbstractRequestMessageSet : AbstractTopLevelMessageSet
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractTopLevelMessageSet](../abstracttoplevelmessageset/)
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractTopLevelMessageSet](../abstracttoplevelmessageset)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

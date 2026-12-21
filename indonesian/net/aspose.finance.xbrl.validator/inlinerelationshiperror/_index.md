@@ -1,7 +1,7 @@
 ---
-title: Class InlineRelationshipError
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Xbrl.Validator.InlineRelationshipError kelas. 
+title: "InlineRelationshipError"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: 
 type: docs
 weight: 8170
 url: /id/net/aspose.finance.xbrl.validator/inlinerelationshiperror/
@@ -14,16 +14,16 @@ public class InlineRelationshipError : ValidationError
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Code](../../aspose.finance.xbrl.validator/validationerror/code/) { get; } | Mendapat kode error validasi. |
-| [Message](../../aspose.finance.xbrl.validator/validationerror/message/) { get; } | Mendapat pesan kesalahan. |
-| [Object](../../aspose.finance.xbrl.validator/inlinerelationshiperror/object/) { get; } | Mendapatkan[`Fact`](../../aspose.finance.xbrl/fact/)objek yang memiliki kesalahan validasi. |
+| [Code](../../aspose.finance.xbrl.validator/validationerror/code) { get; } | Mendapatkan kode kesalahan validasi. |
+| [Message](../../aspose.finance.xbrl.validator/validationerror/message) { get; } | Mendapatkan pesan kesalahan. |
+| [Object](../../aspose.finance.xbrl.validator/inlinerelationshiperror/object) { get; } | Mendapatkan objek [`Fact`](../../aspose.finance.xbrl/fact) yang memiliki kesalahan validasi. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [ValidationError](../validationerror/)
-* ruang nama [Aspose.Finance.Xbrl.Validator](../../aspose.finance.xbrl.validator/)
-* perakitan [Aspose.Finance](../../)
+* class [ValidationError](../validationerror)
+* namespace [Aspose.Finance.Xbrl.Validator](../../aspose.finance.xbrl.validator)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

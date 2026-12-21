@@ -1,23 +1,23 @@
 ---
-title: SellOption.SharePerContract
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SellOption Properti. Mendapat atau menetapkan jumlah saham per kontrak.
+title: "SharePerContract"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur jumlah saham per kontrak."
 type: docs
 weight: 60
 url: /id/net/aspose.finance.ofx.investment/selloption/sharepercontract/
 ---
 ## SellOption.SharePerContract property
 
-Mendapat atau menetapkan jumlah saham per kontrak.
+Mendapatkan atau mengatur jumlah saham per kontrak.
 
 ```csharp
 public string SharePerContract { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [SellOption](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../selloption/)
-* perakitan [Aspose.Finance](../../../)
+* class [SellOption](../../selloption)
+* namespace [Aspose.Finance.Ofx.Investment](../../selloption)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

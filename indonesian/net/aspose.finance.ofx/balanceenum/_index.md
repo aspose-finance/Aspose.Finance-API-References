@@ -1,14 +1,14 @@
 ---
-title: Enum BalanceEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.BalanceEnum enum. Jenis saldo enum
+title: "BalanceEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum tipe saldo"
 type: docs
 weight: 240
 url: /id/net/aspose.finance.ofx/balanceenum/
 ---
 ## BalanceEnum enumeration
 
-Jenis saldo enum
+Enum tipe saldo
 
 ```csharp
 public enum BalanceEnum
@@ -16,15 +16,15 @@ public enum BalanceEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| DOLLAR | `0` | dolar (nilai berformat DDDD.cc) |
-| PERCENT | `1` | persentase (nilai diformat XXXX.YYYY) |
+| DOLLAR | `0` | dolar (nilai yang diformat DDDD.cc) |
+| PERCENT | `1` | persentase (nilai yang diformat XXXX.YYYY) |
 | NUMBER | `2` | angka (nilai diformat apa adanya) |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: Class InvestmentOpenOrderList
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Investment.InvestmentOpenOrderList kelas. Kelas daftar pesanan terbuka investasi.
+title: "InvestmentOpenOrderList"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas daftar pesanan terbuka investasi."
 type: docs
 weight: 3040
 url: /id/net/aspose.finance.ofx.investment/investmentopenorderlist/
@@ -16,19 +16,19 @@ public class InvestmentOpenOrderList
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [InvestmentOpenOrderList](investmentopenorderlist/)() | Menginisialisasi instance baru dari`InvestmentOpenOrderList` kelas. |
+| [InvestmentOpenOrderList](investmentopenorderlist)() | Menginisialisasi instance baru dari kelas [`InvestmentOpenOrderList`](../investmentopenorderlist). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [OpenOrders](../../aspose.finance.ofx.investment/investmentopenorderlist/openorders/) { get; set; } | Mendapat atau menyetel koleksi dari[`OpenOrderBuyDebt`](../openorderbuydebt/) atau[`OpenOrderBuyMutualFund`](../openorderbuymutualfund/) atau[`OpenOrderBuyOption`](../openorderbuyoption/) atau[`OpenOrderBuyOther`](../openorderbuyother/) atau[`OpenOrderBuyStock`](../openorderbuystock/) atau[`OpenOrderSellDebt`](../openorderselldebt/) atau[`OpenOrderSellMutualFund`](../openordersellmutualfund/) atau[`OpenOrderSellOption`](../openorderselloption/) atau[`OpenOrderSellOther`](../openordersellother/) atau[`OpenOrderSellStock`](../openordersellstock/) atau[`OpenOrderSwitchMutualFund`](../openorderswitchmutualfund/) . |
+| [OpenOrders](../../aspose.finance.ofx.investment/investmentopenorderlist/openorders) { get; set; } | Mendapatkan atau mengatur koleksi dari [`OpenOrderBuyDebt`](../openorderbuydebt) atau [`OpenOrderBuyMutualFund`](../openorderbuymutualfund) atau [`OpenOrderBuyOption`](../openorderbuyoption) atau [`OpenOrderBuyOther`](../openorderbuyother) atau [`OpenOrderBuyStock`](../openorderbuystock) atau [`OpenOrderSellDebt`](../openorderselldebt) atau [`OpenOrderSellMutualFund`](../openordersellmutualfund) atau [`OpenOrderSellOption`](../openorderselloption) atau [`OpenOrderSellOther`](../openordersellother) atau [`OpenOrderSellStock`](../openordersellstock) atau [`OpenOrderSwitchMutualFund`](../openorderswitchmutualfund). |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

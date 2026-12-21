@@ -1,23 +1,23 @@
 ---
-title: TransferProfile.DaysWith
-second_title: Aspose.Finance untuk Referensi .NET API
-description: TransferProfile Properti. Mendapatkan atau menetapkan jumlah hari sebelum tanggal pemrosesan dana ditarik
+title: "DaysWith"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur jumlah hari sebelum tanggal pemrosesan dana ditarik"
 type: docs
 weight: 90
 url: /id/net/aspose.finance.ofx.profile/transferprofile/dayswith/
 ---
 ## TransferProfile.DaysWith property
 
-Mendapatkan atau menetapkan jumlah hari sebelum tanggal pemrosesan dana ditarik,
+Mendapatkan atau mengatur jumlah hari sebelum tanggal pemrosesan ketika dana ditarik,
 
 ```csharp
 public string DaysWith { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [TransferProfile](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../transferprofile/)
-* perakitan [Aspose.Finance](../../../)
+* class [TransferProfile](../../transferprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../transferprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

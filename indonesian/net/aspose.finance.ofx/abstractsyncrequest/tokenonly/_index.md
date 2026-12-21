@@ -1,23 +1,23 @@
 ---
-title: AbstractSyncRequest.TokenOnly
-second_title: Aspose.Finance untuk Referensi .NET API
-description: AbstractSyncRequest Properti. Mendapat atau menyetel apakah permintaan hanya untuk token saat ini tanpa riwayat.
+title: "TokenOnly"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur apakah permintaan hanya untuk token saat ini tanpa riwayat."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx/abstractsyncrequest/tokenonly/
 ---
 ## AbstractSyncRequest.TokenOnly property
 
-Mendapat atau menyetel apakah permintaan hanya untuk token saat ini tanpa riwayat.
+Mendapatkan atau mengatur apakah permintaan hanya untuk token saat ini tanpa riwayat.
 
 ```csharp
 public bool TokenOnly { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractSyncRequest](../)
-* ruang nama [Aspose.Finance.Ofx](../../abstractsyncrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [AbstractSyncRequest](../../abstractsyncrequest)
+* namespace [Aspose.Finance.Ofx](../../abstractsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

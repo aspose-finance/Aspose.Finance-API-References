@@ -1,24 +1,24 @@
 ---
-title: Fact.Name
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Fact Properti. Mendapatkan atau menetapkan nama fakta yang memenuhi syarat.
+title: "Nama"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nama yang memenuhi syarat dari fakta."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.xbrl/fact/name/
 ---
 ## Fact.Name property
 
-Mendapatkan atau menetapkan nama fakta yang memenuhi syarat.
+Mendapatkan atau mengatur nama yang memenuhi syarat dari fakta.
 
 ```csharp
 public QualifiedName Name { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [QualifiedName](../../qualifiedname/)
-* class [Fact](../)
-* ruang nama [Aspose.Finance.Xbrl](../../fact/)
-* perakitan [Aspose.Finance](../../../)
+* class [QualifiedName](../../qualifiedname)
+* class [Fact](../../fact)
+* namespace [Aspose.Finance.Xbrl](../../fact)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

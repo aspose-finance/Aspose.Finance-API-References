@@ -1,14 +1,14 @@
 ---
-title: Class CheckDescription
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Bank.CheckDescription kelas. Deskripsi cek harus menyertakan nama atau deskripsi penerima pembayaran. Ini juga dapat menyertakan nomor cek tanggal pengguna menulis cek dan jumlah transaksi.
+title: "CheckDescription"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Deskripsi cek harus mencakup nama penerima atau deskripsi. Itu juga dapat mencakup nomor cek, tanggal saat pengguna menulis cek, dan jumlah transaksi."
 type: docs
 weight: 370
 url: /id/net/aspose.finance.ofx.bank/checkdescription/
 ---
 ## CheckDescription class
 
-Deskripsi cek harus menyertakan nama atau deskripsi penerima pembayaran. Ini juga dapat menyertakan nomor cek, tanggal pengguna menulis cek, dan jumlah transaksi.
+Deskripsi cek harus mencakup nama atau deskripsi penerima pembayaran. Itu juga dapat mencakup nomor cek, tanggal pengguna menulis cek, dan jumlah transaksi.
 
 ```csharp
 public class CheckDescription : AbstractCheckInfo
@@ -16,23 +16,23 @@ public class CheckDescription : AbstractCheckInfo
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [CheckDescription](checkdescription/)() | Menginisialisasi instance baru dari`CheckDescription` kelas. |
+| [CheckDescription](checkdescription)() | Menginisialisasi instance baru dari kelas [`CheckDescription`](../checkdescription). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [CheckNumber](../../aspose.finance.ofx.bank/checkdescription/checknumber/) { get; set; } | Mendapat atau mengatur nomor cek. |
-| [Name](../../aspose.finance.ofx.bank/checkdescription/name/) { get; set; } | Mendapat atau menetapkan nama atau deskripsi penerima pembayaran. |
-| [TransactionAmount](../../aspose.finance.ofx.bank/checkdescription/transactionamount/) { get; set; } | Mendapat atau menetapkan jumlah transaksi. |
-| [UserDate](../../aspose.finance.ofx.bank/checkdescription/userdate/) { get; set; } | Mendapat atau menyetel tanggal pada cek. |
+| [CheckNumber](../../aspose.finance.ofx.bank/checkdescription/checknumber) { get; set; } | Mendapatkan atau mengatur nomor cek. |
+| [Name](../../aspose.finance.ofx.bank/checkdescription/name) { get; set; } | Mendapatkan atau mengatur nama penerima atau deskripsi. |
+| [TransactionAmount](../../aspose.finance.ofx.bank/checkdescription/transactionamount) { get; set; } | Mendapatkan atau mengatur jumlah transaksi. |
+| [UserDate](../../aspose.finance.ofx.bank/checkdescription/userdate) { get; set; } | Mendapatkan atau mengatur tanggal pada cek. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractCheckInfo](../abstractcheckinfo/)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractCheckInfo](../abstractcheckinfo)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

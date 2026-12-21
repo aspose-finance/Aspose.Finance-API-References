@@ -1,14 +1,14 @@
 ---
-title: Class ProfileRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Profile.ProfileRequest kelas. Permintaan profil menunjukkan komponen profil mana yang diinginkan klien. Ini juga menunjukkan kemampuan perutean klien. Profil yang dikembalikan oleh FI harus kompatibel dengan gaya perutean yang diminta atau server mengembalikan kesalahan.
+title: "ProfileRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Permintaan profil menunjukkan komponen profil mana yang diinginkan klien. Itu juga menunjukkan apa kemampuan routing klien. Profil yang dikembalikan oleh FI harus kompatibel dengan gaya routing yang diminta atau server mengembalikan error."
 type: docs
 weight: 4720
 url: /id/net/aspose.finance.ofx.profile/profilerequest/
 ---
 ## ProfileRequest class
 
-Permintaan profil menunjukkan komponen profil mana yang diinginkan klien. Ini juga menunjukkan kemampuan perutean klien. Profil yang dikembalikan oleh FI harus kompatibel dengan gaya perutean yang diminta, atau server mengembalikan kesalahan.
+Permintaan profil menunjukkan komponen profil mana yang diinginkan klien. Itu juga menunjukkan apa kemampuan routing klien. Profil yang dikembalikan oleh FI harus kompatibel dengan gaya routing yang diminta, atau server mengembalikan kesalahan.
 
 ```csharp
 public class ProfileRequest
@@ -16,20 +16,20 @@ public class ProfileRequest
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ProfileRequest](profilerequest/)() | Menginisialisasi instance baru dari`ProfileRequest` kelas. |
+| [ProfileRequest](profilerequest)() | Menginisialisasi sebuah instance baru dari kelas [`ProfileRequest`](../profilerequest). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ClientRouting](../../aspose.finance.ofx.profile/profilerequest/clientrouting/) { get; set; } | Mendapat atau menyetel kemampuan perutean klien yang teridentifikasi. |
-| [ProfileUpdateDate](../../aspose.finance.ofx.profile/profilerequest/profileupdatedate/) { get; set; } | Mendapatkan atau menyetel tanggal dan waktu klien terakhir menerima pembaruan profil. |
+| [ClientRouting](../../aspose.finance.ofx.profile/profilerequest/clientrouting) { get; set; } | Mendapatkan atau mengatur identifikasi kemampuan routing klien. |
+| [ProfileUpdateDate](../../aspose.finance.ofx.profile/profilerequest/profileupdatedate) { get; set; } | Mendapatkan atau mengatur tanggal dan waktu terakhir klien menerima pembaruan profil. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

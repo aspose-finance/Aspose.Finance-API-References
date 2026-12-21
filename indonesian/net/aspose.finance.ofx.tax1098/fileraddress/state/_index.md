@@ -1,23 +1,23 @@
 ---
-title: FilerAddress.State
-second_title: Aspose.Finance untuk Referensi .NET API
-description: FilerAddress Properti. Mendapat atau menyetel status alamat filer.
+title: "State"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur negara bagian alamat pengaju."
 type: docs
 weight: 100
 url: /id/net/aspose.finance.ofx.tax1098/fileraddress/state/
 ---
 ## FilerAddress.State property
 
-Mendapat atau menyetel status alamat filer.
+Mendapatkan atau mengatur negara bagian alamat pengaju.
 
 ```csharp
 public string State { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [FilerAddress](../)
-* ruang nama [Aspose.Finance.Ofx.Tax1098](../../fileraddress/)
-* perakitan [Aspose.Finance](../../../)
+* class [FilerAddress](../../fileraddress)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../fileraddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

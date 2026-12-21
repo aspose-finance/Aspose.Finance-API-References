@@ -1,24 +1,24 @@
 ---
-title: BankResponseMessageSetV1.BankMailSyncResponses
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BankResponseMessageSetV1 Properti. Mendapat atau menyetel koleksi dariBankMailSyncResponse .
+title: "BankMailSyncResponses"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi BankMailSyncResponseaspose.finance.ofx.bank/bankmailsyncresponse."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx/bankresponsemessagesetv1/bankmailsyncresponses/
 ---
 ## BankResponseMessageSetV1.BankMailSyncResponses property
 
-Mendapat atau menyetel koleksi dari[`BankMailSyncResponse`](../../../aspose.finance.ofx.bank/bankmailsyncresponse/) .
+Mendapatkan atau mengatur koleksi dari [`BankMailSyncResponse`](../../../aspose.finance.ofx.bank/bankmailsyncresponse).
 
 ```csharp
 public List<BankMailSyncResponse> BankMailSyncResponses { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [BankMailSyncResponse](../../../aspose.finance.ofx.bank/bankmailsyncresponse/)
-* class [BankResponseMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx](../../bankresponsemessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [BankMailSyncResponse](../../../aspose.finance.ofx.bank/bankmailsyncresponse)
+* class [BankResponseMessageSetV1](../../bankresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../bankresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

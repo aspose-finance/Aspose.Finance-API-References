@@ -1,23 +1,23 @@
 ---
-title: RecurringIntraTransactionResponse.RecurringIntraTransactionResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: RecurringIntraTransactionResponse konstruktor. Menginisialisasi instance baru dariRecurringIntraTransactionResponse kelas.
+title: "RecurringIntraTransactionResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari RecurringIntraTransactionResponseaspose.finance.ofx.bank/recurringintratransactionresponse kelas."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.bank/recurringintratransactionresponse/recurringintratransactionresponse/
 ---
 ## RecurringIntraTransactionResponse constructor
 
-Menginisialisasi instance baru dari[`RecurringIntraTransactionResponse`](../) kelas.
+Menginisialisasi instance baru dari [`RecurringIntraTransactionResponse`](../../recurringintratransactionresponse) kelas.
 
 ```csharp
 public RecurringIntraTransactionResponse()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [RecurringIntraTransactionResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../recurringintratransactionresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [RecurringIntraTransactionResponse](../../recurringintratransactionresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../recurringintratransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

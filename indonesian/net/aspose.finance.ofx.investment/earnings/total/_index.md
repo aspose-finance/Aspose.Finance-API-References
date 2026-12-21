@@ -1,23 +1,23 @@
 ---
-title: Earnings.Total
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Earnings Properti. Mendapat atau menetapkan jumlah penghasilan dari semua sumber dana.
+title: "Total"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur jumlah pendapatan dari semua sumber dana."
 type: docs
 weight: 90
 url: /id/net/aspose.finance.ofx.investment/earnings/total/
 ---
 ## Earnings.Total property
 
-Mendapat atau menetapkan jumlah penghasilan dari semua sumber dana.
+Mendapatkan atau mengatur jumlah pendapatan dari semua sumber dana.
 
 ```csharp
 public string Total { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Earnings](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../earnings/)
-* perakitan [Aspose.Finance](../../../)
+* class [Earnings](../../earnings)
+* namespace [Aspose.Finance.Ofx.Investment](../../earnings)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

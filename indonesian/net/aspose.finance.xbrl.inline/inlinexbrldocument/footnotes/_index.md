@@ -1,24 +1,24 @@
 ---
-title: InlineXbrlDocument.Footnotes
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InlineXbrlDocument Properti. Mendapat koleksiInlineFootnote dalam dokumen XBRL sebaris.
+title: "Catatan kaki"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan koleksi InlineFootnoteaspose.finance.xbrl.inline/inlinefootnote dalam dokumen XBRL inline."
 type: docs
 weight: 60
 url: /id/net/aspose.finance.xbrl.inline/inlinexbrldocument/footnotes/
 ---
 ## InlineXbrlDocument.Footnotes property
 
-Mendapat koleksi[`InlineFootnote`](../../inlinefootnote/) dalam dokumen XBRL sebaris.
+Mendapatkan koleksi [`InlineFootnote`](../../inlinefootnote) dalam dokumen XBRL inline.
 
 ```csharp
 public List<InlineFootnote> Footnotes { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InlineFootnote](../../inlinefootnote/)
-* class [InlineXbrlDocument](../)
-* ruang nama [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* perakitan [Aspose.Finance](../../../)
+* class [InlineFootnote](../../inlinefootnote)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,6 +1,6 @@
 ---
-title: Aspose.Finance.Xbrl.Dom.XbrlInstance
-second_title: Aspose.Finance untuk Referensi .NET API
+title: "Aspose.Finance.Xbrl.Dom.XbrlInstance"
+second_title: "Aspose.Finance untuk .NET Referensi API"
 description: 
 type: docs
 weight: 250
@@ -10,14 +10,14 @@ url: /id/net/aspose.finance.xbrl.dom.xbrlinstance/
 
 ## Kelas
 
-| Kelas | Keterangan |
+| Kelas | Deskripsi |
 | --- | --- |
-| [XbrlInstanceContextElement](./xbrlinstancecontextelement/) |  |
-| [XbrlInstanceDivideElement](./xbrlinstancedivideelement/) |  |
-| [XbrlInstanceElement](./xbrlinstanceelement/) | Kelas dasar elemen instance xbrl. |
-| [XbrlInstanceEntityElement](./xbrlinstanceentityelement/) | Kelas mewakili elemen entitas contoh xbrl. |
-| [XbrlInstanceMeasureElement](./xbrlinstancemeasureelement/) | Kelas mewakili elemen pengukuran contoh xbrl. |
-| [XbrlInstancePeroidElement](./xbrlinstanceperoidelement/) | Kelas mewakili elemen periode contoh xbrl. |
-| [XbrlInstanceUnitElement](./xbrlinstanceunitelement/) | Kelas mewakili elemen unit contoh xbrl. |
+| [XbrlInstanceContextElement](./xbrlinstancecontextelement) |  |
+| [XbrlInstanceDivideElement](./xbrlinstancedivideelement) |  |
+| [XbrlInstanceElement](./xbrlinstanceelement) | Kelas dasar elemen instance xbrl. |
+| [XbrlInstanceEntityElement](./xbrlinstanceentityelement) | Kelas ini mewakili elemen entitas instance xbrl. |
+| [XbrlInstanceMeasureElement](./xbrlinstancemeasureelement) | Kelas ini mewakili elemen ukuran instance xbrl. |
+| [XbrlInstancePeroidElement](./xbrlinstanceperoidelement) | Kelas ini mewakili elemen periode instance xbrl. |
+| [XbrlInstanceUnitElement](./xbrlinstanceunitelement) | Kelas ini mewakili elemen unit instance xbrl. |
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

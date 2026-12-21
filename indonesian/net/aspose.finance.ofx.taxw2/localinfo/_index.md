@@ -1,7 +1,7 @@
 ---
-title: Class LocalInfo
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.TaxW2.LocalInfo kelas. Kelas informasi lokal.
+title: "LocalInfo"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas informasi lokal."
 type: docs
 weight: 6180
 url: /id/net/aspose.finance.ofx.taxw2/localinfo/
@@ -16,22 +16,22 @@ public class LocalInfo
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [LocalInfo](localinfo/)() | Menginisialisasi instance baru dari`LocalInfo` kelas. |
+| [LocalInfo](localinfo)() | Menginisialisasi instance baru dari kelas [`LocalInfo`](../localinfo). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Locality](../../aspose.finance.ofx.taxw2/localinfo/locality/) { get; set; } | Mendapat atau menyetel nama lokalitas. |
-| [LocalityState](../../aspose.finance.ofx.taxw2/localinfo/localitystate/) { get; set; } | Mendapat atau menyetel status dua karakter yang terkait dengan lokalitas ini. |
-| [LocalTaxWithheld](../../aspose.finance.ofx.taxw2/localinfo/localtaxwithheld/) { get; set; } | Mendapat atau menetapkan pemotongan pajak lokal. |
-| [LocalWages](../../aspose.finance.ofx.taxw2/localinfo/localwages/) { get; set; } | Mendapat atau menetapkan upah lokal, tip, dll. |
+| [Locality](../../aspose.finance.ofx.taxw2/localinfo/locality) { get; set; } | Mendapatkan atau mengatur nama lokalitas. |
+| [LocalityState](../../aspose.finance.ofx.taxw2/localinfo/localitystate) { get; set; } | Mendapatkan atau mengatur kode negara dua karakter yang terkait dengan lokalitas ini. |
+| [LocalTaxWithheld](../../aspose.finance.ofx.taxw2/localinfo/localtaxwithheld) { get; set; } | Mendapatkan atau mengatur pajak lokal yang dipotong. |
+| [LocalWages](../../aspose.finance.ofx.taxw2/localinfo/localwages) { get; set; } | Mendapatkan atau mengatur upah lokal, tip, dll. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.TaxW2](../../aspose.finance.ofx.taxw2/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../aspose.finance.ofx.taxw2)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

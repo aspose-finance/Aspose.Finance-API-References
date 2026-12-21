@@ -1,24 +1,24 @@
 ---
-title: ChallengeTransactionRequest.ChallengeRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ChallengeTransactionRequest Properti. Mendapat atau menyetelChallengeRequest .
+title: "ChallengeRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur ChallengeRequestaspose.finance.ofx.signon/challengetransactionrequest/challengerequest."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.signon/challengetransactionrequest/challengerequest/
 ---
 ## ChallengeTransactionRequest.ChallengeRequest property
 
-Mendapat atau menyetel`ChallengeRequest` .
+Mendapatkan atau mengatur `ChallengeRequest`.
 
 ```csharp
 public ChallengeRequest ChallengeRequest { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ChallengeRequest](../../challengerequest/)
-* class [ChallengeTransactionRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Signon](../../challengetransactionrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [ChallengeRequest](../../challengerequest)
+* class [ChallengeTransactionRequest](../../challengetransactionrequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../challengetransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

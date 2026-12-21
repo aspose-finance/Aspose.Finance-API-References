@@ -1,7 +1,7 @@
 ---
-title: Class InvestmentMailRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Investment.InvestmentMailRequest kelas. Kelas permintaan email investasi.
+title: "InvestmentMailRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas permintaan email investasi."
 type: docs
 weight: 2980
 url: /id/net/aspose.finance.ofx.investment/investmentmailrequest/
@@ -16,20 +16,20 @@ public class InvestmentMailRequest
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [InvestmentMailRequest](investmentmailrequest/)() | Menginisialisasi instance baru dari`InvestmentMailRequest` kelas. |
+| [InvestmentMailRequest](investmentmailrequest)() | Menginisialisasi instance baru dari kelas [`InvestmentMailRequest`](../investmentmailrequest). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [InvestmentAccountFrom](../../aspose.finance.ofx.investment/investmentmailrequest/investmentaccountfrom/) { get; set; } | Mendapat atau mengatur dari[`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount/) . |
-| [Mail](../../aspose.finance.ofx.investment/investmentmailrequest/mail/) { get; set; } | Mendapat atau menyetel[`Mail`](./mail/) . |
+| [InvestmentAccountFrom](../../aspose.finance.ofx.investment/investmentmailrequest/investmentaccountfrom) { get; set; } | Mendapatkan atau mengatur nilai from dari [`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount). |
+| [Mail](../../aspose.finance.ofx.investment/investmentmailrequest/mail) { get; set; } | Mendapatkan atau mengatur [`Mail`](./mail). |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

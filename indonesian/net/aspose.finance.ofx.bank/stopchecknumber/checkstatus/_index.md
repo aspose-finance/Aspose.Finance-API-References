@@ -1,24 +1,24 @@
 ---
-title: StopCheckNumber.CheckStatus
-second_title: Aspose.Finance untuk Referensi .NET API
-description: StopCheckNumber Properti. Mendapat atau menyetel kode status untuk permintaan pemeriksaan berhenti individual.
+title: "CheckStatus"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur kode status untuk permintaan penghentian cek individu."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.bank/stopchecknumber/checkstatus/
 ---
 ## StopCheckNumber.CheckStatus property
 
-Mendapat atau menyetel kode status untuk permintaan pemeriksaan berhenti individual.
+Mendapatkan atau mengatur kode status untuk permintaan penghentian cek individu.
 
 ```csharp
 public CheckStatusEnum CheckStatus { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [CheckStatusEnum](../../checkstatusenum/)
-* class [StopCheckNumber](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../stopchecknumber/)
-* perakitan [Aspose.Finance](../../../)
+* enum [CheckStatusEnum](../../checkstatusenum)
+* class [StopCheckNumber](../../stopchecknumber)
+* namespace [Aspose.Finance.Ofx.Bank](../../stopchecknumber)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

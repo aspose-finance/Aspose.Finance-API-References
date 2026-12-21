@@ -1,24 +1,24 @@
 ---
-title: WireResponse.WireDestinationBank
-second_title: Aspose.Finance untuk Referensi .NET API
-description: WireResponse Properti. Mendapat atau menyetelWireDestinationBank .
+title: "WireDestinationBank"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur WireDestinationBankaspose.finance.ofx.wiretransfer/wireresponse/wiredestinationbank."
 type: docs
 weight: 130
 url: /id/net/aspose.finance.ofx.wiretransfer/wireresponse/wiredestinationbank/
 ---
 ## WireResponse.WireDestinationBank property
 
-Mendapat atau menyetel`WireDestinationBank` .
+Mendapatkan atau mengatur `WireDestinationBank`.
 
 ```csharp
 public WireDestinationBank WireDestinationBank { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [WireDestinationBank](../../wiredestinationbank/)
-* class [WireResponse](../)
-* ruang nama [Aspose.Finance.Ofx.WireTransfer](../../wireresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [WireDestinationBank](../../wiredestinationbank)
+* class [WireResponse](../../wireresponse)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../wireresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

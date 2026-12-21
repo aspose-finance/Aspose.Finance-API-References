@@ -1,23 +1,23 @@
 ---
-title: Other.OtherAmount
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Other Properti. Mendapat atau menyetel kotak 14 jumlah dolar entri.
+title: "OtherAmount"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur jumlah dolar entri kotak 14."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.taxw2/other/otheramount/
 ---
 ## Other.OtherAmount property
 
-Mendapat atau menyetel kotak 14 jumlah dolar entri.
+Mendapatkan atau mengatur jumlah dolar entri kotak 14.
 
 ```csharp
 public string OtherAmount { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Other](../)
-* ruang nama [Aspose.Finance.Ofx.TaxW2](../../other/)
-* perakitan [Aspose.Finance](../../../)
+* class [Other](../../other)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../other)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

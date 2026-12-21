@@ -1,23 +1,23 @@
 ---
-title: AccountHolderType.EveningPhone
-second_title: Aspose.Finance untuk Referensi .NET API
-description: AccountHolderType Properti. Mendapat atau menyetel nomor telepon malam.
+title: "TeleponMalam"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nomor telepon malam."
 type: docs
 weight: 90
 url: /id/net/aspose.finance.ofx/accountholdertype/eveningphone/
 ---
 ## AccountHolderType.EveningPhone property
 
-Mendapat atau menyetel nomor telepon malam.
+Mendapatkan atau mengatur nomor telepon malam.
 
 ```csharp
 public string EveningPhone { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AccountHolderType](../)
-* ruang nama [Aspose.Finance.Ofx](../../accountholdertype/)
-* perakitan [Aspose.Finance](../../../)
+* class [AccountHolderType](../../accountholdertype)
+* namespace [Aspose.Finance.Ofx](../../accountholdertype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,24 +1,24 @@
 ---
-title: InvestmentAccountInfo.UsProductType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentAccountInfo Properti. Mendapat atau menetapkan klasifikasi akun.
+title: "UsProductType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur klasifikasi akun."
 type: docs
 weight: 70
 url: /id/net/aspose.finance.ofx/investmentaccountinfo/usproducttype/
 ---
 ## InvestmentAccountInfo.UsProductType property
 
-Mendapat atau menetapkan klasifikasi akun.
+Mendapatkan atau mengatur klasifikasi akun.
 
 ```csharp
 public UsProductEnum UsProductType { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [UsProductEnum](../../usproductenum/)
-* class [InvestmentAccountInfo](../)
-* ruang nama [Aspose.Finance.Ofx](../../investmentaccountinfo/)
-* perakitan [Aspose.Finance](../../../)
+* enum [UsProductEnum](../../usproductenum)
+* class [InvestmentAccountInfo](../../investmentaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../investmentaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

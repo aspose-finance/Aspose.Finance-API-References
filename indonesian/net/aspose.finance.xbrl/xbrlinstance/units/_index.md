@@ -1,24 +1,24 @@
 ---
-title: XbrlInstance.Units
-second_title: Aspose.Finance untuk Referensi .NET API
-description: XbrlInstance Properti. Mendapat atau menyetel koleksi dariUnit objek dalam instance XBRL.
+title: "Units"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi objek Unitaspose.finance.xbrl/unit dalam instance XBRL."
 type: docs
 weight: 100
 url: /id/net/aspose.finance.xbrl/xbrlinstance/units/
 ---
 ## XbrlInstance.Units property
 
-Mendapat atau menyetel koleksi dari[`Unit`](../../unit/) objek dalam instance XBRL.
+Mendapatkan atau mengatur koleksi objek [`Unit`](../../unit) dalam instance XBRL.
 
 ```csharp
 public List<Unit> Units { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Unit](../../unit/)
-* class [XbrlInstance](../)
-* ruang nama [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* perakitan [Aspose.Finance](../../../)
+* class [Unit](../../unit)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

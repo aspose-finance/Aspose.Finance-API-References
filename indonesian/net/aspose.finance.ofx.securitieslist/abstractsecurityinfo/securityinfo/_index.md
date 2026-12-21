@@ -1,24 +1,24 @@
 ---
-title: AbstractSecurityInfo.SecurityInfo
-second_title: Aspose.Finance untuk Referensi .NET API
-description: AbstractSecurityInfo Properti. Mendapat atau menyetelGeneralSecurityInfo .
+title: "SecurityInfo"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur GeneralSecurityInfoaspose.finance.ofx.securitieslist/generalsecurityinfo."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.securitieslist/abstractsecurityinfo/securityinfo/
 ---
 ## AbstractSecurityInfo.SecurityInfo property
 
-Mendapat atau menyetel[`GeneralSecurityInfo`](../../generalsecurityinfo/) .
+Mendapatkan atau mengatur [`GeneralSecurityInfo`](../../generalsecurityinfo).
 
 ```csharp
 public GeneralSecurityInfo SecurityInfo { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [GeneralSecurityInfo](../../generalsecurityinfo/)
-* class [AbstractSecurityInfo](../)
-* ruang nama [Aspose.Finance.Ofx.SecuritiesList](../../abstractsecurityinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [GeneralSecurityInfo](../../generalsecurityinfo)
+* class [AbstractSecurityInfo](../../abstractsecurityinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../abstractsecurityinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

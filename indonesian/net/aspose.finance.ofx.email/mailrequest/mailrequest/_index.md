@@ -1,23 +1,23 @@
 ---
-title: MailRequest.MailRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: MailRequest konstruktor. Menginisialisasi instance baru dariMailRequest kelas.
+title: "MailRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas MailRequestaspose.finance.ofx.email/mailrequest."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.email/mailrequest/mailrequest/
 ---
 ## MailRequest constructor
 
-Menginisialisasi instance baru dari[`MailRequest`](../) kelas.
+Menginisialisasi instance baru dari kelas [`MailRequest`](../../mailrequest).
 
 ```csharp
 public MailRequest()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [MailRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Email](../../mailrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [MailRequest](../../mailrequest)
+* namespace [Aspose.Finance.Ofx.Email](../../mailrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

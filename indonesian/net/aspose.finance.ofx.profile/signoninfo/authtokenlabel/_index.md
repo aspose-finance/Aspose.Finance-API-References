@@ -1,23 +1,23 @@
 ---
-title: SignonInfo.AuthTokenLabel
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SignonInfo Properti. Mendapat atau menyetel label teks untuk AUTHTOKEN.
+title: "LabelTokenOtentikasi"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur label teks untuk AUTHTOKEN."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx.profile/signoninfo/authtokenlabel/
 ---
 ## SignonInfo.AuthTokenLabel property
 
-Mendapat atau menyetel label teks untuk AUTHTOKEN.
+Mendapatkan atau mengatur label teks untuk AUTHTOKEN.
 
 ```csharp
 public string AuthTokenLabel { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [SignonInfo](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../signoninfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [SignonInfo](../../signoninfo)
+* namespace [Aspose.Finance.Ofx.Profile](../../signoninfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

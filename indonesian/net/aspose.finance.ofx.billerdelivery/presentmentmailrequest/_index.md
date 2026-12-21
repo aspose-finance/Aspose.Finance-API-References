@@ -1,14 +1,14 @@
 ---
-title: Class PresentmentMailRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.BillerDelivery.PresentmentMailRequest kelas. kelas permintaan surat presentasi tagihan.
+title: "PresentmentMailRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas permintaan surat penyajian tagihan."
 type: docs
 weight: 1730
 url: /id/net/aspose.finance.ofx.billerdelivery/presentmentmailrequest/
 ---
 ## PresentmentMailRequest class
 
-kelas permintaan surat presentasi tagihan.
+Kelas permintaan surat penyajian tagihan.
 
 ```csharp
 public class PresentmentMailRequest
@@ -16,20 +16,20 @@ public class PresentmentMailRequest
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [PresentmentMailRequest](presentmentmailrequest/)() | Menginisialisasi instance baru dari`PresentmentMailRequest` kelas. |
+| [PresentmentMailRequest](presentmentmailrequest)() | Menginisialisasi instance baru dari kelas [`PresentmentMailRequest`](../presentmentmailrequest). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Mail](../../aspose.finance.ofx.billerdelivery/presentmentmailrequest/mail/) { get; set; } | Mendapat atau menyetel[`Mail`](./mail/) . |
-| [PresentmentAccountFrom](../../aspose.finance.ofx.billerdelivery/presentmentmailrequest/presentmentaccountfrom/) { get; set; } | Mendapat atau mengatur dari[`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount/) . |
+| [Mail](../../aspose.finance.ofx.billerdelivery/presentmentmailrequest/mail) { get; set; } | Mendapatkan atau mengatur [`Mail`](./mail). |
+| [PresentmentAccountFrom](../../aspose.finance.ofx.billerdelivery/presentmentmailrequest/presentmentaccountfrom) { get; set; } | Mendapatkan atau mengatur nilai from dari [`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount). |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

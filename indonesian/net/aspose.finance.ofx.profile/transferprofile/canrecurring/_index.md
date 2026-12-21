@@ -1,23 +1,23 @@
 ---
-title: TransferProfile.CanRecurring
-second_title: Aspose.Finance untuk Referensi .NET API
-description: TransferProfile Properti. Mendapat atau menetapkan apakah mendukung transfer berulang.
+title: "CanRecurring"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur apakah mendukung transfer berulang."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx.profile/transferprofile/canrecurring/
 ---
 ## TransferProfile.CanRecurring property
 
-Mendapat atau menetapkan apakah mendukung transfer berulang.
+Mendapatkan atau mengatur apakah mendukung transfer berulang.
 
 ```csharp
 public bool CanRecurring { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [TransferProfile](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../transferprofile/)
-* perakitan [Aspose.Finance](../../../)
+* class [TransferProfile](../../transferprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../transferprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: Class ChallengeResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Signon.ChallengeResponse kelas. Kelas respons tantangan.
+title: "ChallengeResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas respons tantangan."
 type: docs
 weight: 5300
 url: /id/net/aspose.finance.ofx.signon/challengeresponse/
@@ -16,21 +16,21 @@ public class ChallengeResponse
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ChallengeResponse](challengeresponse/)() | Menginisialisasi instance baru dari`ChallengeResponse` kelas. |
+| [ChallengeResponse](challengeresponse)() | Menginisialisasi sebuah instance baru dari kelas [`ChallengeResponse`](../challengeresponse). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [FICertificateId](../../aspose.finance.ofx.signon/challengeresponse/ficertificateid/) { get; set; } | Mendapat atau menyetel ID sertifikat server yang digunakan untuk mengenkripsi. |
-| [Nonce](../../aspose.finance.ofx.signon/challengeresponse/nonce/) { get; set; } | Mendapat atau menyetel data acak yang dihasilkan server. |
-| [UserId](../../aspose.finance.ofx.signon/challengeresponse/userid/) { get; set; } | Mendapat atau menetapkan string identifikasi pengguna. |
+| [FICertificateId](../../aspose.finance.ofx.signon/challengeresponse/ficertificateid) { get; set; } | Mendapatkan atau mengatur ID sertifikat server yang digunakan untuk enkripsi. |
+| [Nonce](../../aspose.finance.ofx.signon/challengeresponse/nonce) { get; set; } | Mendapatkan atau mengatur data acak yang dihasilkan server. |
+| [UserId](../../aspose.finance.ofx.signon/challengeresponse/userid) { get; set; } | Mendapatkan atau mengatur string identifikasi pengguna. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: IntraResponse.ServerId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: IntraResponse Properti. Mendapat atau menyetel ID server untuk transfer ini.
+title: "ServerId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur ID server untuk transfer ini."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx.bank/intraresponse/serverid/
 ---
 ## IntraResponse.ServerId property
 
-Mendapat atau menyetel ID server untuk transfer ini.
+Mendapatkan atau mengatur ID server untuk transfer ini.
 
 ```csharp
 public string ServerId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [IntraResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../intraresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [IntraResponse](../../intraresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../intraresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

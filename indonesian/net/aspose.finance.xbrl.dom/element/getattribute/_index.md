@@ -1,31 +1,31 @@
 ---
-title: Element.GetAttribute
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Element metode. Mendapat nilai atribut berdasarkan nama.
+title: "GetAttribute"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan nilai atribut berdasarkan nama."
 type: docs
 weight: 90
 url: /id/net/aspose.finance.xbrl.dom/element/getattribute/
 ---
 ## Element.GetAttribute method
 
-Mendapat nilai atribut berdasarkan nama.
+Mendapatkan nilai atribut berdasarkan nama.
 
 ```csharp
 public string GetAttribute(string name)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| name | String | Nama atribut. |
+| nama | String | Nama atribut. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
 Nilai atribut.
 
-### Lihat juga
+### Lihat Juga
 
-* class [Element](../)
-* ruang nama [Aspose.Finance.Xbrl.Dom](../../element/)
-* perakitan [Aspose.Finance](../../../)
+* class [Element](../../element)
+* namespace [Aspose.Finance.Xbrl.Dom](../../element)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

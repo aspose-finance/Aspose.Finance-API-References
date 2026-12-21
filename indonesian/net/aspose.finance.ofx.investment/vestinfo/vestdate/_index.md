@@ -1,23 +1,23 @@
 ---
-title: VestInfo.VestDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: VestInfo Properti. Mendapat atau menetapkan tanggal di mana persentase vesting berubah. Defaultnya adalah persentase hak berlaku untuk tanggal saat ini.
+title: "VestDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal di mana persentase vesting berubah. Defaultnya adalah persentase yang telah vested berlaku untuk tanggal saat ini."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.investment/vestinfo/vestdate/
 ---
 ## VestInfo.VestDate property
 
-Mendapat atau menetapkan tanggal di mana persentase vesting berubah. Defaultnya adalah persentase hak berlaku untuk tanggal saat ini.
+Mendapatkan atau mengatur tanggal di mana persentase vesting berubah. Defaultnya adalah persentase yang telah vested berlaku untuk tanggal saat ini.
 
 ```csharp
 public string VestDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [VestInfo](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../vestinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [VestInfo](../../vestinfo)
+* namespace [Aspose.Finance.Ofx.Investment](../../vestinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

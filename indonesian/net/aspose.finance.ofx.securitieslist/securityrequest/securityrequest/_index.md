@@ -1,23 +1,23 @@
 ---
-title: SecurityRequest.SecurityRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SecurityRequest konstruktor. Menginisialisasi instance baru dariSecurityRequest kelas.
+title: "SecurityRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari SecurityRequestaspose.finance.ofx.securitieslist/securityrequest class."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.securitieslist/securityrequest/securityrequest/
 ---
 ## SecurityRequest constructor
 
-Menginisialisasi instance baru dari[`SecurityRequest`](../) kelas.
+Menginisialisasi instance baru dari [`SecurityRequest`](../../securityrequest) class.
 
 ```csharp
 public SecurityRequest()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [SecurityRequest](../)
-* ruang nama [Aspose.Finance.Ofx.SecuritiesList](../../securityrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [SecurityRequest](../../securityrequest)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../securityrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

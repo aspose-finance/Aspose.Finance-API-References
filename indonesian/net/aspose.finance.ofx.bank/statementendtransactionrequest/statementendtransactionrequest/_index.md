@@ -1,23 +1,23 @@
 ---
-title: StatementEndTransactionRequest.StatementEndTransactionRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: StatementEndTransactionRequest konstruktor. Menginisialisasi instance baru dariStatementEndTransactionRequest kelas.
+title: "StatementEndTransactionRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas StatementEndTransactionRequestaspose.finance.ofx.bank/statementendtransactionrequest."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.bank/statementendtransactionrequest/statementendtransactionrequest/
 ---
 ## StatementEndTransactionRequest constructor
 
-Menginisialisasi instance baru dari[`StatementEndTransactionRequest`](../) kelas.
+Menginisialisasi instance baru dari kelas [`StatementEndTransactionRequest`](../../statementendtransactionrequest).
 
 ```csharp
 public StatementEndTransactionRequest()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [StatementEndTransactionRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../statementendtransactionrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [StatementEndTransactionRequest](../../statementendtransactionrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../statementendtransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class OpenOrderBuyStock
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Investment.OpenOrderBuyStock kelas. Kelas stok beli pesanan terbuka.
+title: "OpenOrderBuyStock"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas order beli saham terbuka."
 type: docs
 weight: 3270
 url: /id/net/aspose.finance.ofx.investment/openorderbuystock/
 ---
 ## OpenOrderBuyStock class
 
-Kelas stok beli pesanan terbuka.
+Kelas order beli saham terbuka.
 
 ```csharp
 public class OpenOrderBuyStock : AbstractOpenOrder
@@ -16,21 +16,21 @@ public class OpenOrderBuyStock : AbstractOpenOrder
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [OpenOrderBuyStock](openorderbuystock/)() | Menginisialisasi instance baru dari`OpenOrderBuyStock` kelas. |
+| [OpenOrderBuyStock](openorderbuystock)() | Menginisialisasi sebuah instance baru dari kelas [`OpenOrderBuyStock`](../openorderbuystock). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BuyType](../../aspose.finance.ofx.investment/openorderbuystock/buytype/) { get; set; } | Mendapat atau menetapkan jenis pembelian. |
-| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder/) { get; set; } | Mendapat atau menyetel[`GeneralOpenOrder`](../generalopenorder/) . |
+| [BuyType](../../aspose.finance.ofx.investment/openorderbuystock/buytype) { get; set; } | Mendapatkan atau mengatur jenis pembelian. |
+| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder) { get; set; } | Mendapatkan atau mengatur [`GeneralOpenOrder`](../generalopenorder). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractOpenOrder](../abstractopenorder/)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractOpenOrder](../abstractopenorder)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

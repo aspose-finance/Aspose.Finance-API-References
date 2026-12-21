@@ -1,7 +1,7 @@
 ---
-title: Class MarginInterest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Investment.MarginInterest kelas. Kelas bunga margin investasi.
+title: "MarginInterest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas bunga margin investasi."
 type: docs
 weight: 3210
 url: /id/net/aspose.finance.ofx.investment/margininterest/
@@ -16,24 +16,24 @@ public class MarginInterest : AbstractInvestmentTransaction
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [MarginInterest](margininterest/)() | Menginisialisasi instance baru dari`MarginInterest` kelas. |
+| [MarginInterest](margininterest)() | Menginisialisasi instance baru dari kelas [`MarginInterest`](../margininterest). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Currency](../../aspose.finance.ofx.investment/margininterest/currency/) { get; set; } | Mendapat atau menyetel[`Currency`](./currency/) . |
-| [InvestmentTransaction](../../aspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction/) { get; set; } | Mendapat atau menyetel[`InvestmentTransaction`](../abstractinvestmenttransaction/investmenttransaction/) . |
-| [OriginCurrency](../../aspose.finance.ofx.investment/margininterest/origincurrency/) { get; set; } | Mendapat atau menetapkan asal[`Currency`](./currency/) . |
-| [SubAccountFund](../../aspose.finance.ofx.investment/margininterest/subaccountfund/) { get; set; } | Mendapat atau menetapkan dari mana uang untuk transaksi berasal atau pergi ke. |
-| [Total](../../aspose.finance.ofx.investment/margininterest/total/) { get; set; } | Mendapat atau menetapkan total transaksi. |
+| [Currency](../../aspose.finance.ofx.investment/margininterest/currency) { get; set; } | Mendapatkan atau mengatur [`Currency`](./currency). |
+| [InvestmentTransaction](../../aspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction) { get; set; } | Mendapatkan atau mengatur [`InvestmentTransaction`](../abstractinvestmenttransaction/investmenttransaction). |
+| [OriginCurrency](../../aspose.finance.ofx.investment/margininterest/origincurrency) { get; set; } | Mendapatkan atau mengatur asal [`Currency`](./currency). |
+| [SubAccountFund](../../aspose.finance.ofx.investment/margininterest/subaccountfund) { get; set; } | Mendapatkan atau mengatur dari mana uang untuk transaksi berasal atau pergi ke. |
+| [Total](../../aspose.finance.ofx.investment/margininterest/total) { get; set; } | Mendapatkan atau mengatur total transaksi. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractInvestmentTransaction](../abstractinvestmenttransaction/)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractInvestmentTransaction](../abstractinvestmenttransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

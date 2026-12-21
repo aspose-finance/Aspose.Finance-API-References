@@ -1,23 +1,23 @@
 ---
-title: Tax1098TransactionResponse.Tax1098TransactionResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Tax1098TransactionResponse konstruktor. Menginisialisasi instance baru dariTax1098TransactionResponse kelas.
+title: "Tax1098TransactionResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi sebuah instance baru dari kelas Tax1098TransactionResponseaspose.finance.ofx.tax1098/tax1098transactionresponse."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.tax1098/tax1098transactionresponse/tax1098transactionresponse/
 ---
 ## Tax1098TransactionResponse constructor
 
-Menginisialisasi instance baru dari[`Tax1098TransactionResponse`](../) kelas.
+Menginisialisasi sebuah instance baru dari kelas [`Tax1098TransactionResponse`](../../tax1098transactionresponse).
 
 ```csharp
 public Tax1098TransactionResponse()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Tax1098TransactionResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Tax1098](../../tax1098transactionresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [Tax1098TransactionResponse](../../tax1098transactionresponse)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../tax1098transactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

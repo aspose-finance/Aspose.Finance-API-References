@@ -1,23 +1,23 @@
 ---
-title: ContextEntity.IdentifierScheme
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ContextEntity Properti. Mendapat atau menyetel skema pengidentifikasi entitas konteks.
+title: "IdentifierScheme"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur skema pengidentifikasi entitas konteks."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.xbrl/contextentity/identifierscheme/
 ---
 ## ContextEntity.IdentifierScheme property
 
-Mendapat atau menyetel skema pengidentifikasi entitas konteks.
+Mendapatkan atau mengatur skema pengidentifikasi entitas konteks.
 
 ```csharp
 public string IdentifierScheme { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ContextEntity](../)
-* ruang nama [Aspose.Finance.Xbrl](../../contextentity/)
-* perakitan [Aspose.Finance](../../../)
+* class [ContextEntity](../../contextentity)
+* namespace [Aspose.Finance.Xbrl](../../contextentity)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

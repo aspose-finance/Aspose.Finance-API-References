@@ -1,23 +1,23 @@
 ---
-title: YearToDate.YearToDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: YearToDate konstruktor. Menginisialisasi instance baru dariYearToDate kelas.
+title: "YearToDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari YearToDateaspose.finance.ofx.investment/yeartodate class."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.investment/yeartodate/yeartodate/
 ---
 ## YearToDate constructor
 
-Menginisialisasi instance baru dari[`YearToDate`](../) kelas.
+Menginisialisasi instance baru dari [`YearToDate`](../../yeartodate) class.
 
 ```csharp
 public YearToDate()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [YearToDate](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../yeartodate/)
-* perakitan [Aspose.Finance](../../../)
+* class [YearToDate](../../yeartodate)
+* namespace [Aspose.Finance.Ofx.Investment](../../yeartodate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

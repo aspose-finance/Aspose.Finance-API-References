@@ -1,23 +1,23 @@
 ---
-title: OpenOrderBuyOther.OpenOrderBuyOther
-second_title: Aspose.Finance untuk Referensi .NET API
-description: OpenOrderBuyOther konstruktor. Menginisialisasi instance baru dariOpenOrderBuyOther kelas.
+title: "OpenOrderBuyOther"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi sebuah instance baru dari OpenOrderBuyOtheraspose.finance.ofx.investment/openorderbuyother kelas."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.investment/openorderbuyother/openorderbuyother/
 ---
 ## OpenOrderBuyOther constructor
 
-Menginisialisasi instance baru dari[`OpenOrderBuyOther`](../) kelas.
+Menginisialisasi sebuah instance baru dari [`OpenOrderBuyOther`](../../openorderbuyother) kelas.
 
 ```csharp
 public OpenOrderBuyOther()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [OpenOrderBuyOther](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../openorderbuyother/)
-* perakitan [Aspose.Finance](../../../)
+* class [OpenOrderBuyOther](../../openorderbuyother)
+* namespace [Aspose.Finance.Ofx.Investment](../../openorderbuyother)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

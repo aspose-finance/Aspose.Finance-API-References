@@ -1,14 +1,14 @@
 ---
-title: Class FinancialInstitutionPortion
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.SecuritiesList.FinancialInstitutionPortion kelas. Porsi reksa dana dengan klasifikasi aset tertentu.
+title: "FinancialInstitutionPortion"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Bagian dari reksa dana dengan klasifikasi aset tertentu."
 type: docs
 weight: 5080
 url: /id/net/aspose.finance.ofx.securitieslist/financialinstitutionportion/
 ---
 ## FinancialInstitutionPortion class
 
-Porsi reksa dana dengan klasifikasi aset tertentu.
+Bagian dari reksa dana dengan klasifikasi aset tertentu.
 
 ```csharp
 public class FinancialInstitutionPortion
@@ -16,20 +16,20 @@ public class FinancialInstitutionPortion
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [FinancialInstitutionPortion](financialinstitutionportion/)() | Menginisialisasi instance baru dari`FinancialInstitutionPortion` kelas. |
+| [FinancialInstitutionPortion](financialinstitutionportion)() | Menginisialisasi instance baru dari kelas [`FinancialInstitutionPortion`](../financialinstitutionportion). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [FIAssetClass](../../aspose.finance.ofx.securitieslist/financialinstitutionportion/fiassetclass/) { get; set; } | Mendapat atau menyetel string teks yang berisi kelas aset yang ditentukan FI. |
-| [Percent](../../aspose.finance.ofx.securitieslist/financialinstitutionportion/percent/) { get; set; } | Mendapat atau menetapkan persentase dana yang termasuk dalam kelas aset ini. |
+| [FIAssetClass](../../aspose.finance.ofx.securitieslist/financialinstitutionportion/fiassetclass) { get; set; } | Mendapatkan atau mengatur string teks yang berisi kelas aset yang didefinisikan FI. |
+| [Percent](../../aspose.finance.ofx.securitieslist/financialinstitutionportion/percent) { get; set; } | Mendapatkan atau mengatur persentase dana yang termasuk dalam kelas aset ini. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

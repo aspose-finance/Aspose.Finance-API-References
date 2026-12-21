@@ -1,23 +1,23 @@
 ---
-title: PendingTransaction.ExpireDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PendingTransaction Properti. Mendapatkan atau menetapkan tanggal berakhirnya penangguhan transaksi ini. Hanya valid untuk Jenis Transaksi adalah HOLD.
+title: "ExpireDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal hold pada transaksi ini akan kedaluwarsa. Hanya berlaku untuk TransactionType yang bernilai HOLD."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx/pendingtransaction/expiredate/
 ---
 ## PendingTransaction.ExpireDate property
 
-Mendapatkan atau menetapkan tanggal berakhirnya penangguhan transaksi ini. Hanya valid untuk Jenis Transaksi adalah HOLD.
+Mendapatkan atau mengatur tanggal hold pada transaksi ini akan kedaluwarsa. Hanya berlaku untuk TransactionType yang bernilai HOLD.
 
 ```csharp
 public string ExpireDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PendingTransaction](../)
-* ruang nama [Aspose.Finance.Ofx](../../pendingtransaction/)
-* perakitan [Aspose.Finance](../../../)
+* class [PendingTransaction](../../pendingtransaction)
+* namespace [Aspose.Finance.Ofx](../../pendingtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

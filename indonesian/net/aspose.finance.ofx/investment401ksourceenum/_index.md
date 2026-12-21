@@ -1,14 +1,14 @@
 ---
-title: Enum Investment401kSourceEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Investment401kSourceEnum enum. Untuk 401k akun jenis sumber uang enum.
+title: "Investment401kSourceEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Untuk enum tipe sumber uang pada akun 401k."
 type: docs
 weight: 3630
 url: /id/net/aspose.finance.ofx/investment401ksourceenum/
 ---
 ## Investment401kSourceEnum enumeration
 
-Untuk 401(k) akun, jenis sumber uang enum.
+Enum tipe sumber dana untuk akun 401(k).
 
 ```csharp
 public enum Investment401kSourceEnum
@@ -16,19 +16,19 @@ public enum Investment401kSourceEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| PRETAX | `0` | Sebelum Pajak |
-| AFTERTAX | `1` | Setelah Pajak |
-| MATCH | `2` | Cocokkan |
-| PROFITSHARING | `3` | Bagi Hasil |
-| ROLLOVER | `4` | Putar |
-| OTHERVEST | `5` | Rompi Lainnya |
-| OTHERNONVEST | `6` | Nonvest lainnya |
+| PRETAX | `0` | PreTax |
+| AFTERTAX | `1` | AfterTax |
+| MATCH | `2` | Match |
+| PROFITSHARING | `3` | Profit Sharing |
+| ROLLOVER | `4` | Rollover |
+| OTHERVEST | `5` | Other Vest |
+| OTHERNONVEST | `6` | Other Nonvest |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

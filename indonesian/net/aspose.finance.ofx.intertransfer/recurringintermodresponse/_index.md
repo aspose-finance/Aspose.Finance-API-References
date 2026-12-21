@@ -1,14 +1,14 @@
 ---
-title: Class RecurringInterModResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.InterTransfer.RecurringInterModResponse kelas. Kelas respons modifikasi antar bank berulang.
+title: "RecurringInterModResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas respons modifikasi antarbank berulang."
 type: docs
 weight: 2530
 url: /id/net/aspose.finance.ofx.intertransfer/recurringintermodresponse/
 ---
 ## RecurringInterModResponse class
 
-Kelas respons modifikasi antar bank berulang.
+Kelas respons modifikasi antarbank berulang.
 
 ```csharp
 public class RecurringInterModResponse : AbstractRecurringInterResponse
@@ -16,23 +16,23 @@ public class RecurringInterModResponse : AbstractRecurringInterResponse
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [RecurringInterModResponse](recurringintermodresponse/)() | Menginisialisasi instance baru dari`RecurringInterModResponse` kelas. |
+| [RecurringInterModResponse](recurringintermodresponse)() | Menginisialisasi sebuah instance baru dari kelas [`RecurringInterModResponse`](../recurringintermodresponse). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [InterResponse](../../aspose.finance.ofx.intertransfer/recurringintermodresponse/interresponse/) { get; set; } | Mendapat atau menyetel[`InterResponse`](./interresponse/) . |
-| [ModifyPending](../../aspose.finance.ofx.intertransfer/recurringintermodresponse/modifypending/) { get; set; } | Mendapat atau menyetel flag pending modifikasi. Ya jika klien meminta agar server memodifikasi transfer yang tertunda dan yang akan datang. Tidak jika klien tidak meminta agar server memodifikasi transfer yang tertunda dan yang akan datang. |
-| [RecurringInstructions](../../aspose.finance.ofx.intertransfer/recurringintermodresponse/recurringinstructions/) { get; set; } | Mendapat atau menyetel[`RecurringInstructions`](./recurringinstructions/) . |
-| [RecurringServerId](../../aspose.finance.ofx.intertransfer/abstractrecurringinterresponse/recurringserverid/) { get; set; } | Mendapat atau menyetel ID yang ditetapkan server untuk model ini. |
+| [InterResponse](../../aspose.finance.ofx.intertransfer/recurringintermodresponse/interresponse) { get; set; } | Mendapatkan atau mengatur [`InterResponse`](./interresponse). |
+| [ModifyPending](../../aspose.finance.ofx.intertransfer/recurringintermodresponse/modifypending) { get; set; } | Mendapatkan atau mengatur flag modify pending. Ya jika klien meminta server memodifikasi transfer yang tertunda dan yang akan datang. Tidak jika klien tidak meminta server memodifikasi transfer yang tertunda dan yang akan datang. |
+| [RecurringInstructions](../../aspose.finance.ofx.intertransfer/recurringintermodresponse/recurringinstructions) { get; set; } | Mendapatkan atau mengatur [`RecurringInstructions`](./recurringinstructions). |
+| [RecurringServerId](../../aspose.finance.ofx.intertransfer/abstractrecurringinterresponse/recurringserverid) { get; set; } | Mendapatkan atau mengatur ID yang diberikan server untuk model ini. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractRecurringInterResponse](../abstractrecurringinterresponse/)
-* ruang nama [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractRecurringInterResponse](../abstractrecurringinterresponse)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

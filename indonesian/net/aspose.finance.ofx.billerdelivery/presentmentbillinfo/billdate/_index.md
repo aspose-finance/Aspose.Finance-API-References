@@ -1,23 +1,23 @@
 ---
-title: PresentmentBillInfo.BillDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentmentBillInfo Properti. Mendapat atau menetapkan tanggal tagihan.
+title: "BillDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal tagihan."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/billdate/
 ---
 ## PresentmentBillInfo.BillDate property
 
-Mendapat atau menetapkan tanggal tagihan.
+Mendapatkan atau mengatur tanggal tagihan.
 
 ```csharp
 public string BillDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PresentmentBillInfo](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [PresentmentBillInfo](../../presentmentbillinfo)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

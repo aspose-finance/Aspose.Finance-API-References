@@ -1,14 +1,14 @@
 ---
-title: Class PinChangeResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Signon.PinChangeResponse kelas. Kata sandi pengguna mengubah kelas respons.
+title: "PinChangeResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas respons perubahan kata sandi pengguna."
 type: docs
 weight: 5410
 url: /id/net/aspose.finance.ofx.signon/pinchangeresponse/
 ---
 ## PinChangeResponse class
 
-Kata sandi pengguna mengubah kelas respons.
+Kelas respons perubahan kata sandi pengguna.
 
 ```csharp
 public class PinChangeResponse
@@ -16,20 +16,20 @@ public class PinChangeResponse
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [PinChangeResponse](pinchangeresponse/)() | Menginisialisasi instance baru dari`PinChangeResponse` kelas. |
+| [PinChangeResponse](pinchangeresponse)() | Menginisialisasi instance baru dari kelas [`PinChangeResponse`](../pinchangeresponse). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ChangedDate](../../aspose.finance.ofx.signon/pinchangeresponse/changeddate/) { get; set; } | Mendapat atau mengatur tanggal dan waktu password diubah. |
-| [UserId](../../aspose.finance.ofx.signon/pinchangeresponse/userid/) { get; set; } | Mendapat atau menetapkan string identifikasi pengguna. |
+| [ChangedDate](../../aspose.finance.ofx.signon/pinchangeresponse/changeddate) { get; set; } | Mendapatkan atau mengatur tanggal dan waktu kata sandi diubah. |
+| [UserId](../../aspose.finance.ofx.signon/pinchangeresponse/userid) { get; set; } | Mendapatkan atau mengatur string identifikasi pengguna. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

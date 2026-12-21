@@ -1,23 +1,23 @@
 ---
-title: Status.Message
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Status Properti. Mendapat atau menyetel penjelasan tekstual dari FI.
+title: "Message"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur penjelasan tekstual dari FI."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx/status/message/
 ---
 ## Status.Message property
 
-Mendapat atau menyetel penjelasan tekstual dari FI.
+Mendapatkan atau mengatur penjelasan tekstual dari FI.
 
 ```csharp
 public string Message { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Status](../)
-* ruang nama [Aspose.Finance.Ofx](../../status/)
-* perakitan [Aspose.Finance](../../../)
+* class [Status](../../status)
+* namespace [Aspose.Finance.Ofx](../../status)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

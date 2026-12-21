@@ -1,14 +1,14 @@
 ---
-title: Class Metered
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Metered kelas. Menyediakan metode untuk menyetel kunci terukur.
+title: "Berukuran"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menyediakan metode untuk mengatur kunci bermeter."
 type: docs
 weight: 20
 url: /id/net/aspose.finance/metered/
 ---
 ## Metered class
 
-Menyediakan metode untuk menyetel kunci terukur.
+Menyediakan metode untuk mengatur kunci bermeter.
 
 ```csharp
 public class Metered
@@ -16,21 +16,21 @@ public class Metered
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Metered](metered/)() | Menginisialisasi instance baru dari kelas ini. |
+| [Metered](metered)() | Menginisialisasi instance baru dari kelas ini. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [SetMeteredKey](../../aspose.finance/metered/setmeteredkey/)(string, string) | Menetapkan kunci publik dan pribadi terukur |
-| static [GetConsumptionCredit](../../aspose.finance/metered/getconsumptioncredit/)() | Mendapat kredit konsumsi |
-| static [GetConsumptionQuantity](../../aspose.finance/metered/getconsumptionquantity/)() | Mendapat ukuran file konsumsi |
+| [SetMeteredKey](../../aspose.finance/metered/setmeteredkey)(string, string) | Mengatur kunci publik dan privat berukuran |
+| static [GetConsumptionCredit](../../aspose.finance/metered/getconsumptioncredit)() | Mendapatkan kredit konsumsi |
+| static [GetConsumptionQuantity](../../aspose.finance/metered/getconsumptionquantity)() | Mendapatkan ukuran file konsumsi |
 
 ### Contoh
 
-Dalam contoh ini, upaya akan dilakukan untuk menyetel kunci publik dan pribadi terukur
+Dalam contoh ini, akan dicoba untuk mengatur kunci publik dan privat berukuran
 
 ```csharp
 [C#]
@@ -52,9 +52,9 @@ Metered matered = new Metered();
 matered.setMeteredKey("PublicKey", "PrivateKey");
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance](../../aspose.finance/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance](../../aspose.finance)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,24 +1,24 @@
 ---
-title: LoanAccountInfo.LoanType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LoanAccountInfo Properti. Mendapat atau menetapkan jenis pinjaman.
+title: "LoanType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tipe pinjaman."
 type: docs
 weight: 140
 url: /id/net/aspose.finance.ofx/loanaccountinfo/loantype/
 ---
 ## LoanAccountInfo.LoanType property
 
-Mendapat atau menetapkan jenis pinjaman.
+Mendapatkan atau mengatur tipe pinjaman.
 
 ```csharp
 public LoanTypeEnum LoanType { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [LoanTypeEnum](../../loantypeenum/)
-* class [LoanAccountInfo](../)
-* ruang nama [Aspose.Finance.Ofx](../../loanaccountinfo/)
-* perakitan [Aspose.Finance](../../../)
+* enum [LoanTypeEnum](../../loantypeenum)
+* class [LoanAccountInfo](../../loanaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../loanaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,24 +1,24 @@
 ---
-title: Tax1098T_V100.FilerAddress
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Tax1098T_V100 Properti. Mendapat atau menyetelFilerAddress .
+title: "FilerAddress"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur FilerAddressaspose.finance.ofx.tax1098/tax1098t_v100/fileraddress."
 type: docs
 weight: 70
 url: /id/net/aspose.finance.ofx.tax1098/tax1098t_v100/fileraddress/
 ---
 ## Tax1098T_V100.FilerAddress property
 
-Mendapat atau menyetel`FilerAddress` .
+Mendapatkan atau mengatur `FilerAddress`.
 
 ```csharp
 public FilerAddress FilerAddress { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [FilerAddress](../../fileraddress/)
-* class [Tax1098T_V100](../)
-* ruang nama [Aspose.Finance.Ofx.Tax1098](../../tax1098t_v100/)
-* perakitan [Aspose.Finance](../../../)
+* class [FilerAddress](../../fileraddress)
+* class [Tax1098T_V100](../../tax1098t_v100)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../tax1098t_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

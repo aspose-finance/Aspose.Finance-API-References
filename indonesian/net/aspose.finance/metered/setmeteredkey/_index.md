@@ -1,28 +1,28 @@
 ---
-title: Metered.SetMeteredKey
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Metered metode. Menetapkan kunci publik dan pribadi terukur
+title: "SetMeteredKey"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mengatur kunci publik dan privat berukuran"
 type: docs
 weight: 20
 url: /id/net/aspose.finance/metered/setmeteredkey/
 ---
 ## Metered.SetMeteredKey method
 
-Menetapkan kunci publik dan pribadi terukur
+Mengatur kunci publik dan privat berukuran
 
 ```csharp
 public void SetMeteredKey(string publicKey, string privateKey)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | publicKey | String | kunci publik |
 | privateKey | String | kunci pribadi |
 
-### Lihat juga
+### Lihat Juga
 
-* class [Metered](../)
-* ruang nama [Aspose.Finance](../../metered/)
-* perakitan [Aspose.Finance](../../../)
+* class [Metered](../../metered)
+* namespace [Aspose.Finance](../../metered)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

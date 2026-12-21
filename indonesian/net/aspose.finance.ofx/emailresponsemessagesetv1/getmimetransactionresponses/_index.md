@@ -1,24 +1,24 @@
 ---
-title: EmailResponseMessageSetV1.GetMimeTransactionResponses
-second_title: Aspose.Finance untuk Referensi .NET API
-description: EmailResponseMessageSetV1 Properti. Mendapat atau menyetel koleksi dariGetMimeTransactionResponse .
+title: "GetMimeTransactionResponses"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi GetMimeTransactionResponseaspose.finance.ofx.email/getmimetransactionresponse."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx/emailresponsemessagesetv1/getmimetransactionresponses/
 ---
 ## EmailResponseMessageSetV1.GetMimeTransactionResponses property
 
-Mendapat atau menyetel koleksi dari[`GetMimeTransactionResponse`](../../../aspose.finance.ofx.email/getmimetransactionresponse/) .
+Mendapatkan atau mengatur koleksi [`GetMimeTransactionResponse`](../../../aspose.finance.ofx.email/getmimetransactionresponse).
 
 ```csharp
 public List<GetMimeTransactionResponse> GetMimeTransactionResponses { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [GetMimeTransactionResponse](../../../aspose.finance.ofx.email/getmimetransactionresponse/)
-* class [EmailResponseMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx](../../emailresponsemessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [GetMimeTransactionResponse](../../../aspose.finance.ofx.email/getmimetransactionresponse)
+* class [EmailResponseMessageSetV1](../../emailresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../emailresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: IncTransaction.IncTransaction
-second_title: Aspose.Finance untuk Referensi .NET API
-description: IncTransaction konstruktor. Menginisialisasi instance baru dariIncTransaction kelas.
+title: "IncTransaction"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari IncTransactionaspose.finance.ofx/inctransaction class."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx/inctransaction/inctransaction/
 ---
 ## IncTransaction constructor
 
-Menginisialisasi instance baru dari[`IncTransaction`](../) kelas.
+Menginisialisasi instance baru dari [`IncTransaction`](../../inctransaction) class.
 
 ```csharp
 public IncTransaction()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [IncTransaction](../)
-* ruang nama [Aspose.Finance.Ofx](../../inctransaction/)
-* perakitan [Aspose.Finance](../../../)
+* class [IncTransaction](../../inctransaction)
+* namespace [Aspose.Finance.Ofx](../../inctransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

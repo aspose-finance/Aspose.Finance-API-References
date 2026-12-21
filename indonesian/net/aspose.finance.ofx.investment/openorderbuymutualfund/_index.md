@@ -1,14 +1,14 @@
 ---
-title: Class OpenOrderBuyMutualFund
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Investment.OpenOrderBuyMutualFund kelas. Kelas open order beli reksa dana.
+title: "OpenOrderBuyMutualFund"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas order beli reksa dana terbuka."
 type: docs
 weight: 3240
 url: /id/net/aspose.finance.ofx.investment/openorderbuymutualfund/
 ---
 ## OpenOrderBuyMutualFund class
 
-Kelas open order beli reksa dana.
+Kelas order beli reksa dana terbuka.
 
 ```csharp
 public class OpenOrderBuyMutualFund : AbstractOpenOrder
@@ -16,22 +16,22 @@ public class OpenOrderBuyMutualFund : AbstractOpenOrder
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [OpenOrderBuyMutualFund](openorderbuymutualfund/)() | Menginisialisasi instance baru dari`OpenOrderBuyMutualFund` kelas. |
+| [OpenOrderBuyMutualFund](openorderbuymutualfund)() | Menginisialisasi instance baru dari kelas [`OpenOrderBuyMutualFund`](../openorderbuymutualfund). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BuyType](../../aspose.finance.ofx.investment/openorderbuymutualfund/buytype/) { get; set; } | Mendapat atau menetapkan jenis pembelian. |
-| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder/) { get; set; } | Mendapat atau menyetel[`GeneralOpenOrder`](../generalopenorder/) . |
-| [UnitType](../../aspose.finance.ofx.investment/openorderbuymutualfund/unittype/) { get; set; } | Mendapat atau menetapkan apa yang diwakili oleh unit. |
+| [BuyType](../../aspose.finance.ofx.investment/openorderbuymutualfund/buytype) { get; set; } | Mendapatkan atau mengatur jenis pembelian. |
+| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder) { get; set; } | Mendapatkan atau mengatur [`GeneralOpenOrder`](../generalopenorder). |
+| [UnitType](../../aspose.finance.ofx.investment/openorderbuymutualfund/unittype) { get; set; } | Mendapatkan atau mengatur apa yang diwakili oleh unit. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractOpenOrder](../abstractopenorder/)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractOpenOrder](../abstractopenorder)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

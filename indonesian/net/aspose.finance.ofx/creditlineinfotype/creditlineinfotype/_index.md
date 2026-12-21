@@ -1,23 +1,23 @@
 ---
-title: CreditLineInfoType.CreditLineInfoType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: CreditLineInfoType konstruktor. Menginisialisasi instance baru dariCreditLineInfoType kelas.
+title: "CreditLineInfoType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas CreditLineInfoTypeaspose.finance.ofx/creditlineinfotype."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx/creditlineinfotype/creditlineinfotype/
 ---
 ## CreditLineInfoType constructor
 
-Menginisialisasi instance baru dari[`CreditLineInfoType`](../) kelas.
+Menginisialisasi instance baru dari kelas [`CreditLineInfoType`](../../creditlineinfotype).
 
 ```csharp
 public CreditLineInfoType()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [CreditLineInfoType](../)
-* ruang nama [Aspose.Finance.Ofx](../../creditlineinfotype/)
-* perakitan [Aspose.Finance](../../../)
+* class [CreditLineInfoType](../../creditlineinfotype)
+* namespace [Aspose.Finance.Ofx](../../creditlineinfotype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

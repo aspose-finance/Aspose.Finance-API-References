@@ -1,14 +1,14 @@
 ---
-title: Enum LongShortEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Tax1099.LongShortEnum enum. Enum pendek panjang.
+title: "LongShortEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum panjang pendek."
 type: docs
 weight: 5950
 url: /id/net/aspose.finance.ofx.tax1099/longshortenum/
 ---
 ## LongShortEnum enumeration
 
-Enum pendek panjang.
+Enum panjang pendek.
 
 ```csharp
 public enum LongShortEnum
@@ -16,15 +16,15 @@ public enum LongShortEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| LONG | `0` | Panjang |
-| SHORT | `1` | Pendek |
-| QUAL5YEAR | `2` | Kual5Tahun |
+| LONG | `0` | Long |
+| SHORT | `1` | Short |
+| QUAL5YEAR | `2` | Qual5Year |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

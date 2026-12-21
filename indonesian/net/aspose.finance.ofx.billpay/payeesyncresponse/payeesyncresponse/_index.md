@@ -1,23 +1,23 @@
 ---
-title: PayeeSyncResponse.PayeeSyncResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PayeeSyncResponse konstruktor. Menginisialisasi instance baru dariPayeeSyncResponse kelas.
+title: "PayeeSyncResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas PayeeSyncResponseaspose.finance.ofx.billpay/payeesyncresponse."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.billpay/payeesyncresponse/payeesyncresponse/
 ---
 ## PayeeSyncResponse constructor
 
-Menginisialisasi instance baru dari[`PayeeSyncResponse`](../) kelas.
+Menginisialisasi instance baru dari kelas [`PayeeSyncResponse`](../../payeesyncresponse).
 
 ```csharp
 public PayeeSyncResponse()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PayeeSyncResponse](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../payeesyncresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [PayeeSyncResponse](../../payeesyncresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../payeesyncresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: WireBeneficiary.Memo
-second_title: Aspose.Finance untuk Referensi .NET API
-description: WireBeneficiary Properti. Mendapat atau mengatur informasi untuk penerima.
+title: "Memo"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur informasi untuk penerima manfaat."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.wiretransfer/wirebeneficiary/memo/
 ---
 ## WireBeneficiary.Memo property
 
-Mendapat atau mengatur informasi untuk penerima.
+Mendapatkan atau mengatur informasi untuk penerima manfaat.
 
 ```csharp
 public string Memo { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [WireBeneficiary](../)
-* ruang nama [Aspose.Finance.Ofx.WireTransfer](../../wirebeneficiary/)
-* perakitan [Aspose.Finance](../../../)
+* class [WireBeneficiary](../../wirebeneficiary)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../wirebeneficiary)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

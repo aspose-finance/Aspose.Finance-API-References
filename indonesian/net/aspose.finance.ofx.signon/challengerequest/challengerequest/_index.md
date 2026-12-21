@@ -1,23 +1,23 @@
 ---
-title: ChallengeRequest.ChallengeRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ChallengeRequest konstruktor. Menginisialisasi instance baru dariChallengeRequest kelas.
+title: "ChallengeRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas ChallengeRequestaspose.finance.ofx.signon/challengerequest."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.signon/challengerequest/challengerequest/
 ---
 ## ChallengeRequest constructor
 
-Menginisialisasi instance baru dari[`ChallengeRequest`](../) kelas.
+Menginisialisasi instance baru dari kelas [`ChallengeRequest`](../../challengerequest).
 
 ```csharp
 public ChallengeRequest()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ChallengeRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Signon](../../challengerequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [ChallengeRequest](../../challengerequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../challengerequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,24 +1,24 @@
 ---
-title: Tax1099MISC_V100.AdditionalStateTaxWithheldAggregate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Tax1099MISC_V100 Properti. Mendapat atau menyetelAdditionalStateTaxWithheldAggregate .
+title: "AdditionalStateTaxWithheldAggregate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur AdditionalStateTaxWithheldAggregateaspose.finance.ofx.tax1099/tax1099misc_v100/additionalstatetaxwithheldaggregate."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.tax1099/tax1099misc_v100/additionalstatetaxwithheldaggregate/
 ---
 ## Tax1099MISC_V100.AdditionalStateTaxWithheldAggregate property
 
-Mendapat atau menyetel`AdditionalStateTaxWithheldAggregate` .
+Mendapatkan atau mengatur `AdditionalStateTaxWithheldAggregate`.
 
 ```csharp
 public AdditionalStateTaxWithheldAggregate AdditionalStateTaxWithheldAggregate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AdditionalStateTaxWithheldAggregate](../../additionalstatetaxwithheldaggregate/)
-* class [Tax1099MISC_V100](../)
-* ruang nama [Aspose.Finance.Ofx.Tax1099](../../tax1099misc_v100/)
-* perakitan [Aspose.Finance](../../../)
+* class [AdditionalStateTaxWithheldAggregate](../../additionalstatetaxwithheldaggregate)
+* class [Tax1099MISC_V100](../../tax1099misc_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099misc_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

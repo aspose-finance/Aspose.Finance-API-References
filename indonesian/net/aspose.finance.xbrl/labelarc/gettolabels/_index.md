@@ -1,28 +1,28 @@
 ---
-title: LabelArc.GetToLabels
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LabelArc metode. Mendapat koleksi dari toLabel dalamLabelArc .
+title: "GetToLabels"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan koleksi ke Labelaspose.finance.xbrl/label dalam LabelArcaspose.finance.xbrl/labelarc."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.xbrl/labelarc/gettolabels/
 ---
 ## LabelArc.GetToLabels method
 
-Mendapat koleksi dari to[`Label`](../../label/) dalam[`LabelArc`](../) .
+Mendapatkan koleksi ke [`Label`](../../label) dalam [`LabelArc`](../../labelarc).
 
 ```csharp
 public List<Label> GetToLabels()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Koleksi ke[`Label`](../../label/).
+Koleksi ke [`Label`](../../label).
 
-### Lihat juga
+### Lihat Juga
 
-* class [Label](../../label/)
-* class [LabelArc](../)
-* ruang nama [Aspose.Finance.Xbrl](../../labelarc/)
-* perakitan [Aspose.Finance](../../../)
+* class [Label](../../label)
+* class [LabelArc](../../labelarc)
+* namespace [Aspose.Finance.Xbrl](../../labelarc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

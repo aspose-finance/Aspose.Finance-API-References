@@ -1,32 +1,32 @@
 ---
-title: ElementList.Item
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ElementList Properti. Mendapat elemen pada indeks yang ditentukan dalam daftar.
+title: "Item"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan elemen pada indeks yang ditentukan dalam daftar."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.xbrl.dom/elementlist/item/
 ---
 ## ElementList indexer
 
-Mendapat elemen pada indeks yang ditentukan dalam daftar.
+Mendapatkan elemen pada indeks yang ditentukan dalam daftar.
 
 ```csharp
 public Element this[int index] { get; }
 ```
 
-| Parameter | Keterangan |
+| Parameter | Deskripsi |
 | --- | --- |
-| index | Indeks elemen berbasis nol. |
+| indeks | Indeks berbasis nol dari elemen. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
 Elemen pada indeks yang ditentukan.
 
-### Lihat juga
+### Lihat Juga
 
-* class [Element](../../element/)
-* class [ElementList](../)
-* ruang nama [Aspose.Finance.Xbrl.Dom](../../elementlist/)
-* perakitan [Aspose.Finance](../../../)
+* class [Element](../../element)
+* class [ElementList](../../elementlist)
+* namespace [Aspose.Finance.Xbrl.Dom](../../elementlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: CreditcardMessageSetV1.CreditcardMessageSetV1
-second_title: Aspose.Finance untuk Referensi .NET API
-description: CreditcardMessageSetV1 konstruktor. Menginisialisasi instance baru dariCreditcardMessageSetV1 kelas.
+title: "CreditcardMessageSetV1"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi sebuah instance baru dari kelas CreditcardMessageSetV1aspose.finance.ofx.profile/creditcardmessagesetv1."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.profile/creditcardmessagesetv1/creditcardmessagesetv1/
 ---
 ## CreditcardMessageSetV1 constructor
 
-Menginisialisasi instance baru dari[`CreditcardMessageSetV1`](../) kelas.
+Menginisialisasi sebuah instance baru dari kelas [`CreditcardMessageSetV1`](../../creditcardmessagesetv1).
 
 ```csharp
 public CreditcardMessageSetV1()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [CreditcardMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../creditcardmessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [CreditcardMessageSetV1](../../creditcardmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../creditcardmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,24 +1,24 @@
 ---
-title: InceptToDate.Withdrawals
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InceptToDate Properti. Mendapat atau menyetelWithdrawals .
+title: "Withdrawals"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur Withdrawalsaspose.finance.ofx.investment/incepttodate/withdrawals."
 type: docs
 weight: 60
 url: /id/net/aspose.finance.ofx.investment/incepttodate/withdrawals/
 ---
 ## InceptToDate.Withdrawals property
 
-Mendapat atau menyetel`Withdrawals` .
+Mendapatkan atau mengatur `Withdrawals`.
 
 ```csharp
 public Withdrawals Withdrawals { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Withdrawals](../../withdrawals/)
-* class [InceptToDate](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../incepttodate/)
-* perakitan [Aspose.Finance](../../../)
+* class [Withdrawals](../../withdrawals)
+* class [InceptToDate](../../incepttodate)
+* namespace [Aspose.Finance.Ofx.Investment](../../incepttodate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class BankMessageSet
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Profile.BankMessageSet kelas. Kumpulan pesan untuk perbankan.
+title: "BankMessageSet"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Set pesan untuk perbankan."
 type: docs
 weight: 4390
 url: /id/net/aspose.finance.ofx.profile/bankmessageset/
 ---
 ## BankMessageSet class
 
-Kumpulan pesan untuk perbankan.
+Set pesan untuk perbankan.
 
 ```csharp
 public class BankMessageSet : AbstractMessageSet
@@ -16,20 +16,20 @@ public class BankMessageSet : AbstractMessageSet
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BankMessageSet](bankmessageset/)() | Menginisialisasi instance baru dari`BankMessageSet` kelas. |
+| [BankMessageSet](bankmessageset)() | Menginisialisasi instance baru dari kelas [`BankMessageSet`](../bankmessageset). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BankMessageSetV1](../../aspose.finance.ofx.profile/bankmessageset/bankmessagesetv1/) { get; set; } | Mendapat atau menyetel[`BankMessageSetV1`](./bankmessagesetv1/) . |
+| [BankMessageSetV1](../../aspose.finance.ofx.profile/bankmessageset/bankmessagesetv1) { get; set; } | Mendapatkan atau mengatur [`BankMessageSetV1`](./bankmessagesetv1). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractMessageSet](../abstractmessageset/)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractMessageSet](../abstractmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

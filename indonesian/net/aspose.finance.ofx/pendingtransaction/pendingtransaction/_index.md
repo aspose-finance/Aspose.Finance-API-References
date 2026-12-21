@@ -1,23 +1,23 @@
 ---
-title: PendingTransaction.PendingTransaction
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PendingTransaction konstruktor. Menginisialisasi instance baru dariPendingTransaction kelas.
+title: "PendingTransaction"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi sebuah instance baru dari kelas PendingTransactionaspose.finance.ofx/pendingtransaction."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx/pendingtransaction/pendingtransaction/
 ---
 ## PendingTransaction constructor
 
-Menginisialisasi instance baru dari[`PendingTransaction`](../) kelas.
+Menginisialisasi sebuah instance baru dari kelas [`PendingTransaction`](../../pendingtransaction).
 
 ```csharp
 public PendingTransaction()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PendingTransaction](../)
-* ruang nama [Aspose.Finance.Ofx](../../pendingtransaction/)
-* perakitan [Aspose.Finance](../../../)
+* class [PendingTransaction](../../pendingtransaction)
+* namespace [Aspose.Finance.Ofx](../../pendingtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

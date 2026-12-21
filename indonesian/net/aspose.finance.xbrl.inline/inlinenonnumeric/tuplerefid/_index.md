@@ -1,23 +1,23 @@
 ---
-title: InlineNonnumeric.TupleRefId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InlineNonnumeric Properti. Mendapat atau menetapkan id referensi tuple dariInlineNonnumeric .
+title: "TupleRefId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur id referensi tuple dari InlineNonnumericaspose.finance.xbrl.inline/inlinenonnumeric."
 type: docs
 weight: 90
 url: /id/net/aspose.finance.xbrl.inline/inlinenonnumeric/tuplerefid/
 ---
 ## InlineNonnumeric.TupleRefId property
 
-Mendapat atau menetapkan id referensi tuple dari[`InlineNonnumeric`](../) .
+Mendapatkan atau mengatur id referensi tuple dari [`InlineNonnumeric`](../../inlinenonnumeric).
 
 ```csharp
 public string TupleRefId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InlineNonnumeric](../)
-* ruang nama [Aspose.Finance.Xbrl.Inline](../../inlinenonnumeric/)
-* perakitan [Aspose.Finance](../../../)
+* class [InlineNonnumeric](../../inlinenonnumeric)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinenonnumeric)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: Class ImageTransactionRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Image.ImageTransactionRequest kelas. Kelas permintaan transaksi gambar.
+title: "ImageTransactionRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas permintaan transaksi gambar."
 type: docs
 weight: 2300
 url: /id/net/aspose.finance.ofx.image/imagetransactionrequest/
@@ -16,24 +16,24 @@ public class ImageTransactionRequest : AbstractTransactionRequest
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ImageTransactionRequest](imagetransactionrequest/)() | Menginisialisasi instance baru dari`ImageTransactionRequest` kelas. |
+| [ImageTransactionRequest](imagetransactionrequest)() | Menginisialisasi instance baru dari kelas [`ImageTransactionRequest`](../imagetransactionrequest). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie/) { get; set; } | Mendapat atau menyetel data yang akan di-echo dalam respons transaksi |
-| [ImageRequest](../../aspose.finance.ofx.image/imagetransactionrequest/imagerequest/) { get; set; } | Mendapat atau menyetel[`ImageRequest`](./imagerequest/) . |
-| [OfxExtension](../../aspose.finance.ofx.image/imagetransactionrequest/ofxextension/) { get; set; } | Mendapat atau menyetel[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber/) { get; set; } | Mendapat atau menetapkan nomor otorisasi transaksi. |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid/) { get; set; } | Mendapat atau menyetel ID unik global yang ditetapkan klien untuk transaksi ini |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | Mendapatkan atau mengatur data yang akan diulang dalam respons transaksi |
+| [ImageRequest](../../aspose.finance.ofx.image/imagetransactionrequest/imagerequest) { get; set; } | Mendapatkan atau mengatur [`ImageRequest`](./imagerequest). |
+| [OfxExtension](../../aspose.finance.ofx.image/imagetransactionrequest/ofxextension) { get; set; } | Mendapatkan atau mengatur [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | Mendapatkan atau mengatur nomor otorisasi transaksi. |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | Mendapatkan atau mengatur ID unik global yang ditetapkan klien untuk transaksi ini |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest/)
-* ruang nama [Aspose.Finance.Ofx.Image](../../aspose.finance.ofx.image/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
+* namespace [Aspose.Finance.Ofx.Image](../../aspose.finance.ofx.image)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: Withdrawals.OtherVest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Withdrawals Properti. Mendapat atau menetapkan penarikan vesting lainnya.
+title: "OtherVest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur penarikan vesting lainnya."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx.investment/withdrawals/othervest/
 ---
 ## Withdrawals.OtherVest property
 
-Mendapat atau menetapkan penarikan vesting lainnya.
+Mendapatkan atau mengatur penarikan vesting lainnya.
 
 ```csharp
 public string OtherVest { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Withdrawals](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../withdrawals/)
-* perakitan [Aspose.Finance](../../../)
+* class [Withdrawals](../../withdrawals)
+* namespace [Aspose.Finance.Ofx.Investment](../../withdrawals)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

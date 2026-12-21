@@ -1,24 +1,24 @@
 ---
-title: OpenOrderBuyMutualFund.BuyType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: OpenOrderBuyMutualFund Properti. Mendapat atau menetapkan jenis pembelian.
+title: "BuyType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur jenis pembelian."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.investment/openorderbuymutualfund/buytype/
 ---
 ## OpenOrderBuyMutualFund.BuyType property
 
-Mendapat atau menetapkan jenis pembelian.
+Mendapatkan atau mengatur jenis pembelian.
 
 ```csharp
 public BuyEnum BuyType { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [BuyEnum](../../buyenum/)
-* class [OpenOrderBuyMutualFund](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../openorderbuymutualfund/)
-* perakitan [Aspose.Finance](../../../)
+* enum [BuyEnum](../../buyenum)
+* class [OpenOrderBuyMutualFund](../../openorderbuymutualfund)
+* namespace [Aspose.Finance.Ofx.Investment](../../openorderbuymutualfund)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

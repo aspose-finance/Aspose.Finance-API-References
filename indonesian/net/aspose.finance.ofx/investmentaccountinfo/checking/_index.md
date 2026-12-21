@@ -1,23 +1,23 @@
 ---
-title: InvestmentAccountInfo.Checking
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentAccountInfo Properti. Mendapatkan atau menyetel apakah akun memiliki hak istimewa untuk menulis cek.
+title: "Checking"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur apakah akun memiliki hak menulis cek."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx/investmentaccountinfo/checking/
 ---
 ## InvestmentAccountInfo.Checking property
 
-Mendapatkan atau menyetel apakah akun memiliki hak istimewa untuk menulis cek.
+Mendapatkan atau mengatur apakah akun memiliki hak menulis cek.
 
 ```csharp
 public bool Checking { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InvestmentAccountInfo](../)
-* ruang nama [Aspose.Finance.Ofx](../../investmentaccountinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [InvestmentAccountInfo](../../investmentaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../investmentaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

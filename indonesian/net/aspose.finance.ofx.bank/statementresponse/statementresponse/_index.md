@@ -1,23 +1,23 @@
 ---
-title: StatementResponse.StatementResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: StatementResponse konstruktor. Menginisialisasi instance baru dariStatementResponse kelas.
+title: "StatementResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas StatementResponseaspose.finance.ofx.bank/statementresponse."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.bank/statementresponse/statementresponse/
 ---
 ## StatementResponse constructor
 
-Menginisialisasi instance baru dari[`StatementResponse`](../) kelas.
+Menginisialisasi instance baru dari kelas [`StatementResponse`](../../statementresponse).
 
 ```csharp
 public StatementResponse()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [StatementResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../statementresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [StatementResponse](../../statementresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../statementresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

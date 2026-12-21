@@ -1,24 +1,24 @@
 ---
-title: BillPayResponseMessageSetV1.RecurringPaymentSyncResponses
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BillPayResponseMessageSetV1 Properti. Mendapat atau menyetel koleksi dariRecurringPaymentSyncResponse .
+title: "RecurringPaymentSyncResponses"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi dari RecurringPaymentSyncResponseaspose.finance.ofx.billpay/recurringpaymentsyncresponse."
 type: docs
 weight: 90
 url: /id/net/aspose.finance.ofx/billpayresponsemessagesetv1/recurringpaymentsyncresponses/
 ---
 ## BillPayResponseMessageSetV1.RecurringPaymentSyncResponses property
 
-Mendapat atau menyetel koleksi dari[`RecurringPaymentSyncResponse`](../../../aspose.finance.ofx.billpay/recurringpaymentsyncresponse/) .
+Mendapatkan atau mengatur koleksi dari [`RecurringPaymentSyncResponse`](../../../aspose.finance.ofx.billpay/recurringpaymentsyncresponse).
 
 ```csharp
 public List<RecurringPaymentSyncResponse> RecurringPaymentSyncResponses { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [RecurringPaymentSyncResponse](../../../aspose.finance.ofx.billpay/recurringpaymentsyncresponse/)
-* class [BillPayResponseMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx](../../billpayresponsemessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [RecurringPaymentSyncResponse](../../../aspose.finance.ofx.billpay/recurringpaymentsyncresponse)
+* class [BillPayResponseMessageSetV1](../../billpayresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../billpayresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

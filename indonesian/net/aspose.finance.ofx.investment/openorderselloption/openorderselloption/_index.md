@@ -1,23 +1,23 @@
 ---
-title: OpenOrderSellOption.OpenOrderSellOption
-second_title: Aspose.Finance untuk Referensi .NET API
-description: OpenOrderSellOption konstruktor. Menginisialisasi instance baru dariOpenOrderSellOption kelas.
+title: "OpenOrderSellOption"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas OpenOrderSellOptionaspose.finance.ofx.investment/openorderselloption."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.investment/openorderselloption/openorderselloption/
 ---
 ## OpenOrderSellOption constructor
 
-Menginisialisasi instance baru dari[`OpenOrderSellOption`](../) kelas.
+Menginisialisasi instance baru dari kelas [`OpenOrderSellOption`](../../openorderselloption).
 
 ```csharp
 public OpenOrderSellOption()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [OpenOrderSellOption](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../openorderselloption/)
-* perakitan [Aspose.Finance](../../../)
+* class [OpenOrderSellOption](../../openorderselloption)
+* namespace [Aspose.Finance.Ofx.Investment](../../openorderselloption)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

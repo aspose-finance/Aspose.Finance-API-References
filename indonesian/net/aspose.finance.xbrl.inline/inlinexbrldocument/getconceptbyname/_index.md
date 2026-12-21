@@ -1,32 +1,32 @@
 ---
-title: InlineXbrlDocument.GetConceptByName
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InlineXbrlDocument metode. Mendapat konsep yang memiliki nama tertentu.
+title: "GetConceptByName"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan konsep yang memiliki nama yang ditentukan."
 type: docs
 weight: 200
 url: /id/net/aspose.finance.xbrl.inline/inlinexbrldocument/getconceptbyname/
 ---
 ## InlineXbrlDocument.GetConceptByName method
 
-Mendapat konsep yang memiliki nama tertentu.
+Mendapatkan konsep yang memiliki nama yang ditentukan.
 
 ```csharp
 public Concept GetConceptByName(string conceptName)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | conceptName | String | Nama konsep. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
 Konsep.
 
-### Lihat juga
+### Lihat Juga
 
-* class [Concept](../../../aspose.finance.xbrl/concept/)
-* class [InlineXbrlDocument](../)
-* ruang nama [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* perakitan [Aspose.Finance](../../../)
+* class [Concept](../../../aspose.finance.xbrl/concept)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

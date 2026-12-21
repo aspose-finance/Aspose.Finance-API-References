@@ -1,23 +1,23 @@
 ---
-title: RecurringIntraCancellationResponse.CancelPending
-second_title: Aspose.Finance untuk Referensi .NET API
-description: RecurringIntraCancellationResponse Properti. Mendapat atau menyetel tanda batal tertunda. Ya jika klien meminta agar server membatalkan semua transfer yang tertunda dan tidak muncul. Tidak jika klien meminta agar server hanya membatalkan transfer yang tidak muncul.
+title: "CancelPending"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur flag cancel pending. Ya jika klien meminta server membatalkan semua transfer yang tertunda dan belum dibuat. Tidak jika klien meminta server hanya membatalkan transfer yang belum dibuat."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.bank/recurringintracancellationresponse/cancelpending/
 ---
 ## RecurringIntraCancellationResponse.CancelPending property
 
-Mendapat atau menyetel tanda batal tertunda. Ya jika klien meminta agar server membatalkan semua transfer yang tertunda dan tidak muncul. Tidak jika klien meminta agar server hanya membatalkan transfer yang tidak muncul.
+Mendapatkan atau mengatur flag cancel pending. Ya jika klien meminta server membatalkan semua transfer yang tertunda dan belum dibuat. Tidak jika klien meminta server hanya membatalkan transfer yang belum dibuat.
 
 ```csharp
 public bool CancelPending { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [RecurringIntraCancellationResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../recurringintracancellationresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [RecurringIntraCancellationResponse](../../recurringintracancellationresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../recurringintracancellationresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

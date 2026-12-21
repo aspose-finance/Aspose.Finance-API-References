@@ -1,23 +1,23 @@
 ---
-title: SellMutualFund.SellMutualFund
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SellMutualFund konstruktor. Menginisialisasi instance baru dariSellMutualFund kelas.
+title: "SellMutualFund"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas SellMutualFundaspose.finance.ofx.investment/sellmutualfund."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.investment/sellmutualfund/sellmutualfund/
 ---
 ## SellMutualFund constructor
 
-Menginisialisasi instance baru dari[`SellMutualFund`](../) kelas.
+Menginisialisasi instance baru dari kelas [`SellMutualFund`](../../sellmutualfund).
 
 ```csharp
 public SellMutualFund()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [SellMutualFund](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../sellmutualfund/)
-* perakitan [Aspose.Finance](../../../)
+* class [SellMutualFund](../../sellmutualfund)
+* namespace [Aspose.Finance.Ofx.Investment](../../sellmutualfund)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

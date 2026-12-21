@@ -1,14 +1,14 @@
 ---
-title: Enum ElementSubstitutionGroup
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Xbrl.ElementSubstitutionGroup enum. Concept jenis substitusi enum.
+title: "ElementSubstitutionGroup"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum tipe substitusi Concept./concept."
 type: docs
 weight: 7640
 url: /id/net/aspose.finance.xbrl/elementsubstitutiongroup/
 ---
 ## ElementSubstitutionGroup enumeration
 
-[`Concept`](../concept/) jenis substitusi enum.
+[`Concept`](../concept) substitution type enum.
 
 ```csharp
 public enum ElementSubstitutionGroup
@@ -16,17 +16,17 @@ public enum ElementSubstitutionGroup
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| Unknown | `0` | Grup pengganti yang tidak dikenal. |
+| Unknown | `0` | Grup substitusi yang tidak diketahui. |
 | Item | `1` | Grup substitusi item. |
-| Tuple | `2` | Grup pengganti tuple. |
+| Tuple | `2` | Grup substitusi tuple. |
 | DimensionItem | `3` | Grup substitusi item dimensi. |
-| HypercubeItem | `4` | Grup substitusi item hypercube. |
+| HypercubeItem | `4` | Grup substitusi item hiperkubus. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

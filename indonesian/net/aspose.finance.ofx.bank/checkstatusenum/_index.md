@@ -1,14 +1,14 @@
 ---
-title: Enum CheckStatusEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Bank.CheckStatusEnum enum. Periksa status enum.
+title: "CheckStatusEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum status pemeriksaan."
 type: docs
 weight: 400
 url: /id/net/aspose.finance.ofx.bank/checkstatusenum/
 ---
 ## CheckStatusEnum enumeration
 
-Periksa status enum.
+Enum status pemeriksaan.
 
 ```csharp
 public enum CheckStatusEnum
@@ -16,16 +16,16 @@ public enum CheckStatusEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| Status0 | `0` | Oke |
+| Status0 | `0` | OK |
 | Status1 | `1` | ditolak |
-| Status100 | `2` | centang tidak ditemukan |
+| Status100 | `2` | cek tidak ditemukan |
 | Status101 | `3` | cek sudah diposting |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

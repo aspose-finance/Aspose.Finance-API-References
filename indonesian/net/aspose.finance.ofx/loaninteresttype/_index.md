@@ -1,14 +1,14 @@
 ---
-title: Class LoanInterestType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.LoanInterestType kelas. Bunga pinjaman dibayar.
+title: "LoanInterestType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Bunga pinjaman yang dibayar."
 type: docs
 weight: 4080
 url: /id/net/aspose.finance.ofx/loaninteresttype/
 ---
 ## LoanInterestType class
 
-Bunga pinjaman dibayar.
+Bunga pinjaman yang dibayar.
 
 ```csharp
 public class LoanInterestType
@@ -16,22 +16,22 @@ public class LoanInterestType
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [LoanInterestType](loaninteresttype/)() | Menginisialisasi instance baru dari`LoanInterestType` kelas. |
+| [LoanInterestType](loaninteresttype)() | Menginisialisasi instance baru dari kelas [`LoanInterestType`](../loaninteresttype). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [DateAsOf](../../aspose.finance.ofx/loaninteresttype/dateasof/) { get; set; } | Mendapat atau mengatur tanggal dan waktu informasi minat. |
-| [LoanInterestLoanToDate](../../aspose.finance.ofx/loaninteresttype/loaninterestloantodate/) { get; set; } | Mendapat atau menetapkan total bunga pinjaman yang dibayarkan hingga saat ini |
-| [LoanInterestProject](../../aspose.finance.ofx/loaninteresttype/loaninterestproject/) { get; set; } | Mendapat atau menetapkan total proyeksi bunga yang harus dibayar atas pinjaman ini |
-| [LoanInterestYearToDate](../../aspose.finance.ofx/loaninteresttype/loaninterestyeartodate/) { get; set; } | Mendapatkan atau menetapkan total bunga yang dibayarkan tahun ini. |
+| [DateAsOf](../../aspose.finance.ofx/loaninteresttype/dateasof) { get; set; } | Mendapatkan atau mengatur tanggal dan waktu informasi bunga. |
+| [LoanInterestLoanToDate](../../aspose.finance.ofx/loaninteresttype/loaninterestloantodate) { get; set; } | Mendapatkan atau mengatur total bunga yang telah dibayar pada pinjaman hingga saat ini. |
+| [LoanInterestProject](../../aspose.finance.ofx/loaninteresttype/loaninterestproject) { get; set; } | Mendapatkan atau mengatur total bunga proyeksi yang akan dibayar pada pinjaman ini. |
+| [LoanInterestYearToDate](../../aspose.finance.ofx/loaninteresttype/loaninterestyeartodate) { get; set; } | Mendapatkan atau mengatur total bunga yang dibayar tahun ini hingga tanggal saat ini. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

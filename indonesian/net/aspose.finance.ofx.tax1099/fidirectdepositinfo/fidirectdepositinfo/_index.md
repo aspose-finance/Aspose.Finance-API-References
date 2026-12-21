@@ -1,23 +1,23 @@
 ---
-title: FIDirectDepositInfo.FIDirectDepositInfo
-second_title: Aspose.Finance untuk Referensi .NET API
-description: FIDirectDepositInfo konstruktor. Menginisialisasi instance baru dariFIDirectDepositInfo kelas.
+title: "FIDirectDepositInfo"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari FIDirectDepositInfoaspose.finance.ofx.tax1099/fidirectdepositinfo kelas."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.tax1099/fidirectdepositinfo/fidirectdepositinfo/
 ---
 ## FIDirectDepositInfo constructor
 
-Menginisialisasi instance baru dari[`FIDirectDepositInfo`](../) kelas.
+Menginisialisasi instance baru dari [`FIDirectDepositInfo`](../../fidirectdepositinfo) kelas.
 
 ```csharp
 public FIDirectDepositInfo()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [FIDirectDepositInfo](../)
-* ruang nama [Aspose.Finance.Ofx.Tax1099](../../fidirectdepositinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [FIDirectDepositInfo](../../fidirectdepositinfo)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../fidirectdepositinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

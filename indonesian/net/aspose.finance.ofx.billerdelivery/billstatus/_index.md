@@ -1,7 +1,7 @@
 ---
-title: Class BillStatus
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.BillerDelivery.BillStatus kelas. Kelas status tagihan.
+title: "BillStatus"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas status tagihan."
 type: docs
 weight: 1460
 url: /id/net/aspose.finance.ofx.billerdelivery/billstatus/
@@ -16,21 +16,21 @@ public class BillStatus
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BillStatus](billstatus/)() | Menginisialisasi instance baru dari`BillStatus` kelas. |
+| [BillStatus](billstatus)() | Menginisialisasi instance baru dari kelas [`BillStatus`](../billstatus). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BillStatusCode](../../aspose.finance.ofx.billerdelivery/billstatus/billstatuscode/) { get; set; } | Mendapat atau menetapkan kode status tagihan. |
-| [EffectiveDate](../../aspose.finance.ofx.billerdelivery/billstatus/effectivedate/) { get; set; } | Mendapat atau menetapkan Tanggal/Waktu di mana status menjadi efektif. |
-| [StatusModifiedBy](../../aspose.finance.ofx.billerdelivery/billstatus/statusmodifiedby/) { get; set; } | Mendapat atau menyetel status diubah oleh. Server tidak diharuskan untuk menyimpan informasi ini. |
+| [BillStatusCode](../../aspose.finance.ofx.billerdelivery/billstatus/billstatuscode) { get; set; } | Mendapatkan atau mengatur kode status tagihan. |
+| [EffectiveDate](../../aspose.finance.ofx.billerdelivery/billstatus/effectivedate) { get; set; } | Mendapatkan atau mengatur Tanggal/Waktu saat status menjadi efektif. |
+| [StatusModifiedBy](../../aspose.finance.ofx.billerdelivery/billstatus/statusmodifiedby) { get; set; } | Mendapatkan atau mengatur siapa yang memodifikasi status. Server tidak diwajibkan menyimpan informasi ini. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

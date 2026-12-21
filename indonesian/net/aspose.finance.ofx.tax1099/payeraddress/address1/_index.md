@@ -1,23 +1,23 @@
 ---
-title: PayerAddress.Address1
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PayerAddress Properti. Mendapat atau menetapkan alamat pembayar baris 1.
+title: "Address1"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur baris alamat pembayar 1."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.tax1099/payeraddress/address1/
 ---
 ## PayerAddress.Address1 property
 
-Mendapat atau menetapkan alamat pembayar, baris 1.
+Mendapatkan atau mengatur alamat pembayar, baris 1.
 
 ```csharp
 public string Address1 { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PayerAddress](../)
-* ruang nama [Aspose.Finance.Ofx.Tax1099](../../payeraddress/)
-* perakitan [Aspose.Finance](../../../)
+* class [PayerAddress](../../payeraddress)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../payeraddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Enum ContributionPctTypeEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Investment.ContributionPctTypeEnum enum. Kontribusi jenis pecent enum.
+title: "ContributionPctTypeEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum tipe persentase kontribusi."
 type: docs
 weight: 2780
 url: /id/net/aspose.finance.ofx.investment/contributionpcttypeenum/
 ---
 ## ContributionPctTypeEnum enumeration
 
-Kontribusi jenis pecent enum.
+Enum tipe persentase kontribusi.
 
 ```csharp
 public enum ContributionPctTypeEnum
@@ -16,19 +16,19 @@ public enum ContributionPctTypeEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| PRETAXCONTRIBPCT | `0` | Persentase dari setiap kontribusi sebelum pajak karyawan baru yang dialokasikan untuk keamanan ini |
-| AFTERTAXCONTRIBPCT | `1` | Persentase setiap karyawan baru setelah kontribusi pajak yang dialokasikan untuk keamanan ini. |
-| MATCHCONTRIBPCT | `2` | Persentase dari setiap kontribusi kecocokan perusahaan baru yang dialokasikan untuk keamanan ini |
-| PROFITSHARINGCONTRIBPCT | `3` | Persentase dari setiap kontribusi bagi hasil pemberi kerja baru yang dialokasikan untuk keamanan ini. |
-| ROLLOVERCONTRIBPCT | `4` | Persentase kontribusi rollover baru yang dialokasikan untuk keamanan ini. |
-| OTHERVESTPCT | `5` | Persentase dari setiap kontribusi pemberi kerja baru yang dialokasikan untuk keamanan ini. |
-| OTHERNONVESTPCT | `6` | Persentase setiap kontribusi karyawan baru yang dialokasikan untuk keamanan ini. |
+| PRETAXCONTRIBPCT | `0` | Persentase dari setiap kontribusi pra-pajak karyawan baru yang dialokasikan ke sekuritas ini |
+| AFTERTAXCONTRIBPCT | `1` | Persentase dari setiap kontribusi pasca-pajak karyawan baru yang dialokasikan ke sekuritas ini. |
+| MATCHCONTRIBPCT | `2` | Persentase dari setiap kontribusi pencocokan pemberi kerja baru yang dialokasikan ke sekuritas ini |
+| PROFITSHARINGCONTRIBPCT | `3` | Persentase dari setiap kontribusi pembagian keuntungan pemberi kerja baru yang dialokasikan ke sekuritas ini. |
+| ROLLOVERCONTRIBPCT | `4` | Persentase dari kontribusi rollover baru yang dialokasikan ke sekuritas ini. |
+| OTHERVESTPCT | `5` | Persentase dari setiap kontribusi pemberi kerja lain baru yang dialokasikan ke sekuritas ini. |
+| OTHERNONVESTPCT | `6` | Persentase dari setiap kontribusi karyawan lain baru yang dialokasikan ke sekuritas ini. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

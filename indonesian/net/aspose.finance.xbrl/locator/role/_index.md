@@ -1,23 +1,23 @@
 ---
-title: Locator.Role
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Locator Properti. Mendapat atau menyetel peran pencari lokasi.
+title: "Peran"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur peran dari locator."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.xbrl/locator/role/
 ---
 ## Locator.Role property
 
-Mendapat atau menyetel peran pencari lokasi.
+Mendapatkan atau mengatur peran dari locator.
 
 ```csharp
 public string Role { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Locator](../)
-* ruang nama [Aspose.Finance.Xbrl](../../locator/)
-* perakitan [Aspose.Finance](../../../)
+* class [Locator](../../locator)
+* namespace [Aspose.Finance.Xbrl](../../locator)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

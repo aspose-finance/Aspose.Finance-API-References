@@ -1,23 +1,23 @@
 ---
-title: ExtBankDescription.Country
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ExtBankDescription Properti. Mendapat atau menyetel kode negara negara.3 huruf bank dari ISO/DIS3166.
+title: "Negara"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur negara bank. Kode negara 3 huruf dari ISO/DIS-3166."
 type: docs
 weight: 70
 url: /id/net/aspose.finance.ofx.wiretransfer/extbankdescription/country/
 ---
 ## ExtBankDescription.Country property
 
-Mendapat atau menyetel kode negara negara.3 huruf bank dari ISO/DIS-3166.
+Mendapatkan atau mengatur negara bank. Kode negara 3 huruf dari ISO/DIS-3166.
 
 ```csharp
 public string Country { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ExtBankDescription](../)
-* ruang nama [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription/)
-* perakitan [Aspose.Finance](../../../)
+* class [ExtBankDescription](../../extbankdescription)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

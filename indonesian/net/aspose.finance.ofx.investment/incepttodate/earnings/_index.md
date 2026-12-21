@@ -1,24 +1,24 @@
 ---
-title: InceptToDate.Earnings
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InceptToDate Properti. Mendapat atau menyetelEarnings .
+title: "Earnings"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur Earningsaspose.finance.ofx.investment/incepttodate/earnings."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.investment/incepttodate/earnings/
 ---
 ## InceptToDate.Earnings property
 
-Mendapat atau menyetel`Earnings` .
+Mendapatkan atau mengatur `Earnings`.
 
 ```csharp
 public Earnings Earnings { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Earnings](../../earnings/)
-* class [InceptToDate](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../incepttodate/)
-* perakitan [Aspose.Finance](../../../)
+* class [Earnings](../../earnings)
+* class [InceptToDate](../../incepttodate)
+* namespace [Aspose.Finance.Ofx.Investment](../../incepttodate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

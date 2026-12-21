@@ -1,24 +1,24 @@
 ---
-title: TransferInfo.LoanTransactionAmount
-second_title: Aspose.Finance untuk Referensi .NET API
-description: TransferInfo Properti. Mendapat atau menyetelLoanTransactionAmount .
+title: "LoanTransactionAmount"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur LoanTransactionAmountaspose.finance.ofx/transferinfo/loantransactionamount."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx/transferinfo/loantransactionamount/
 ---
 ## TransferInfo.LoanTransactionAmount property
 
-Mendapat atau menyetel`LoanTransactionAmount` .
+Mendapatkan atau mengatur `LoanTransactionAmount`.
 
 ```csharp
 public LoanTransactionAmount LoanTransactionAmount { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LoanTransactionAmount](../../loantransactionamount/)
-* class [TransferInfo](../)
-* ruang nama [Aspose.Finance.Ofx](../../transferinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [LoanTransactionAmount](../../loantransactionamount)
+* class [TransferInfo](../../transferinfo)
+* namespace [Aspose.Finance.Ofx](../../transferinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

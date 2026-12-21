@@ -1,14 +1,14 @@
 ---
-title: Class PresentmentDirResponseMessageSetV1
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.PresentmentDirResponseMessageSetV1 kelas. Pesan respons direktori Biller menyetel kelas versi 1.
+title: "PresentmentDirResponseMessageSetV1"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas set pesan respons direktori penagih versi 1."
 type: docs
 weight: 4340
 url: /id/net/aspose.finance.ofx/presentmentdirresponsemessagesetv1/
 ---
 ## PresentmentDirResponseMessageSetV1 class
 
-Pesan respons direktori Biller menyetel kelas versi 1.
+Kelas set pesan respons direktori penagih versi 1.
 
 ```csharp
 public class PresentmentDirResponseMessageSetV1 : AbstractResponseMessageSet
@@ -16,20 +16,20 @@ public class PresentmentDirResponseMessageSetV1 : AbstractResponseMessageSet
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [PresentmentDirResponseMessageSetV1](presentmentdirresponsemessagesetv1/)() | Menginisialisasi instance baru dari`PresentmentDirResponseMessageSetV1` kelas. |
+| [PresentmentDirResponseMessageSetV1](presentmentdirresponsemessagesetv1)() | Menginisialisasi instance baru dari kelas [`PresentmentDirResponseMessageSetV1`](../presentmentdirresponsemessagesetv1). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [FindBillerTransactionResponses](../../aspose.finance.ofx/presentmentdirresponsemessagesetv1/findbillertransactionresponses/) { get; set; } | Mendapat atau menyetel koleksi dari[`FindBillerTransactionResponse`](../../aspose.finance.ofx.billerdirectory/findbillertransactionresponse/) . |
+| [FindBillerTransactionResponses](../../aspose.finance.ofx/presentmentdirresponsemessagesetv1/findbillertransactionresponses) { get; set; } | Mendapatkan atau mengatur koleksi [`FindBillerTransactionResponse`](../../aspose.finance.ofx.billerdirectory/findbillertransactionresponse). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractResponseMessageSet](../abstractresponsemessageset/)
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractResponseMessageSet](../abstractresponsemessageset)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

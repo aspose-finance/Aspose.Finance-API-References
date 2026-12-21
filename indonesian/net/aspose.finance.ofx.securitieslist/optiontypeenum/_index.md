@@ -1,14 +1,14 @@
 ---
-title: Enum OptionTypeEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.SecuritiesList.OptionTypeEnum enum. Jenis opsi enum.
+title: "OptionTypeEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum tipe opsi."
 type: docs
 weight: 5130
 url: /id/net/aspose.finance.ofx.securitieslist/optiontypeenum/
 ---
 ## OptionTypeEnum enumeration
 
-Jenis opsi enum.
+Enum tipe opsi.
 
 ```csharp
 public enum OptionTypeEnum
@@ -16,14 +16,14 @@ public enum OptionTypeEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| CALL | `0` | Panggilan |
-| PUT | `1` | pasang |
+| CALL | `0` | Call |
+| PUT | `1` | Put |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

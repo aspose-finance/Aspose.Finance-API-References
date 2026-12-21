@@ -1,23 +1,23 @@
 ---
-title: IntraTransactionRequest.IntraTransactionRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: IntraTransactionRequest konstruktor. Menginisialisasi instance baru dariIntraTransactionRequest kelas.
+title: "IntraTransactionRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas IntraTransactionRequestaspose.finance.ofx.bank/intratransactionrequest."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.bank/intratransactionrequest/intratransactionrequest/
 ---
 ## IntraTransactionRequest constructor
 
-Menginisialisasi instance baru dari[`IntraTransactionRequest`](../) kelas.
+Menginisialisasi instance baru dari kelas [`IntraTransactionRequest`](../../intratransactionrequest).
 
 ```csharp
 public IntraTransactionRequest()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [IntraTransactionRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../intratransactionrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [IntraTransactionRequest](../../intratransactionrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../intratransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

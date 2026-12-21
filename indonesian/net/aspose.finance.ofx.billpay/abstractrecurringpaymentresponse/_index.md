@@ -1,7 +1,7 @@
 ---
-title: Class AbstractRecurringPaymentResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.BillPay.AbstractRecurringPaymentResponse kelas. Kelas dasar abstrak untuk semua kelas terkait respons pembayaran berulang.
+title: "AbstractRecurringPaymentResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas dasar abstrak untuk semua kelas terkait respons pembayaran berulang."
 type: docs
 weight: 880
 url: /id/net/aspose.finance.ofx.billpay/abstractrecurringpaymentresponse/
@@ -16,13 +16,13 @@ public abstract class AbstractRecurringPaymentResponse
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [RecurringServerId](../../aspose.finance.ofx.billpay/abstractrecurringpaymentresponse/recurringserverid/) { get; set; } | Mendapat atau menyetel ID yang ditetapkan server untuk transaksi ini. |
+| [RecurringServerId](../../aspose.finance.ofx.billpay/abstractrecurringpaymentresponse/recurringserverid) { get; set; } | Mendapatkan atau mengatur ID yang diberikan server untuk transaksi ini. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

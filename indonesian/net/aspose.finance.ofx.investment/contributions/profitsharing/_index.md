@@ -1,23 +1,23 @@
 ---
-title: Contributions.ProfitSharing
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Contributions Properti. Mendapat atau menetapkan kontribusi bagi hasil.
+title: "ProfitSharing"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur kontribusi pembagian keuntungan."
 type: docs
 weight: 70
 url: /id/net/aspose.finance.ofx.investment/contributions/profitsharing/
 ---
 ## Contributions.ProfitSharing property
 
-Mendapat atau menetapkan kontribusi bagi hasil.
+Mendapatkan atau mengatur kontribusi pembagian keuntungan.
 
 ```csharp
 public string ProfitSharing { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Contributions](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../contributions/)
-* perakitan [Aspose.Finance](../../../)
+* class [Contributions](../../contributions)
+* namespace [Aspose.Finance.Ofx.Investment](../../contributions)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

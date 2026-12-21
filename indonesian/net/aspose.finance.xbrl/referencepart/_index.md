@@ -1,14 +1,14 @@
 ---
-title: Class ReferencePart
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Xbrl.ReferencePart kelas. Anggota anak dariReference .
+title: "ReferencePart"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Anggota anak dari Reference./reference."
 type: docs
 weight: 7990
 url: /id/net/aspose.finance.xbrl/referencepart/
 ---
 ## ReferencePart class
 
-Anggota anak dari[`Reference`](../reference/) .
+Anggota anak dari [`Reference`](../reference).
 
 ```csharp
 public class ReferencePart
@@ -16,14 +16,14 @@ public class ReferencePart
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Name](../../aspose.finance.xbrl/referencepart/name/) { get; set; } | Mendapat atau menetapkan nama. |
-| [Value](../../aspose.finance.xbrl/referencepart/value/) { get; set; } | Mendapat atau menetapkan nilai. |
+| [Name](../../aspose.finance.xbrl/referencepart/name) { get; set; } | Mendapatkan atau mengatur nama. |
+| [Value](../../aspose.finance.xbrl/referencepart/value) { get; set; } | Mendapatkan atau mengatur nilai. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

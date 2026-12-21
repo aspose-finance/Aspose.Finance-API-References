@@ -1,23 +1,23 @@
 ---
-title: InvestmentTransaction.ServerId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentTransaction Properti. Mendapat atau menyetel ID transaksi yang ditetapkan server.
+title: "ServerId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur ID transaksi yang diberikan oleh server."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx.investment/investmenttransaction/serverid/
 ---
 ## InvestmentTransaction.ServerId property
 
-Mendapat atau menyetel ID transaksi yang ditetapkan server.
+Mendapatkan atau mengatur ID transaksi yang diberikan oleh server.
 
 ```csharp
 public string ServerId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InvestmentTransaction](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../investmenttransaction/)
-* perakitan [Aspose.Finance](../../../)
+* class [InvestmentTransaction](../../investmenttransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmenttransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

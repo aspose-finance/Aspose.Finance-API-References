@@ -1,23 +1,23 @@
 ---
-title: PresentmentAccount.ServiceProviderName
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentmentAccount Properti. Mendapat atau menyetel nama penyedia layanan.
+title: "ServiceProviderName"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nama penyedia layanan."
 type: docs
 weight: 90
 url: /id/net/aspose.finance.ofx/presentmentaccount/serviceprovidername/
 ---
 ## PresentmentAccount.ServiceProviderName property
 
-Mendapat atau menyetel nama penyedia layanan.
+Mendapatkan atau mengatur nama penyedia layanan.
 
 ```csharp
 public string ServiceProviderName { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PresentmentAccount](../)
-* ruang nama [Aspose.Finance.Ofx](../../presentmentaccount/)
-* perakitan [Aspose.Finance](../../../)
+* class [PresentmentAccount](../../presentmentaccount)
+* namespace [Aspose.Finance.Ofx](../../presentmentaccount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

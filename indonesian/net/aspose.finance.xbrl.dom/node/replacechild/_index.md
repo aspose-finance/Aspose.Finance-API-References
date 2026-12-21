@@ -1,28 +1,28 @@
 ---
-title: Node.ReplaceChild
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Node metode. Mengganti simpul anak anak lama dengan anak baru dalam daftar anak dan mengembalikan simpul anak lama.
+title: "ReplaceChild"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mengganti node anak old child dengan new child dalam daftar anak dan mengembalikan node anak lama."
 type: docs
 weight: 190
 url: /id/net/aspose.finance.xbrl.dom/node/replacechild/
 ---
 ## Node.ReplaceChild method
 
-Mengganti simpul anak anak lama dengan anak baru dalam daftar anak, dan mengembalikan simpul anak lama.
+Mengganti node anak old child dengan new child dalam daftar anak, dan mengembalikan node anak lama.
 
 ```csharp
 public Node ReplaceChild(Node node, Node child)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | node | Node | Node baru. |
-| child | Node | Anak tua. |
+| anak | Node | Anak lama. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [Node](../)
-* ruang nama [Aspose.Finance.Xbrl.Dom](../../node/)
-* perakitan [Aspose.Finance](../../../)
+* class [Node](../../node)
+* namespace [Aspose.Finance.Xbrl.Dom](../../node)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

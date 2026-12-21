@@ -1,24 +1,24 @@
 ---
-title: InterModResponse.TransferProcessingStatus
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InterModResponse Properti. Mendapat atau menyetelTransferProcessingStatus .
+title: "TransferProcessingStatus"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur TransferProcessingStatusaspose.finance.ofx.intertransfer/intermodresponse/transferprocessingstatus."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.intertransfer/intermodresponse/transferprocessingstatus/
 ---
 ## InterModResponse.TransferProcessingStatus property
 
-Mendapat atau menyetel`TransferProcessingStatus` .
+Mendapatkan atau mengatur `TransferProcessingStatus`.
 
 ```csharp
 public TransferProcessingStatus TransferProcessingStatus { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [TransferProcessingStatus](../../../aspose.finance.ofx/transferprocessingstatus/)
-* class [InterModResponse](../)
-* ruang nama [Aspose.Finance.Ofx.InterTransfer](../../intermodresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [TransferProcessingStatus](../../../aspose.finance.ofx/transferprocessingstatus)
+* class [InterModResponse](../../intermodresponse)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../intermodresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

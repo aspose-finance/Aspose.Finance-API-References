@@ -1,28 +1,28 @@
 ---
-title: Item.Item
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Item konstruktor. Menginisialisasi instance baru dariItem kelas.
+title: "Item"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas Itemaspose.finance.xbrl/item."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.xbrl/item/item/
 ---
 ## Item constructor
 
-Menginisialisasi instance baru dari[`Item`](../) kelas.
+Menginisialisasi instance baru dari kelas [`Item`](../../item).
 
 ```csharp
 public Item(Concept concept)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| concept | Concept | Konsep yang didefinisikan di[`SchemaRef`](../../schemaref/) |
+| concept | Concept | Konsep didefinisikan dalam [`SchemaRef`](../../schemaref). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [Concept](../../concept/)
-* class [Item](../)
-* ruang nama [Aspose.Finance.Xbrl](../../item/)
-* perakitan [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* class [Item](../../item)
+* namespace [Aspose.Finance.Xbrl](../../item)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

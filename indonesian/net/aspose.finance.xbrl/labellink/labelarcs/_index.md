@@ -1,24 +1,24 @@
 ---
-title: LabelLink.LabelArcs
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LabelLink Properti. Mendapat koleksiLabelArc .
+title: "LabelArcs"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan koleksi LabelArcaspose.finance.xbrl/labelarc."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.xbrl/labellink/labelarcs/
 ---
 ## LabelLink.LabelArcs property
 
-Mendapat koleksi[`LabelArc`](../../labelarc/) .
+Mendapatkan koleksi [`LabelArc`](../../labelarc).
 
 ```csharp
 public List<LabelArc> LabelArcs { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LabelArc](../../labelarc/)
-* class [LabelLink](../)
-* ruang nama [Aspose.Finance.Xbrl](../../labellink/)
-* perakitan [Aspose.Finance](../../../)
+* class [LabelArc](../../labelarc)
+* class [LabelLink](../../labellink)
+* namespace [Aspose.Finance.Xbrl](../../labellink)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

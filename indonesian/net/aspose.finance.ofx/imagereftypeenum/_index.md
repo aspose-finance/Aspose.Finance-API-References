@@ -1,14 +1,14 @@
 ---
-title: Enum ImageRefTypeEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.ImageRefTypeEnum enum. Jenis referensi gambar enum.
+title: "ImageRefTypeEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum tipe referensi gambar."
 type: docs
 weight: 2320
 url: /id/net/aspose.finance.ofx/imagereftypeenum/
 ---
 ## ImageRefTypeEnum enumeration
 
-Jenis referensi gambar enum.
+Enum tipe referensi gambar.
 
 ```csharp
 public enum ImageRefTypeEnum
@@ -16,15 +16,15 @@ public enum ImageRefTypeEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| OPAQUE | `0` | Gambar diakses melalui OFX eksplisit[`ImageRequest`](../../aspose.finance.ofx.image/imagerequest/) permintaan, yang akan diikuti oleh data gambar. |
-| URL | `1` | Gambar diakses langsung melalui URL yang disediakan. Gambar tidak dapat diambil melalui permintaan gambar OFX. Harapannya adalah bahwa klien tidak akan memberikan autentikasi dan hanya akan mengikuti URL yang diberikan. |
-| FORMURL | `2` | Gambar diakses langsung melalui URL yang disandikan. Gambar tidak dapat diambil melalui permintaan gambar OFX. Harapannya adalah bahwa klien akan mengirimkan autentikasi ke server. |
+| OPAQUE | `0` | Gambar diakses melalui permintaan OFX [`ImageRequest`](../../aspose.finance.ofx.image/imagerequest) yang eksplisit, yang akan diikuti oleh data gambar. |
+| URL | `1` | Gambar diakses langsung melalui URL yang diberikan. Gambar tidak dapat diambil melalui permintaan gambar OFX. Harapannya adalah klien tidak akan menyediakan autentikasi dan hanya akan mengikuti URL yang diberikan. |
+| FORMURL | `2` | Gambar diakses langsung melalui URL yang terenkode. Gambar tidak dapat diambil melalui permintaan gambar OFX. Harapannya adalah klien akan mengirim autentikasi ke server. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class AccountInfoRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.AccountInfoRequest kelas. Klien menggunakan kelas ini untuk meminta informasi tentang akun yang statusnya telah berubah sejak terakhir kali permintaan dibuat. Permintaan ini biasanya digunakan untuk mengambil daftar akun yang statusnya berubah dari PEND menjadi ACTIVE.
+title: "AccountInfoRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Klien menggunakan kelas ini untuk meminta informasi tentang akun yang statusnya telah berubah sejak terakhir kali permintaan dibuat. Permintaan ini biasanya digunakan untuk mengambil daftar akun yang statusnya telah berubah dari PEND ke ACTIVE."
 type: docs
 weight: 190
 url: /id/net/aspose.finance.ofx/accountinforequest/
 ---
 ## AccountInfoRequest class
 
-Klien menggunakan kelas ini untuk meminta informasi tentang akun yang statusnya telah berubah sejak terakhir kali permintaan dibuat. Permintaan ini biasanya digunakan untuk mengambil daftar akun yang statusnya berubah dari PEND menjadi ACTIVE.
+Klien menggunakan kelas ini untuk meminta informasi tentang akun yang statusnya telah berubah sejak terakhir kali permintaan dibuat. Permintaan ini biasanya digunakan untuk mengambil daftar akun yang statusnya telah berubah dari PEND ke ACTIVE.
 
 ```csharp
 public class AccountInfoRequest
@@ -16,19 +16,19 @@ public class AccountInfoRequest
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [AccountInfoRequest](accountinforequest/)() | Menginisialisasi instance baru dari`AccountInfoRequest` kelas. |
+| [AccountInfoRequest](accountinforequest)() | Menginisialisasi instance baru dari kelas [`AccountInfoRequest`](../accountinforequest). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [AccountUpdateDate](../../aspose.finance.ofx/accountinforequest/accountupdatedate/) { get; set; } | Mendapat atau mengatur tanggal dan waktu pembaruan terakhir untuk informasi akun di server. |
+| [AccountUpdateDate](../../aspose.finance.ofx/accountinforequest/accountupdatedate) { get; set; } | Mendapatkan atau mengatur tanggal dan waktu pembaruan terakhir informasi akun di server. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

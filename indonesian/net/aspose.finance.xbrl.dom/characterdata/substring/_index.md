@@ -1,28 +1,28 @@
 ---
-title: CharacterData.Substring
-second_title: Aspose.Finance untuk Referensi .NET API
-description: CharacterData metode. Mengekstrak berbagai data dari node.
+title: "Substring"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mengekstrak rentang data dari node."
 type: docs
 weight: 70
 url: /id/net/aspose.finance.xbrl.dom/characterdata/substring/
 ---
 ## CharacterData.Substring method
 
-Mengekstrak berbagai data dari node.
+Mengekstrak rentang data dari node.
 
 ```csharp
 public virtual string Substring(int offset, int count)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | offset | Int32 | Offset. |
-| count | Int32 | Hitungan. |
+| count | Int32 | Jumlah. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [CharacterData](../)
-* ruang nama [Aspose.Finance.Xbrl.Dom](../../characterdata/)
-* perakitan [Aspose.Finance](../../../)
+* class [CharacterData](../../characterdata)
+* namespace [Aspose.Finance.Xbrl.Dom](../../characterdata)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

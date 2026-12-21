@@ -1,23 +1,23 @@
 ---
-title: Mail.To
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Mail Properti. Mendapat atau menetapkan kepada siapa pesan harus dikirim.
+title: "To"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur kepada siapa pesan harus dikirim."
 type: docs
 weight: 70
 url: /id/net/aspose.finance.ofx/mail/to/
 ---
 ## Mail.To property
 
-Mendapat atau menetapkan kepada siapa pesan harus dikirim.
+Mendapatkan atau mengatur kepada siapa pesan harus dikirim.
 
 ```csharp
 public string To { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Mail](../)
-* ruang nama [Aspose.Finance.Ofx](../../mail/)
-* perakitan [Aspose.Finance](../../../)
+* class [Mail](../../mail)
+* namespace [Aspose.Finance.Ofx](../../mail)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

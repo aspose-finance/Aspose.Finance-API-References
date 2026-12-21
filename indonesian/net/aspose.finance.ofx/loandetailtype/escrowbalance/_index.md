@@ -1,23 +1,23 @@
 ---
-title: LoanDetailType.EscrowBalance
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LoanDetailType Properti. Mendapat atau menetapkan jumlah total yang disimpan di escrow.
+title: "EscrowBalance"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur jumlah total yang disimpan dalam escrow."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx/loandetailtype/escrowbalance/
 ---
 ## LoanDetailType.EscrowBalance property
 
-Mendapat atau menetapkan jumlah total yang disimpan di escrow.
+Mendapatkan atau mengatur jumlah total yang disimpan dalam escrow.
 
 ```csharp
 public string EscrowBalance { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LoanDetailType](../)
-* ruang nama [Aspose.Finance.Ofx](../../loandetailtype/)
-* perakitan [Aspose.Finance](../../../)
+* class [LoanDetailType](../../loandetailtype)
+* namespace [Aspose.Finance.Ofx](../../loandetailtype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

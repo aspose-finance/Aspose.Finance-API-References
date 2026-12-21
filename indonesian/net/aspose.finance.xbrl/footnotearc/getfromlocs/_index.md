@@ -1,28 +1,28 @@
 ---
-title: FootnoteArc.GetFromLocs
-second_title: Aspose.Finance untuk Referensi .NET API
-description: FootnoteArc metode. Mendapat koleksi dariLoc dalamFootnoteArc .
+title: "GetFromLocs"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan koleksi dari Locaspose.finance.xbrl/loc dalam FootnoteArcaspose.finance.xbrl/footnotearc."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.xbrl/footnotearc/getfromlocs/
 ---
 ## FootnoteArc.GetFromLocs method
 
-Mendapat koleksi dari[`Loc`](../../loc/) dalam[`FootnoteArc`](../) .
+Mendapatkan koleksi dari [`Loc`](../../loc) dalam [`FootnoteArc`](../../footnotearc).
 
 ```csharp
 public List<Loc> GetFromLocs()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Koleksi dari[`Loc`](../../loc/).
+Koleksi dari [`Loc`](../../loc).
 
-### Lihat juga
+### Lihat Juga
 
-* class [Loc](../../loc/)
-* class [FootnoteArc](../)
-* ruang nama [Aspose.Finance.Xbrl](../../footnotearc/)
-* perakitan [Aspose.Finance](../../../)
+* class [Loc](../../loc)
+* class [FootnoteArc](../../footnotearc)
+* namespace [Aspose.Finance.Xbrl](../../footnotearc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

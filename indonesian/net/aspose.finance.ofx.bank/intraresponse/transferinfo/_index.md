@@ -1,24 +1,24 @@
 ---
-title: IntraResponse.TransferInfo
-second_title: Aspose.Finance untuk Referensi .NET API
-description: IntraResponse Properti. Mendapat atau menyetelTransferInfo .
+title: "TransferInfo"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur TransferInfoaspose.finance.ofx.bank/intraresponse/transferinfo."
 type: docs
 weight: 60
 url: /id/net/aspose.finance.ofx.bank/intraresponse/transferinfo/
 ---
 ## IntraResponse.TransferInfo property
 
-Mendapat atau menyetel`TransferInfo` .
+Mendapatkan atau mengatur `TransferInfo`.
 
 ```csharp
 public TransferInfo TransferInfo { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [TransferInfo](../../../aspose.finance.ofx/transferinfo/)
-* class [IntraResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../intraresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [TransferInfo](../../../aspose.finance.ofx/transferinfo)
+* class [IntraResponse](../../intraresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../intraresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

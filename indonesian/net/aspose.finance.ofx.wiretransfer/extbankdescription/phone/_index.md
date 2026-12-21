@@ -1,23 +1,23 @@
 ---
-title: ExtBankDescription.Phone
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ExtBankDescription Properti. Mendapat atau menyetel nomor telepon bank.
+title: "Phone"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nomor telepon bank."
 type: docs
 weight: 90
 url: /id/net/aspose.finance.ofx.wiretransfer/extbankdescription/phone/
 ---
 ## ExtBankDescription.Phone property
 
-Mendapat atau menyetel nomor telepon bank.
+Mendapatkan atau mengatur nomor telepon bank.
 
 ```csharp
 public string Phone { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ExtBankDescription](../)
-* ruang nama [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription/)
-* perakitan [Aspose.Finance](../../../)
+* class [ExtBankDescription](../../extbankdescription)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

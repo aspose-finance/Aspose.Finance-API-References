@@ -1,14 +1,14 @@
 ---
-title: Class InterTransferMessageSet
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Profile.InterTransferMessageSet kelas. Kumpulan pesan transfer antar bank.
+title: "InterTransferMessageSet"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Set pesan transfer antarbank."
 type: docs
 weight: 4550
 url: /id/net/aspose.finance.ofx.profile/intertransfermessageset/
 ---
 ## InterTransferMessageSet class
 
-Kumpulan pesan transfer antar bank.
+Set pesan transfer antarbank.
 
 ```csharp
 public class InterTransferMessageSet : AbstractMessageSet
@@ -16,20 +16,20 @@ public class InterTransferMessageSet : AbstractMessageSet
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [InterTransferMessageSet](intertransfermessageset/)() | Menginisialisasi instance baru dari`InterTransferMessageSet` kelas. |
+| [InterTransferMessageSet](intertransfermessageset)() | Menginisialisasi sebuah instance baru dari kelas [`InterTransferMessageSet`](../intertransfermessageset). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [InterTransferMessageSetV1](../../aspose.finance.ofx.profile/intertransfermessageset/intertransfermessagesetv1/) { get; set; } | Mendapat atau menyetel[`InterTransferMessageSetV1`](./intertransfermessagesetv1/) . |
+| [InterTransferMessageSetV1](../../aspose.finance.ofx.profile/intertransfermessageset/intertransfermessagesetv1) { get; set; } | Mendapatkan atau mengatur [`InterTransferMessageSetV1`](./intertransfermessagesetv1). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractMessageSet](../abstractmessageset/)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractMessageSet](../abstractmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

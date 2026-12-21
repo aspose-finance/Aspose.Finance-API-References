@@ -1,24 +1,24 @@
 ---
-title: BillTableStructureTransactionResponse.BillTableStructureResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BillTableStructureTransactionResponse Properti. Mendapat atau menyetelBillTableStructureResponse .
+title: "BillTableStructureResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur BillTableStructureResponseaspose.finance.ofx.billerdelivery/billtablestructuretransactionresponse/billtablestructureresponse."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.billerdelivery/billtablestructuretransactionresponse/billtablestructureresponse/
 ---
 ## BillTableStructureTransactionResponse.BillTableStructureResponse property
 
-Mendapat atau menyetel`BillTableStructureResponse` .
+Mendapatkan atau mengatur `BillTableStructureResponse`.
 
 ```csharp
 public BillTableStructureResponse BillTableStructureResponse { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [BillTableStructureResponse](../../billtablestructureresponse/)
-* class [BillTableStructureTransactionResponse](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../billtablestructuretransactionresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [BillTableStructureResponse](../../billtablestructureresponse)
+* class [BillTableStructureTransactionResponse](../../billtablestructuretransactionresponse)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billtablestructuretransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

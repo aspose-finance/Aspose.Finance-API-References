@@ -1,14 +1,14 @@
 ---
-title: Class ProfileResponseMessageSetV1
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.ProfileResponseMessageSetV1 kelas. Pesan respons profil menetapkan kelas versi 1.
+title: "ProfileResponseMessageSetV1"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas set pesan respons profil versi 1."
 type: docs
 weight: 4970
 url: /id/net/aspose.finance.ofx/profileresponsemessagesetv1/
 ---
 ## ProfileResponseMessageSetV1 class
 
-Pesan respons profil menetapkan kelas versi 1.
+Kelas set pesan respons profil versi 1.
 
 ```csharp
 public class ProfileResponseMessageSetV1 : AbstractResponseMessageSet
@@ -16,20 +16,20 @@ public class ProfileResponseMessageSetV1 : AbstractResponseMessageSet
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ProfileResponseMessageSetV1](profileresponsemessagesetv1/)() | Menginisialisasi instance baru dari`ProfileResponseMessageSetV1` kelas. |
+| [ProfileResponseMessageSetV1](profileresponsemessagesetv1)() | Menginisialisasi instance baru dari kelas [`ProfileResponseMessageSetV1`](../profileresponsemessagesetv1). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ProfileTransactionResponses](../../aspose.finance.ofx/profileresponsemessagesetv1/profiletransactionresponses/) { get; set; } | Mendapat atau menyetel koleksi dari[`ProfileTransactionResponse`](../../aspose.finance.ofx.profile/profiletransactionresponse/) . |
+| [ProfileTransactionResponses](../../aspose.finance.ofx/profileresponsemessagesetv1/profiletransactionresponses) { get; set; } | Mendapatkan atau mengatur koleksi [`ProfileTransactionResponse`](../../aspose.finance.ofx.profile/profiletransactionresponse). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractResponseMessageSet](../abstractresponsemessageset/)
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractResponseMessageSet](../abstractresponsemessageset)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

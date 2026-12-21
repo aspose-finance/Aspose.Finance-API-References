@@ -1,23 +1,23 @@
 ---
-title: FindBillerRequest.BillerId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: FindBillerRequest Properti. Mendapatkan atau menyetel ID penagih ini di penerbit tagihan ini.
+title: "BillerId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur ID penagih ini pada penerbit tagihan ini."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx.billerdirectory/findbillerrequest/billerid/
 ---
 ## FindBillerRequest.BillerId property
 
-Mendapatkan atau menyetel ID penagih ini di penerbit tagihan ini.
+Mendapatkan atau mengatur ID penagih ini pada penerbit tagihan ini.
 
 ```csharp
 public string BillerId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [FindBillerRequest](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [FindBillerRequest](../../findbillerrequest)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

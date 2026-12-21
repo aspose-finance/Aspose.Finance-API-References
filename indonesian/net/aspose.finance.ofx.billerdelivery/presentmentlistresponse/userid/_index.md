@@ -1,23 +1,23 @@
 ---
-title: PresentmentListResponse.UserId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentmentListResponse Properti. Mendapat atau menetapkan pengguna yang data tagihannya dikembalikan.
+title: "UserId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur pengguna yang data tagihannya sedang dikembalikan."
 type: docs
 weight: 70
 url: /id/net/aspose.finance.ofx.billerdelivery/presentmentlistresponse/userid/
 ---
 ## PresentmentListResponse.UserId property
 
-Mendapat atau menetapkan pengguna yang data tagihannya dikembalikan.
+Mendapatkan atau mengatur pengguna yang data tagihannya sedang dikembalikan.
 
 ```csharp
 public string UserId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PresentmentListResponse](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [PresentmentListResponse](../../presentmentlistresponse)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

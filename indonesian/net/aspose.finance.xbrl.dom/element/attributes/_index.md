@@ -1,24 +1,24 @@
 ---
-title: Element.Attributes
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Element Properti. Mendapat atribut elemen.
+title: "Atribut"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atribut elemen."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.xbrl.dom/element/attributes/
 ---
 ## Element.Attributes property
 
-Mendapat atribut elemen.
+Mendapatkan atribut elemen.
 
 ```csharp
 public NamedNodeMap Attributes { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [NamedNodeMap](../../namednodemap/)
-* class [Element](../)
-* ruang nama [Aspose.Finance.Xbrl.Dom](../../element/)
-* perakitan [Aspose.Finance](../../../)
+* class [NamedNodeMap](../../namednodemap)
+* class [Element](../../element)
+* namespace [Aspose.Finance.Xbrl.Dom](../../element)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

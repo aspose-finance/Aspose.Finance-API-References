@@ -1,32 +1,32 @@
 ---
-title: InlineXbrlDocument.GetContextById
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InlineXbrlDocument metode. Mendapat konteks yang memiliki id yang ditentukan.
+title: "GetContextById"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan konteks yang memiliki id yang ditentukan."
 type: docs
 weight: 210
 url: /id/net/aspose.finance.xbrl.inline/inlinexbrldocument/getcontextbyid/
 ---
 ## InlineXbrlDocument.GetContextById method
 
-Mendapat konteks yang memiliki id yang ditentukan.
+Mendapatkan konteks yang memiliki id yang ditentukan.
 
 ```csharp
 public Context GetContextById(string id)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| id | String | ID konteks |
+| id | String | Konteks id |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Isi.
+Konteks.
 
-### Lihat juga
+### Lihat Juga
 
-* class [Context](../../../aspose.finance.xbrl/context/)
-* class [InlineXbrlDocument](../)
-* ruang nama [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* perakitan [Aspose.Finance](../../../)
+* class [Context](../../../aspose.finance.xbrl/context)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,24 +1,24 @@
 ---
-title: Invoice.Discount
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Invoice Properti. Mendapat atau menyetelDiscount .
+title: "Discount"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur Discountaspose.finance.ofx/invoice/discount."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx/invoice/discount/
 ---
 ## Invoice.Discount property
 
-Mendapat atau menyetel`Discount` .
+Mendapatkan atau mengatur `Discount`.
 
 ```csharp
 public Discount Discount { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Discount](../../discount/)
-* class [Invoice](../)
-* ruang nama [Aspose.Finance.Ofx](../../invoice/)
-* perakitan [Aspose.Finance](../../../)
+* class [Discount](../../discount)
+* class [Invoice](../../invoice)
+* namespace [Aspose.Finance.Ofx](../../invoice)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

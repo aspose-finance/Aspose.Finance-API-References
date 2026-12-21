@@ -1,14 +1,14 @@
 ---
-title: Class WireCancellationResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.WireTransfer.WireCancellationResponse kelas. Kelas respons pembatalan transfer kawat.
+title: "WireCancellationResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas respons pembatalan transfer wire."
 type: docs
 weight: 6390
 url: /id/net/aspose.finance.ofx.wiretransfer/wirecancellationresponse/
 ---
 ## WireCancellationResponse class
 
-Kelas respons pembatalan transfer kawat.
+Kelas respons pembatalan transfer wire.
 
 ```csharp
 public class WireCancellationResponse : AbstractWireResponse
@@ -16,20 +16,20 @@ public class WireCancellationResponse : AbstractWireResponse
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [WireCancellationResponse](wirecancellationresponse/)() | Menginisialisasi instance baru dari`WireCancellationResponse` kelas. |
+| [WireCancellationResponse](wirecancellationresponse)() | Menginisialisasi instance baru dari kelas [`WireCancellationResponse`](../wirecancellationresponse). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ServerId](../../aspose.finance.ofx.wiretransfer/wirecancellationresponse/serverid/) { get; set; } | Mendapat atau menyetel ID transfer untuk dibatalkan. |
+| [ServerId](../../aspose.finance.ofx.wiretransfer/wirecancellationresponse/serverid) { get; set; } | Mendapatkan atau mengatur ID transfer yang akan dibatalkan. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractWireResponse](../abstractwireresponse/)
-* ruang nama [Aspose.Finance.Ofx.WireTransfer](../../aspose.finance.ofx.wiretransfer/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractWireResponse](../abstractwireresponse)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../aspose.finance.ofx.wiretransfer)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class PresentmentAccountInfo
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.PresentmentAccountInfo kelas. kelas informasi akun presentasi tagihan.
+title: "PresentmentAccountInfo"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas informasi akun penyajian tagihan."
 type: docs
 weight: 4300
 url: /id/net/aspose.finance.ofx/presentmentaccountinfo/
 ---
 ## PresentmentAccountInfo class
 
-kelas informasi akun presentasi tagihan.
+Kelas informasi akun penyajian tagihan.
 
 ```csharp
 public class PresentmentAccountInfo : AbstractAccountInfo
@@ -16,22 +16,22 @@ public class PresentmentAccountInfo : AbstractAccountInfo
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [PresentmentAccountInfo](presentmentaccountinfo/)() | Menginisialisasi instance baru dari`PresentmentAccountInfo` kelas. |
+| [PresentmentAccountInfo](presentmentaccountinfo)() | Menginisialisasi sebuah instance baru dari kelas [`PresentmentAccountInfo`](../presentmentaccountinfo) class. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [PresentmentAccountFrom](../../aspose.finance.ofx/presentmentaccountinfo/presentmentaccountfrom/) { get; set; } | Mendapat atau mengatur dari[`PresentmentAccount`](../presentmentaccount/) . |
-| [Reason](../../aspose.finance.ofx/presentmentaccountinfo/reason/) { get; set; } | Mendapat atau menyetel alasan penolakan. |
-| [ServiceStatus](../../aspose.finance.ofx/presentmentaccountinfo/servicestatus/) { get; set; } | Mendapat atau menyetel status layanan Penyajian Tagihan untuk akun ini. |
+| [PresentmentAccountFrom](../../aspose.finance.ofx/presentmentaccountinfo/presentmentaccountfrom) { get; set; } | Mendapatkan atau mengatur dari [`PresentmentAccount`](../presentmentaccount). |
+| [Reason](../../aspose.finance.ofx/presentmentaccountinfo/reason) { get; set; } | Mendapatkan atau mengatur alasan penolakan. |
+| [ServiceStatus](../../aspose.finance.ofx/presentmentaccountinfo/servicestatus) { get; set; } | Mendapatkan atau mengatur status layanan Penyajian Tagihan untuk akun ini. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractAccountInfo](../abstractaccountinfo/)
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractAccountInfo](../abstractaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

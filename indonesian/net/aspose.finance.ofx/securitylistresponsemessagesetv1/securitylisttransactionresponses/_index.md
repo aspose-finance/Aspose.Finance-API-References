@@ -1,24 +1,24 @@
 ---
-title: SecurityListResponseMessageSetV1.SecurityListTransactionResponses
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SecurityListResponseMessageSetV1 Properti. Mendapat atau menyetel koleksi dariSecurityListTransactionResponse .
+title: "SecurityListTransactionResponses"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi dari SecurityListTransactionResponseaspose.finance.ofx.securitieslist/securitylisttransactionresponse."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx/securitylistresponsemessagesetv1/securitylisttransactionresponses/
 ---
 ## SecurityListResponseMessageSetV1.SecurityListTransactionResponses property
 
-Mendapat atau menyetel koleksi dari[`SecurityListTransactionResponse`](../../../aspose.finance.ofx.securitieslist/securitylisttransactionresponse/) .
+Mendapatkan atau mengatur koleksi dari [`SecurityListTransactionResponse`](../../../aspose.finance.ofx.securitieslist/securitylisttransactionresponse).
 
 ```csharp
 public List<SecurityListTransactionResponse> SecurityListTransactionResponses { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [SecurityListTransactionResponse](../../../aspose.finance.ofx.securitieslist/securitylisttransactionresponse/)
-* class [SecurityListResponseMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx](../../securitylistresponsemessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [SecurityListTransactionResponse](../../../aspose.finance.ofx.securitieslist/securitylisttransactionresponse)
+* class [SecurityListResponseMessageSetV1](../../securitylistresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../securitylistresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

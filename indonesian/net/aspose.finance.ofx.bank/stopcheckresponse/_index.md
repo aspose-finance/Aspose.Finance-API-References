@@ -1,14 +1,14 @@
 ---
-title: Class StopCheckResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Bank.StopCheckResponse kelas. Hentikan pemeriksaan kelas respons.
+title: "StopCheckResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas respons pemeriksaan berhenti."
 type: docs
 weight: 730
 url: /id/net/aspose.finance.ofx.bank/stopcheckresponse/
 ---
 ## StopCheckResponse class
 
-Hentikan pemeriksaan kelas respons.
+Kelas respons pemeriksaan berhenti.
 
 ```csharp
 public class StopCheckResponse
@@ -16,23 +16,23 @@ public class StopCheckResponse
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [StopCheckResponse](stopcheckresponse/)() | Menginisialisasi instance baru dari`StopCheckResponse` kelas. |
+| [StopCheckResponse](stopcheckresponse)() | Menginisialisasi instance baru dari kelas [`StopCheckResponse`](../stopcheckresponse). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BankAccountFrom](../../aspose.finance.ofx.bank/stopcheckresponse/bankaccountfrom/) { get; set; } | Mendapat atau mengatur dari[`BankAccount`](../../aspose.finance.ofx/bankaccount/) . |
-| [Currency](../../aspose.finance.ofx.bank/stopcheckresponse/currency/) { get; set; } | Mendapat atau menyetel mata uang default yang digunakan untuk menutup informasi. |
-| [Fee](../../aspose.finance.ofx.bank/stopcheckresponse/fee/) { get; set; } | Mendapat atau menetapkan biaya untuk cek berhenti. |
-| [FeeMessage](../../aspose.finance.ofx.bank/stopcheckresponse/feemessage/) { get; set; } | Mendapat atau menetapkan deskripsi biaya. |
-| [StopCheckNumbers](../../aspose.finance.ofx.bank/stopcheckresponse/stopchecknumbers/) { get; set; } | Mendapat atau menyetel koleksi dari[`StopCheckNumber`](../stopchecknumber/) . |
+| [BankAccountFrom](../../aspose.finance.ofx.bank/stopcheckresponse/bankaccountfrom) { get; set; } | Mendapatkan atau mengatur nilai from dari [`BankAccount`](../../aspose.finance.ofx/bankaccount). |
+| [Currency](../../aspose.finance.ofx.bank/stopcheckresponse/currency) { get; set; } | Mendapatkan atau mengatur mata uang default yang digunakan untuk informasi penutupan. |
+| [Fee](../../aspose.finance.ofx.bank/stopcheckresponse/fee) { get; set; } | Mendapatkan atau mengatur biaya untuk menghentikan cek. |
+| [FeeMessage](../../aspose.finance.ofx.bank/stopcheckresponse/feemessage) { get; set; } | Mendapatkan atau mengatur deskripsi biaya. |
+| [StopCheckNumbers](../../aspose.finance.ofx.bank/stopcheckresponse/stopchecknumbers) { get; set; } | Mendapatkan atau mengatur koleksi [`StopCheckNumber`](../stopchecknumber). |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

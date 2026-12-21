@@ -1,7 +1,7 @@
 ---
-title: Class RecurringPaymentTransactionRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.BillPay.RecurringPaymentTransactionRequest kelas. Kelas permintaan transaksi pembayaran berulang.
+title: "RecurringPaymentTransactionRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas permintaan transaksi pembayaran berulang."
 type: docs
 weight: 1360
 url: /id/net/aspose.finance.ofx.billpay/recurringpaymenttransactionrequest/
@@ -16,24 +16,24 @@ public class RecurringPaymentTransactionRequest : AbstractTransactionRequest
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [RecurringPaymentTransactionRequest](recurringpaymenttransactionrequest/)() | Menginisialisasi instance baru dari`RecurringPaymentTransactionRequest` kelas. |
+| [RecurringPaymentTransactionRequest](recurringpaymenttransactionrequest)() | Menginisialisasi instance baru dari kelas [`RecurringPaymentTransactionRequest`](../recurringpaymenttransactionrequest). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie/) { get; set; } | Mendapat atau menyetel data yang akan di-echo dalam respons transaksi |
-| [OfxExtension](../../aspose.finance.ofx.billpay/recurringpaymenttransactionrequest/ofxextension/) { get; set; } | Mendapat atau menyetel[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [Request](../../aspose.finance.ofx.billpay/recurringpaymenttransactionrequest/request/) { get; set; } | Mendapat atau menyetel[`RecurringPaymentRequest`](../recurringpaymentrequest/) atau[`RecurringPaymentModRequest`](../recurringpaymentmodrequest/) atau[`RecurringPaymentCancelRequest`](../recurringpaymentcancelrequest/) . |
-| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber/) { get; set; } | Mendapat atau menetapkan nomor otorisasi transaksi. |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid/) { get; set; } | Mendapat atau menyetel ID unik global yang ditetapkan klien untuk transaksi ini |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | Mendapatkan atau mengatur data yang akan diulang dalam respons transaksi |
+| [OfxExtension](../../aspose.finance.ofx.billpay/recurringpaymenttransactionrequest/ofxextension) { get; set; } | Mendapatkan atau mengatur [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [Request](../../aspose.finance.ofx.billpay/recurringpaymenttransactionrequest/request) { get; set; } | Mendapatkan atau mengatur [`RecurringPaymentRequest`](../recurringpaymentrequest) atau [`RecurringPaymentModRequest`](../recurringpaymentmodrequest) atau [`RecurringPaymentCancelRequest`](../recurringpaymentcancelrequest). |
+| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | Mendapatkan atau mengatur nomor otorisasi transaksi. |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | Mendapatkan atau mengatur ID unik global yang ditetapkan klien untuk transaksi ini |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest/)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

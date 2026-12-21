@@ -1,24 +1,24 @@
 ---
-title: InlineXbrlDocument.Facts
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InlineXbrlDocument Properti. Mendapat koleksiInlineFact dalam dokumen XBRL sebaris.
+title: "Fakta"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan koleksi InlineFactaspose.finance.xbrl.inline/inlinefact dalam dokumen XBRL inline."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.xbrl.inline/inlinexbrldocument/facts/
 ---
 ## InlineXbrlDocument.Facts property
 
-Mendapat koleksi[`InlineFact`](../../inlinefact/) dalam dokumen XBRL sebaris.
+Mendapatkan koleksi [`InlineFact`](../../inlinefact) dalam dokumen XBRL inline.
 
 ```csharp
 public List<InlineFact> Facts { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InlineFact](../../inlinefact/)
-* class [InlineXbrlDocument](../)
-* ruang nama [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* perakitan [Aspose.Finance](../../../)
+* class [InlineFact](../../inlinefact)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

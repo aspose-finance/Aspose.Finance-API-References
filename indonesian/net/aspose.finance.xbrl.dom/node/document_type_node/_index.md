@@ -1,7 +1,7 @@
 ---
-title: Node.DOCUMENT_TYPE_NODE
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Node bidang. Tipe node tipe dokumen.
+title: "DOCUMENT_TYPE_NODE"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Tipe node tipe dokumen."
 type: docs
 weight: 220
 url: /id/net/aspose.finance.xbrl.dom/node/document_type_node/
@@ -14,10 +14,10 @@ Tipe node tipe dokumen.
 public const ushort DOCUMENT_TYPE_NODE;
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Node](../)
-* ruang nama [Aspose.Finance.Xbrl.Dom](../../node/)
-* perakitan [Aspose.Finance](../../../)
+* class [Node](../../node)
+* namespace [Aspose.Finance.Xbrl.Dom](../../node)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

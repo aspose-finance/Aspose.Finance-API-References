@@ -1,7 +1,7 @@
 ---
-title: Class PayeeSyncResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.BillPay.PayeeSyncResponse kelas. Kelas respons sinkronisasi daftar penerima pembayaran.
+title: "PayeeSyncResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas respons sinkronisasi daftar penerima pembayaran."
 type: docs
 weight: 1020
 url: /id/net/aspose.finance.ofx.billpay/payeesyncresponse/
@@ -16,23 +16,23 @@ public class PayeeSyncResponse : AbstractSyncResponse
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [PayeeSyncResponse](payeesyncresponse/)() | Menginisialisasi instance baru dari`PayeeSyncResponse` kelas. |
+| [PayeeSyncResponse](payeesyncresponse)() | Menginisialisasi instance baru dari kelas [`PayeeSyncResponse`](../payeesyncresponse). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [LostSynchronization](../../aspose.finance.ofx/abstractsyncresponse/lostsynchronization/) { get; set; } | Ya jika token dalam permintaan sinkronisasi lebih tua dari entri paling awal di tabel riwayat server. Dalam hal ini, beberapa respons telah hilang. Tidak jika token dalam permintaan sinkronisasi lebih baru atau cocok dengan token di server tabel sejarah. |
-| [OfxExtension](../../aspose.finance.ofx.billpay/payeesyncresponse/ofxextension/) { get; set; } | Mendapat atau menyetel[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [PayeeTransactionResponses](../../aspose.finance.ofx.billpay/payeesyncresponse/payeetransactionresponses/) { get; set; } | Mendapat atau menyetel koleksi dari[`PayeeTransactionResponse`](../payeetransactionresponse/) . |
-| [Token](../../aspose.finance.ofx/abstractsyncresponse/token/) { get; set; } | Mendapat atau menyetel token sinkronisasi baru. |
+| [LostSynchronization](../../aspose.finance.ofx/abstractsyncresponse/lostsynchronization) { get; set; } | Ya jika token dalam permintaan sinkronisasi lebih lama daripada entri pertama dalam tabel riwayat server. Dalam kasus ini, beberapa respons telah hilang. Tidak jika token dalam permintaan sinkronisasi lebih baru atau cocok dengan token dalam tabel riwayat server. |
+| [OfxExtension](../../aspose.finance.ofx.billpay/payeesyncresponse/ofxextension) { get; set; } | Mendapatkan atau mengatur [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [PayeeTransactionResponses](../../aspose.finance.ofx.billpay/payeesyncresponse/payeetransactionresponses) { get; set; } | Mendapatkan atau mengatur koleksi [`PayeeTransactionResponse`](../payeetransactionresponse). |
+| [Token](../../aspose.finance.ofx/abstractsyncresponse/token) { get; set; } | Mendapatkan atau mengatur token sinkronisasi baru. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractSyncResponse](../../aspose.finance.ofx/abstractsyncresponse/)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractSyncResponse](../../aspose.finance.ofx/abstractsyncresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

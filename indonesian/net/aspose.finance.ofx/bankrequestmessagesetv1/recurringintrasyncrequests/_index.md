@@ -1,24 +1,24 @@
 ---
-title: BankRequestMessageSetV1.RecurringIntraSyncRequests
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BankRequestMessageSetV1 Properti. Mendapat atau menyetel koleksi dariRecurringIntraSyncRequest .
+title: "RecurringIntraSyncRequests"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi RecurringIntraSyncRequestaspose.finance.ofx.bank/recurringintrasyncrequest."
 type: docs
 weight: 60
 url: /id/net/aspose.finance.ofx/bankrequestmessagesetv1/recurringintrasyncrequests/
 ---
 ## BankRequestMessageSetV1.RecurringIntraSyncRequests property
 
-Mendapat atau menyetel koleksi dari[`RecurringIntraSyncRequest`](../../../aspose.finance.ofx.bank/recurringintrasyncrequest/) .
+Mendapatkan atau mengatur koleksi [`RecurringIntraSyncRequest`](../../../aspose.finance.ofx.bank/recurringintrasyncrequest).
 
 ```csharp
 public List<RecurringIntraSyncRequest> RecurringIntraSyncRequests { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [RecurringIntraSyncRequest](../../../aspose.finance.ofx.bank/recurringintrasyncrequest/)
-* class [BankRequestMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx](../../bankrequestmessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [RecurringIntraSyncRequest](../../../aspose.finance.ofx.bank/recurringintrasyncrequest)
+* class [BankRequestMessageSetV1](../../bankrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../bankrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

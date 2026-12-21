@@ -1,23 +1,23 @@
 ---
-title: Reinvest.Units
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Reinvest Properti. Mendapat atau mengatur unit. Untuk tindakan berbasis keamanan selain pemecahan saham. Saham untuk saham reksa dana dan lainlain. Nilai nominal untuk obligasi. Kontrak untuk opsi.
+title: "Units"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur unit. Untuk tindakan berbasis sekuritas selain split saham. Saham untuk saham, reksa dana, dan lainnya. Nilai nominal untuk obligasi. Kontrak untuk opsi."
 type: docs
 weight: 150
 url: /id/net/aspose.finance.ofx.investment/reinvest/units/
 ---
 ## Reinvest.Units property
 
-Mendapat atau mengatur unit. Untuk tindakan berbasis keamanan selain pemecahan saham. Saham untuk saham, reksa dana, dan lain-lain. Nilai nominal untuk obligasi. Kontrak untuk opsi.
+Mendapatkan atau mengatur unit. Untuk tindakan berbasis sekuritas selain pemecahan saham. Saham untuk saham, reksa dana, dan lainnya. Nilai nominal untuk obligasi. Kontrak untuk opsi.
 
 ```csharp
 public string Units { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Reinvest](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../reinvest/)
-* perakitan [Aspose.Finance](../../../)
+* class [Reinvest](../../reinvest)
+* namespace [Aspose.Finance.Ofx.Investment](../../reinvest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

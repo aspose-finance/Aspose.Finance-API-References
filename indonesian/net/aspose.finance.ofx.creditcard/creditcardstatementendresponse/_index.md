@@ -1,7 +1,7 @@
 ---
-title: Class CreditCardStatementEndResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.CreditCard.CreditCardStatementEndResponse kelas. Kelas respons pernyataan penutupan kartu kredit.
+title: "CreditCardStatementEndResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas respons pernyataan penutupan kartu kredit."
 type: docs
 weight: 1970
 url: /id/net/aspose.finance.ofx.creditcard/creditcardstatementendresponse/
@@ -16,21 +16,21 @@ public class CreditCardStatementEndResponse
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [CreditCardStatementEndResponse](creditcardstatementendresponse/)() | Menginisialisasi instance baru dari`CreditCardStatementEndResponse` kelas. |
+| [CreditCardStatementEndResponse](creditcardstatementendresponse)() | Menginisialisasi instance baru dari kelas [`CreditCardStatementEndResponse`](../creditcardstatementendresponse). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [CreditCardAccount](../../aspose.finance.ofx.creditcard/creditcardstatementendresponse/creditcardaccount/) { get; set; } | Mendapat atau mengatur dari[`CreditCardAccount`](./creditcardaccount/) . |
-| [CreditCardClosings](../../aspose.finance.ofx.creditcard/creditcardstatementendresponse/creditcardclosings/) { get; set; } | Mendapat atau menyetel koleksi dari[`CreditCardClosing`](../creditcardclosing/) . |
-| [Currency](../../aspose.finance.ofx.creditcard/creditcardstatementendresponse/currency/) { get; set; } | Mendapat atau menyetel mata uang default yang digunakan untuk menutup informasi. |
+| [CreditCardAccount](../../aspose.finance.ofx.creditcard/creditcardstatementendresponse/creditcardaccount) { get; set; } | Mendapatkan atau mengatur nilai dari [`CreditCardAccount`](./creditcardaccount). |
+| [CreditCardClosings](../../aspose.finance.ofx.creditcard/creditcardstatementendresponse/creditcardclosings) { get; set; } | Mendapatkan atau mengatur koleksi [`CreditCardClosing`](../creditcardclosing). |
+| [Currency](../../aspose.finance.ofx.creditcard/creditcardstatementendresponse/currency) { get; set; } | Mendapatkan atau mengatur mata uang default yang digunakan untuk informasi penutupan. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.CreditCard](../../aspose.finance.ofx.creditcard/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../aspose.finance.ofx.creditcard)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

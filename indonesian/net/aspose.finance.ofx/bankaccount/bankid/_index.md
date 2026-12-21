@@ -1,23 +1,23 @@
 ---
-title: BankAccount.BankId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BankAccount Properti. Mendapat atau menyetel pengidentifikasi bank.
+title: "BankId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur pengidentifikasi bank."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx/bankaccount/bankid/
 ---
 ## BankAccount.BankId property
 
-Mendapat atau menyetel pengidentifikasi bank.
+Mendapatkan atau mengatur pengidentifikasi bank.
 
 ```csharp
 public string BankId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [BankAccount](../)
-* ruang nama [Aspose.Finance.Ofx](../../bankaccount/)
-* perakitan [Aspose.Finance](../../../)
+* class [BankAccount](../../bankaccount)
+* namespace [Aspose.Finance.Ofx](../../bankaccount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: ArcroleType.Definition
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ArcroleType Properti. Mendapat definisi diArcroleType .
+title: "Definisi"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan definisi dalam ArcroleTypeaspose.finance.xbrl/arcroletype."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.xbrl/arcroletype/definition/
 ---
 ## ArcroleType.Definition property
 
-Mendapat definisi di[`ArcroleType`](../) .
+Mendapatkan definisi dalam [`ArcroleType`](../../arcroletype).
 
 ```csharp
 public string Definition { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ArcroleType](../)
-* ruang nama [Aspose.Finance.Xbrl](../../arcroletype/)
-* perakitan [Aspose.Finance](../../../)
+* class [ArcroleType](../../arcroletype)
+* namespace [Aspose.Finance.Xbrl](../../arcroletype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

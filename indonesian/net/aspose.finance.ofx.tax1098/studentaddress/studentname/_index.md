@@ -1,23 +1,23 @@
 ---
-title: StudentAddress.StudentName
-second_title: Aspose.Finance untuk Referensi .NET API
-description: StudentAddress Properti. Mendapat atau menetapkan nama siswa.
+title: "StudentName"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nama mahasiswa."
 type: docs
 weight: 90
 url: /id/net/aspose.finance.ofx.tax1098/studentaddress/studentname/
 ---
 ## StudentAddress.StudentName property
 
-Mendapat atau menetapkan nama siswa.
+Mendapatkan atau mengatur nama mahasiswa.
 
 ```csharp
 public string StudentName { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [StudentAddress](../)
-* ruang nama [Aspose.Finance.Ofx.Tax1098](../../studentaddress/)
-* perakitan [Aspose.Finance](../../../)
+* class [StudentAddress](../../studentaddress)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../studentaddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

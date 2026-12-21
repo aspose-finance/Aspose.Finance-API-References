@@ -1,7 +1,7 @@
 ---
-title: Class NodeList
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Xbrl.Dom.NodeList kelas. Daftar node.
+title: "NodeList"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Daftar node."
 type: docs
 weight: 7470
 url: /id/net/aspose.finance.xbrl.dom/nodelist/
@@ -16,22 +16,22 @@ public class NodeList : IEnumerable<Node>
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Item](../../aspose.finance.xbrl.dom/nodelist/item/) { get; } | Mendapat simpul pada indeks yang ditentukan dalam daftar. |
-| [Length](../../aspose.finance.xbrl.dom/nodelist/length/) { get; } | Mendapat jumlah node dalam daftar. |
+| [Item](../../aspose.finance.xbrl.dom/nodelist/item) { get; } | Mendapatkan node pada indeks yang ditentukan dalam daftar. |
+| [Length](../../aspose.finance.xbrl.dom/nodelist/length) { get; } | Mendapatkan jumlah node dalam daftar. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Add](../../aspose.finance.xbrl.dom/nodelist/add/)(Node) | Menambahkan simpul ke akhir daftar. |
-| [GetEnumerator](../../aspose.finance.xbrl.dom/nodelist/getenumerator/)() | Mengembalikan pencacah yang mengulang melalui daftar. |
+| [Add](../../aspose.finance.xbrl.dom/nodelist/add)(Node) | Menambahkan node ke akhir daftar. |
+| [GetEnumerator](../../aspose.finance.xbrl.dom/nodelist/getenumerator)() | Mengembalikan enumerator yang mengiterasi melalui daftar. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [Node](../node/)
-* ruang nama [Aspose.Finance.Xbrl.Dom](../../aspose.finance.xbrl.dom/)
-* perakitan [Aspose.Finance](../../)
+* class [Node](../node)
+* namespace [Aspose.Finance.Xbrl.Dom](../../aspose.finance.xbrl.dom)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

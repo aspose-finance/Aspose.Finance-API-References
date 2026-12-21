@@ -1,24 +1,24 @@
 ---
-title: RecurringPaymentSyncResponse.BankAccountFrom
-second_title: Aspose.Finance untuk Referensi .NET API
-description: RecurringPaymentSyncResponse Properti. Mendapat atau mengatur dariBankAccount .
+title: "BankAccountFrom"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur from dari BankAccountaspose.finance.ofx/bankaccount."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.billpay/recurringpaymentsyncresponse/bankaccountfrom/
 ---
 ## RecurringPaymentSyncResponse.BankAccountFrom property
 
-Mendapat atau mengatur dari[`BankAccount`](../../../aspose.finance.ofx/bankaccount/) .
+Mendapatkan atau mengatur from dari [`BankAccount`](../../../aspose.finance.ofx/bankaccount).
 
 ```csharp
 public BankAccount BankAccountFrom { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [BankAccount](../../../aspose.finance.ofx/bankaccount/)
-* class [RecurringPaymentSyncResponse](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../recurringpaymentsyncresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [BankAccount](../../../aspose.finance.ofx/bankaccount)
+* class [RecurringPaymentSyncResponse](../../recurringpaymentsyncresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymentsyncresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

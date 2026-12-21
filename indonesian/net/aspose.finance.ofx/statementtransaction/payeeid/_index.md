@@ -1,23 +1,23 @@
 ---
-title: StatementTransaction.PayeeId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: StatementTransaction Properti. Mendapat atau menetapkan pengenal penerima pembayaran jika tersedia.
+title: "PayeeId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur identifier penerima jika tersedia."
 type: docs
 weight: 160
 url: /id/net/aspose.finance.ofx/statementtransaction/payeeid/
 ---
 ## StatementTransaction.PayeeId property
 
-Mendapat atau menetapkan pengenal penerima pembayaran jika tersedia.
+Mendapatkan atau mengatur identifier penerima jika tersedia.
 
 ```csharp
 public string PayeeId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [StatementTransaction](../)
-* ruang nama [Aspose.Finance.Ofx](../../statementtransaction/)
-* perakitan [Aspose.Finance](../../../)
+* class [StatementTransaction](../../statementtransaction)
+* namespace [Aspose.Finance.Ofx](../../statementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

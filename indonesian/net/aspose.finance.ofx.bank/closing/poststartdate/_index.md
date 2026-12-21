@@ -1,23 +1,23 @@
 ---
-title: Closing.PostStartDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Closing Properti. Mendapat atau menetapkan tanggal awal data transaksi untuk laporan ini.
+title: "PostStartDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal mulai data transaksi untuk pernyataan ini."
 type: docs
 weight: 190
 url: /id/net/aspose.finance.ofx.bank/closing/poststartdate/
 ---
 ## Closing.PostStartDate property
 
-Mendapat atau menetapkan tanggal awal data transaksi untuk laporan ini.
+Mendapatkan atau mengatur tanggal mulai data transaksi untuk pernyataan ini.
 
 ```csharp
 public string PostStartDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Closing](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../closing/)
-* perakitan [Aspose.Finance](../../../)
+* class [Closing](../../closing)
+* namespace [Aspose.Finance.Ofx.Bank](../../closing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: DepositMailResponse.TransactionAmount
-second_title: Aspose.Finance untuk Referensi .NET API
-description: DepositMailResponse Properti. Mendapat atau menetapkan jumlah deposit.
+title: "TransactionAmount"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur jumlah deposit."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx.bank/depositmailresponse/transactionamount/
 ---
 ## DepositMailResponse.TransactionAmount property
 
-Mendapat atau menetapkan jumlah deposit.
+Mendapatkan atau mengatur jumlah deposit.
 
 ```csharp
 public string TransactionAmount { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [DepositMailResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../depositmailresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [DepositMailResponse](../../depositmailresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../depositmailresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

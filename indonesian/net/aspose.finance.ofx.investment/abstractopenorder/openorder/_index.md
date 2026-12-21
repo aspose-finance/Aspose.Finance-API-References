@@ -1,24 +1,24 @@
 ---
-title: AbstractOpenOrder.OpenOrder
-second_title: Aspose.Finance untuk Referensi .NET API
-description: AbstractOpenOrder Properti. Mendapat atau menyetelGeneralOpenOrder .
+title: "OpenOrder"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur GeneralOpenOrderaspose.finance.ofx.investment/generalopenorder."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.investment/abstractopenorder/openorder/
 ---
 ## AbstractOpenOrder.OpenOrder property
 
-Mendapat atau menyetel[`GeneralOpenOrder`](../../generalopenorder/) .
+Mendapatkan atau mengatur [`GeneralOpenOrder`](../../generalopenorder).
 
 ```csharp
 public GeneralOpenOrder OpenOrder { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [GeneralOpenOrder](../../generalopenorder/)
-* class [AbstractOpenOrder](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../abstractopenorder/)
-* perakitan [Aspose.Finance](../../../)
+* class [GeneralOpenOrder](../../generalopenorder)
+* class [AbstractOpenOrder](../../abstractopenorder)
+* namespace [Aspose.Finance.Ofx.Investment](../../abstractopenorder)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

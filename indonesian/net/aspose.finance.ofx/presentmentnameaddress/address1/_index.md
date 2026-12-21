@@ -1,23 +1,23 @@
 ---
-title: PresentmentNameAddress.Address1
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentmentNameAddress Properti. Mendapat atau menyetel baris alamat pelanggan 1.
+title: "Address1"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur baris alamat pelanggan 1."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx/presentmentnameaddress/address1/
 ---
 ## PresentmentNameAddress.Address1 property
 
-Mendapat atau menyetel baris alamat pelanggan 1.
+Mendapatkan atau mengatur baris alamat pelanggan 1.
 
 ```csharp
 public string Address1 { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PresentmentNameAddress](../)
-* ruang nama [Aspose.Finance.Ofx](../../presentmentnameaddress/)
-* perakitan [Aspose.Finance](../../../)
+* class [PresentmentNameAddress](../../presentmentnameaddress)
+* namespace [Aspose.Finance.Ofx](../../presentmentnameaddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

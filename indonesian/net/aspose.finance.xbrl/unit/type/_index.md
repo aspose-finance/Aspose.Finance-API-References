@@ -1,24 +1,24 @@
 ---
-title: Unit.Type
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Unit Properti. Mendapat atau menyetel tipe unit.
+title: "Tipe"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tipe unit."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.xbrl/unit/type/
 ---
 ## Unit.Type property
 
-Mendapat atau menyetel tipe unit.
+Mendapatkan atau mengatur tipe unit.
 
 ```csharp
 public UnitType Type { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [UnitType](../../unittype/)
-* class [Unit](../)
-* ruang nama [Aspose.Finance.Xbrl](../../unit/)
-* perakitan [Aspose.Finance](../../../)
+* enum [UnitType](../../unittype)
+* class [Unit](../../unit)
+* namespace [Aspose.Finance.Xbrl](../../unit)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class AbstractSyncResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.AbstractSyncResponse kelas. Kelas dasar abstrak dari kelas terkait respons sinkronisasi
+title: "AbstractSyncResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas dasar abstrak dari kelas yang terkait dengan respons sinkronisasi"
 type: docs
 weight: 110
 url: /id/net/aspose.finance.ofx/abstractsyncresponse/
 ---
 ## AbstractSyncResponse class
 
-Kelas dasar abstrak dari kelas terkait respons sinkronisasi
+Kelas dasar abstrak dari kelas yang terkait dengan respons sinkronisasi
 
 ```csharp
 public class AbstractSyncResponse : AbstractResponse
@@ -16,15 +16,15 @@ public class AbstractSyncResponse : AbstractResponse
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [LostSynchronization](../../aspose.finance.ofx/abstractsyncresponse/lostsynchronization/) { get; set; } | Ya jika token dalam permintaan sinkronisasi lebih tua dari entri paling awal di tabel riwayat server. Dalam hal ini, beberapa respons telah hilang. Tidak jika token dalam permintaan sinkronisasi lebih baru atau cocok dengan token di server tabel sejarah. |
-| [Token](../../aspose.finance.ofx/abstractsyncresponse/token/) { get; set; } | Mendapat atau menyetel token sinkronisasi baru. |
+| [LostSynchronization](../../aspose.finance.ofx/abstractsyncresponse/lostsynchronization) { get; set; } | Ya jika token dalam permintaan sinkronisasi lebih lama daripada entri pertama dalam tabel riwayat server. Dalam kasus ini, beberapa respons telah hilang. Tidak jika token dalam permintaan sinkronisasi lebih baru atau cocok dengan token dalam tabel riwayat server. |
+| [Token](../../aspose.finance.ofx/abstractsyncresponse/token) { get; set; } | Mendapatkan atau mengatur token sinkronisasi baru. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractResponse](../abstractresponse/)
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractResponse](../abstractresponse)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

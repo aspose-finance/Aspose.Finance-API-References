@@ -1,23 +1,23 @@
 ---
-title: PresentmentListRequest.BillPublisher
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentmentListRequest Properti. Mendapat atau menetapkan nama standar resmi penerbit tagihan.
+title: "BillPublisher"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nama standar resmi penerbit tagihan."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx.billerdelivery/presentmentlistrequest/billpublisher/
 ---
 ## PresentmentListRequest.BillPublisher property
 
-Mendapat atau menetapkan nama standar resmi penerbit tagihan.
+Mendapatkan atau mengatur nama standar resmi penerbit tagihan.
 
 ```csharp
 public string BillPublisher { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PresentmentListRequest](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [PresentmentListRequest](../../presentmentlistrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

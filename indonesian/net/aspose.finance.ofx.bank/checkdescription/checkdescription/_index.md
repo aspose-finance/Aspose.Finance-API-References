@@ -1,23 +1,23 @@
 ---
-title: CheckDescription.CheckDescription
-second_title: Aspose.Finance untuk Referensi .NET API
-description: CheckDescription konstruktor. Menginisialisasi instance baru dariCheckDescription kelas.
+title: "CheckDescription"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas CheckDescriptionaspose.finance.ofx.bank/checkdescription."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.bank/checkdescription/checkdescription/
 ---
 ## CheckDescription constructor
 
-Menginisialisasi instance baru dari[`CheckDescription`](../) kelas.
+Menginisialisasi instance baru dari kelas [`CheckDescription`](../../checkdescription).
 
 ```csharp
 public CheckDescription()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [CheckDescription](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../checkdescription/)
-* perakitan [Aspose.Finance](../../../)
+* class [CheckDescription](../../checkdescription)
+* namespace [Aspose.Finance.Ofx.Bank](../../checkdescription)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

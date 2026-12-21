@@ -1,23 +1,23 @@
 ---
-title: RecurringPaymentModResponse.ModifyPending
-second_title: Aspose.Finance untuk Referensi .NET API
-description: RecurringPaymentModResponse Properti. Benar jika klien meminta agar server memodifikasi pembayaran yang tertunda dan yang akan datang. Salah jika klien tidak meminta agar server memodifikasi pembayaran yang tertunda dan yang akan datang.
+title: "ModifyPending"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Benar jika klien meminta server untuk mengubah pembayaran yang tertunda dan mendatang. Salah jika klien tidak meminta server untuk mengubah pembayaran yang tertunda dan mendatang."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.billpay/recurringpaymentmodresponse/modifypending/
 ---
 ## RecurringPaymentModResponse.ModifyPending property
 
-Benar jika klien meminta agar server memodifikasi pembayaran yang tertunda dan yang akan datang. Salah jika klien tidak meminta agar server memodifikasi pembayaran yang tertunda dan yang akan datang.
+Benar jika klien meminta server untuk mengubah pembayaran yang tertunda dan mendatang. Salah jika klien tidak meminta server untuk mengubah pembayaran yang tertunda dan mendatang.
 
 ```csharp
 public bool ModifyPending { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [RecurringPaymentModResponse](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../recurringpaymentmodresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [RecurringPaymentModResponse](../../recurringpaymentmodresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymentmodresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

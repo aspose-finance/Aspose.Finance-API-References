@@ -1,23 +1,23 @@
 ---
-title: InterResponse.PostedDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InterResponse Properti. Mendapat atau menetapkan tanggal sebenarnya dari transfer.
+title: "TanggalPosting"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal aktual transfer."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.intertransfer/interresponse/posteddate/
 ---
 ## InterResponse.PostedDate property
 
-Mendapat atau menetapkan tanggal sebenarnya dari transfer.
+Mendapatkan atau mengatur tanggal aktual transfer.
 
 ```csharp
 public string PostedDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InterResponse](../)
-* ruang nama [Aspose.Finance.Ofx.InterTransfer](../../interresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [InterResponse](../../interresponse)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../interresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

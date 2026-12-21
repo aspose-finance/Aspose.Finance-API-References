@@ -1,32 +1,32 @@
 ---
-title: SchemaRef.GetArcroleTypeByURI
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SchemaRef metode. Mendapat ArcroleType yang memiliki uri. yang ditentukan
+title: "GetArcroleTypeByURI"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan ArcroleType yang memiliki uri yang ditentukan."
 type: docs
 weight: 90
 url: /id/net/aspose.finance.xbrl/schemaref/getarcroletypebyuri/
 ---
 ## SchemaRef.GetArcroleTypeByURI method
 
-Mendapat ArcroleType yang memiliki uri. yang ditentukan
+Mendapatkan ArcroleType yang memiliki uri yang ditentukan.
 
 ```csharp
 public ArcroleType GetArcroleTypeByURI(string arcroleTypeUri)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| arcroleTypeUri | String | Jenis peran busur uri. |
+| arcroleTypeUri | String | URI tipe peran busur. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Jenis Arcrole.
+Tipe ArcroleType.
 
-### Lihat juga
+### Lihat Juga
 
-* class [ArcroleType](../../arcroletype/)
-* class [SchemaRef](../)
-* ruang nama [Aspose.Finance.Xbrl](../../schemaref/)
-* perakitan [Aspose.Finance](../../../)
+* class [ArcroleType](../../arcroletype)
+* class [SchemaRef](../../schemaref)
+* namespace [Aspose.Finance.Xbrl](../../schemaref)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

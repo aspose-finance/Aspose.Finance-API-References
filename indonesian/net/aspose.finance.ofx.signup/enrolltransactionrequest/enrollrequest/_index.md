@@ -1,24 +1,24 @@
 ---
-title: EnrollTransactionRequest.EnrollRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: EnrollTransactionRequest Properti. Mendapat atau menyetelEnrollRequest .
+title: "EnrollRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur EnrollRequestaspose.finance.ofx.signup/enrolltransactionrequest/enrollrequest."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.signup/enrolltransactionrequest/enrollrequest/
 ---
 ## EnrollTransactionRequest.EnrollRequest property
 
-Mendapat atau menyetel`EnrollRequest` .
+Mendapatkan atau mengatur `EnrollRequest`.
 
 ```csharp
 public EnrollRequest EnrollRequest { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [EnrollRequest](../../enrollrequest/)
-* class [EnrollTransactionRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Signup](../../enrolltransactionrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [EnrollRequest](../../enrollrequest)
+* class [EnrollTransactionRequest](../../enrolltransactionrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../enrolltransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

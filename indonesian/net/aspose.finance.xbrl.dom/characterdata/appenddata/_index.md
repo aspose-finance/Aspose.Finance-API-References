@@ -1,7 +1,7 @@
 ---
-title: CharacterData.AppendData
-second_title: Aspose.Finance untuk Referensi .NET API
-description: CharacterData metode. Menambahkan string ke akhir data karakter node.
+title: "AppendData"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menambahkan string ke akhir data karakter node."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.xbrl.dom/characterdata/appenddata/
@@ -14,14 +14,14 @@ Menambahkan string ke akhir data karakter node.
 public virtual void AppendData(string data)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | value | String | Data konten. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [CharacterData](../)
-* ruang nama [Aspose.Finance.Xbrl.Dom](../../characterdata/)
-* perakitan [Aspose.Finance](../../../)
+* class [CharacterData](../../characterdata)
+* namespace [Aspose.Finance.Xbrl.Dom](../../characterdata)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

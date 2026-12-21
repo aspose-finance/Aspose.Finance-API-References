@@ -1,14 +1,14 @@
 ---
-title: Enum AccountClassificationEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.AccountClassificationEnum enum. Jenis klasifikasi akun enum.
+title: "AccountClassificationEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum tipe klasifikasi akun."
 type: docs
 weight: 150
 url: /id/net/aspose.finance.ofx/accountclassificationenum/
 ---
 ## AccountClassificationEnum enumeration
 
-Jenis klasifikasi akun enum.
+Enum tipe klasifikasi akun.
 
 ```csharp
 public enum AccountClassificationEnum
@@ -16,16 +16,16 @@ public enum AccountClassificationEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
 | PERSONAL | `0` | Akun Pribadi |
 | BUSINESS | `1` | Akun Bisnis |
-| CORPORATE | `2` | Akun Perusahaan |
-| OTHER | `3` | Klasifikasi Akun Lainnya |
+| CORPORATE | `2` | Akun Korporat |
+| OTHER | `3` | Klasifikasi Akun Lain |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

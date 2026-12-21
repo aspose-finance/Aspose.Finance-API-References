@@ -1,14 +1,14 @@
 ---
-title: Enum PositionTypeEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Investment.PositionTypeEnum enum. Jenis posisi enum.
+title: "PositionTypeEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum tipe posisi."
 type: docs
 weight: 3430
 url: /id/net/aspose.finance.ofx.investment/positiontypeenum/
 ---
 ## PositionTypeEnum enumeration
 
-Jenis posisi enum.
+Enum tipe posisi.
 
 ```csharp
 public enum PositionTypeEnum
@@ -16,14 +16,14 @@ public enum PositionTypeEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| LONG | `0` | Pemegang untuk opsi, Long untuk yang lainnya. |
-| SHORT | `1` | Penulis untuk opsi, Kependekan dari yang lainnya. |
+| LONG | `0` | Pemegang untuk opsi, Long untuk semua lainnya. |
+| SHORT | `1` | Penulis untuk opsi, Short untuk semua lainnya. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

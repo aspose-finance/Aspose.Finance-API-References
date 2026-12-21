@@ -1,24 +1,24 @@
 ---
-title: BankRequestMessageSetV1.StopCheckSyncRequests
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BankRequestMessageSetV1 Properti. Mendapat atau menyetel koleksi dariStopCheckSyncRequest .
+title: "StopCheckSyncRequests"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi StopCheckSyncRequestaspose.finance.ofx.bank/stopchecksyncrequest."
 type: docs
 weight: 100
 url: /id/net/aspose.finance.ofx/bankrequestmessagesetv1/stopchecksyncrequests/
 ---
 ## BankRequestMessageSetV1.StopCheckSyncRequests property
 
-Mendapat atau menyetel koleksi dari[`StopCheckSyncRequest`](../../../aspose.finance.ofx.bank/stopchecksyncrequest/) .
+Mendapatkan atau mengatur koleksi [`StopCheckSyncRequest`](../../../aspose.finance.ofx.bank/stopchecksyncrequest).
 
 ```csharp
 public List<StopCheckSyncRequest> StopCheckSyncRequests { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [StopCheckSyncRequest](../../../aspose.finance.ofx.bank/stopchecksyncrequest/)
-* class [BankRequestMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx](../../bankrequestmessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [StopCheckSyncRequest](../../../aspose.finance.ofx.bank/stopchecksyncrequest)
+* class [BankRequestMessageSetV1](../../bankrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../bankrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,24 +1,24 @@
 ---
-title: StatementTransaction.Payee
-second_title: Aspose.Finance untuk Referensi .NET API
-description: StatementTransaction Properti. Mendapat atau menyetelPayee .
+title: "Penerima"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur Payeeaspose.finance.ofx/statementtransaction/payee."
 type: docs
 weight: 150
 url: /id/net/aspose.finance.ofx/statementtransaction/payee/
 ---
 ## StatementTransaction.Payee property
 
-Mendapat atau menyetel`Payee` .
+Mendapatkan atau mengatur `Payee`.
 
 ```csharp
 public Payee Payee { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Payee](../../payee/)
-* class [StatementTransaction](../)
-* ruang nama [Aspose.Finance.Ofx](../../statementtransaction/)
-* perakitan [Aspose.Finance](../../../)
+* class [Payee](../../payee)
+* class [StatementTransaction](../../statementtransaction)
+* namespace [Aspose.Finance.Ofx](../../statementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

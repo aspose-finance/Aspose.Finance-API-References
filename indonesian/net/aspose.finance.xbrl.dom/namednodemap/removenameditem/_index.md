@@ -1,7 +1,7 @@
 ---
-title: NamedNodeMap.RemoveNamedItem
-second_title: Aspose.Finance untuk Referensi .NET API
-description: NamedNodeMap metode. Menghapus atribut yang ditentukan oleh nama.
+title: "RemoveNamedItem"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menghapus atribut yang ditentukan oleh nama."
 type: docs
 weight: 60
 url: /id/net/aspose.finance.xbrl.dom/namednodemap/removenameditem/
@@ -14,19 +14,19 @@ Menghapus atribut yang ditentukan oleh nama.
 public Attr RemoveNamedItem(string name)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| name | String | Nama atribut. |
+| nama | String | Nama atribut. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
 Atribut yang dihapus.
 
-### Lihat juga
+### Lihat Juga
 
-* class [Attr](../../attr/)
-* class [NamedNodeMap](../)
-* ruang nama [Aspose.Finance.Xbrl.Dom](../../namednodemap/)
-* perakitan [Aspose.Finance](../../../)
+* class [Attr](../../attr)
+* class [NamedNodeMap](../../namednodemap)
+* namespace [Aspose.Finance.Xbrl.Dom](../../namednodemap)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

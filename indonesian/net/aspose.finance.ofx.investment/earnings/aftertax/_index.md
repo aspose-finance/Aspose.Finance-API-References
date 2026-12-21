@@ -1,23 +1,23 @@
 ---
-title: Earnings.AfterTax
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Earnings Properti. Mendapat atau menetapkan pendapatan setelah pajak
+title: "AfterTax"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur pendapatan setelah pajak"
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.investment/earnings/aftertax/
 ---
 ## Earnings.AfterTax property
 
-Mendapat atau menetapkan pendapatan setelah pajak
+Mendapatkan atau mengatur pendapatan setelah pajak
 
 ```csharp
 public string AfterTax { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Earnings](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../earnings/)
-* perakitan [Aspose.Finance](../../../)
+* class [Earnings](../../earnings)
+* namespace [Aspose.Finance.Ofx.Investment](../../earnings)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

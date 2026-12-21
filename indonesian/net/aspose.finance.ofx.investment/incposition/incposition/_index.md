@@ -1,23 +1,23 @@
 ---
-title: IncPosition.IncPosition
-second_title: Aspose.Finance untuk Referensi .NET API
-description: IncPosition konstruktor. Menginisialisasi instance baru dariIncPosition kelas.
+title: "IncPosition"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas IncPositionaspose.finance.ofx.investment/incposition."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.investment/incposition/incposition/
 ---
 ## IncPosition constructor
 
-Menginisialisasi instance baru dari[`IncPosition`](../) kelas.
+Menginisialisasi instance baru dari kelas [`IncPosition`](../../incposition).
 
 ```csharp
 public IncPosition()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [IncPosition](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../incposition/)
-* perakitan [Aspose.Finance](../../../)
+* class [IncPosition](../../incposition)
+* namespace [Aspose.Finance.Ofx.Investment](../../incposition)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

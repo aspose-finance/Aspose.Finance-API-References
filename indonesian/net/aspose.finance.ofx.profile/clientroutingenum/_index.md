@@ -1,7 +1,7 @@
 ---
-title: Enum ClientRoutingEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Profile.ClientRoutingEnum enum. Enum perutean klien.
+title: "ClientRoutingEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum perutean klien."
 type: docs
 weight: 4450
 url: /id/net/aspose.finance.ofx.profile/clientroutingenum/
@@ -16,15 +16,15 @@ public enum ClientRoutingEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| NONE | `0` | Klien tidak dapat melakukan perutean apa pun. Semua URL harus sama. Semua kumpulan pesan berbagi ranah masuk tunggal. |
-| SERVICE | `1` | Klien dapat melakukan perutean terbatas. |
-| MSGSET | `2` | Klien dapat merutekan pada level kumpulan pesan. Setiap kumpulan pesan dapat memiliki URL dan/atau bidang masuk yang berbeda. |
+| NONE | `0` | Klien tidak dapat melakukan routing apa pun. Semua URL harus sama. Semua set pesan berbagi satu realm masuk tunggal. |
+| SERVICE | `1` | Klien dapat melakukan routing terbatas. |
+| MSGSET | `2` | Klien dapat merutekan pada tingkat set-pesan. Setiap set pesan dapat memiliki URL yang berbeda dan/atau realm masuk. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

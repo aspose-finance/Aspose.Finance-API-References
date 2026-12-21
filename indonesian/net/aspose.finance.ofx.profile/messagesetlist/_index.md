@@ -1,14 +1,14 @@
 ---
-title: Class MessageSetList
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Profile.MessageSetList kelas. kelas informasi daftar kumpulan pesan.
+title: "MessageSetList"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "kelas informasi daftar set pesan."
 type: docs
 weight: 4620
 url: /id/net/aspose.finance.ofx.profile/messagesetlist/
 ---
 ## MessageSetList class
 
-kelas informasi daftar kumpulan pesan.
+kelas informasi daftar set pesan.
 
 ```csharp
 public class MessageSetList
@@ -16,19 +16,19 @@ public class MessageSetList
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [MessageSetList](messagesetlist/)() | Menginisialisasi instance baru dari`MessageSetList` kelas. |
+| [MessageSetList](messagesetlist)() | Menginisialisasi sebuah instance baru dari kelas [`MessageSetList`](../messagesetlist). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [MessageSets](../../aspose.finance.ofx.profile/messagesetlist/messagesets/) { get; set; } | Mendapat atau mengatur kumpulan kumpulan pesan yang menjadi dasar[`AbstractMessageSet`](../abstractmessageset/) . |
+| [MessageSets](../../aspose.finance.ofx.profile/messagesetlist/messagesets) { get; set; } | Mendapatkan atau mengatur koleksi set pesan yang didasarkan pada [`AbstractMessageSet`](../abstractmessageset). |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,24 +1,24 @@
 ---
-title: PresentmentDetailResponse.PresentmentDetails
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentmentDetailResponse Properti. Mendapat atau menyetel koleksi dariPresentmentDetail .
+title: "PresentmentDetails"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi PresentmentDetailaspose.finance.ofx.billerdelivery/presentmentdetail."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.billerdelivery/presentmentdetailresponse/presentmentdetails/
 ---
 ## PresentmentDetailResponse.PresentmentDetails property
 
-Mendapat atau menyetel koleksi dari[`PresentmentDetail`](../../presentmentdetail/) .
+Mendapatkan atau mengatur koleksi [`PresentmentDetail`](../../presentmentdetail).
 
 ```csharp
 public List<PresentmentDetail> PresentmentDetails { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PresentmentDetail](../../presentmentdetail/)
-* class [PresentmentDetailResponse](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdetailresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [PresentmentDetail](../../presentmentdetail)
+* class [PresentmentDetailResponse](../../presentmentdetailresponse)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdetailresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

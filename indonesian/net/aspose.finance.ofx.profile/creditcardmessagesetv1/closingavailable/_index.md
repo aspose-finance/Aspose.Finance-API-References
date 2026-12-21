@@ -1,23 +1,23 @@
 ---
-title: CreditcardMessageSetV1.ClosingAvailable
-second_title: Aspose.Finance untuk Referensi .NET API
-description: CreditcardMessageSetV1 Properti. Mendapat atau mengatur apakah informasi pernyataan penutup tersedia.
+title: "ClosingAvailable"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur apakah informasi pernyataan penutupan tersedia."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.profile/creditcardmessagesetv1/closingavailable/
 ---
 ## CreditcardMessageSetV1.ClosingAvailable property
 
-Mendapat atau mengatur apakah informasi pernyataan penutup tersedia.
+Mendapatkan atau mengatur apakah informasi pernyataan penutupan tersedia.
 
 ```csharp
 public bool ClosingAvailable { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [CreditcardMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../creditcardmessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [CreditcardMessageSetV1](../../creditcardmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../creditcardmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

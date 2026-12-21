@@ -1,24 +1,24 @@
 ---
-title: JournalFund.SubAccountTo
-second_title: Aspose.Finance untuk Referensi .NET API
-description: JournalFund Properti. Mendapat atau menyetel subakun yang menjadi tujuan transfer keamanan atau uang tunai.
+title: "SubAccountTo"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur sub-akun tujuan sekuritas atau uang tunai."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.investment/journalfund/subaccountto/
 ---
 ## JournalFund.SubAccountTo property
 
-Mendapat atau menyetel sub-akun yang menjadi tujuan transfer keamanan atau uang tunai.
+Mendapatkan atau mengatur sub-akun tujuan sekuritas atau uang tunai.
 
 ```csharp
 public SubAccountEnum SubAccountTo { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [SubAccountEnum](../../subaccountenum/)
-* class [JournalFund](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../journalfund/)
-* perakitan [Aspose.Finance](../../../)
+* enum [SubAccountEnum](../../subaccountenum)
+* class [JournalFund](../../journalfund)
+* namespace [Aspose.Finance.Ofx.Investment](../../journalfund)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

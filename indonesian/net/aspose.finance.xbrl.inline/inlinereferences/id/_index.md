@@ -1,23 +1,23 @@
 ---
-title: InlineReferences.Id
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InlineReferences Properti. Mendapat atau mengatur id dariInlineReferences .
+title: "Id"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur id dari InlineReferencesaspose.finance.xbrl.inline/inlinereferences."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.xbrl.inline/inlinereferences/id/
 ---
 ## InlineReferences.Id property
 
-Mendapat atau mengatur id dari[`InlineReferences`](../) .
+Mendapatkan atau mengatur id dari [`InlineReferences`](../../inlinereferences).
 
 ```csharp
 public string Id { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InlineReferences](../)
-* ruang nama [Aspose.Finance.Xbrl.Inline](../../inlinereferences/)
-* perakitan [Aspose.Finance](../../../)
+* class [InlineReferences](../../inlinereferences)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinereferences)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

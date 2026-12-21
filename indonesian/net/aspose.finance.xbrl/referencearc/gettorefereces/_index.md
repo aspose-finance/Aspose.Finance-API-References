@@ -1,28 +1,28 @@
 ---
-title: ReferenceArc.GetToRefereces
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ReferenceArc metode. Mendapat koleksi dari toReference dalamReferenceArc .
+title: "GetToRefereces"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan koleksi ke Referenceaspose.finance.xbrl/reference dalam ReferenceArcaspose.finance.xbrl/referencearc."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.xbrl/referencearc/gettorefereces/
 ---
 ## ReferenceArc.GetToRefereces method
 
-Mendapat koleksi dari to[`Reference`](../../reference/) dalam[`ReferenceArc`](../) .
+Mendapatkan koleksi ke [`Reference`](../../reference) dalam [`ReferenceArc`](../../referencearc).
 
 ```csharp
 public List<Reference> GetToRefereces()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Koleksi ke[`Reference`](../../reference/).
+Koleksi ke [`Reference`](../../reference).
 
-### Lihat juga
+### Lihat Juga
 
-* class [Reference](../../reference/)
-* class [ReferenceArc](../)
-* ruang nama [Aspose.Finance.Xbrl](../../referencearc/)
-* perakitan [Aspose.Finance](../../../)
+* class [Reference](../../reference)
+* class [ReferenceArc](../../referencearc)
+* namespace [Aspose.Finance.Xbrl](../../referencearc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,24 +1,24 @@
 ---
-title: PresentmentBillInfo.Invoice
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentmentBillInfo Properti. Mendapat atau menyetelInvoice .
+title: "Invoice"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur Invoiceaspose.finance.ofx.billerdelivery/presentmentbillinfo/invoice."
 type: docs
 weight: 140
 url: /id/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/invoice/
 ---
 ## PresentmentBillInfo.Invoice property
 
-Mendapat atau menyetel`Invoice` .
+Mendapatkan atau mengatur `Invoice`.
 
 ```csharp
 public Invoice Invoice { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Invoice](../../../aspose.finance.ofx/invoice/)
-* class [PresentmentBillInfo](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [Invoice](../../../aspose.finance.ofx/invoice)
+* class [PresentmentBillInfo](../../presentmentbillinfo)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

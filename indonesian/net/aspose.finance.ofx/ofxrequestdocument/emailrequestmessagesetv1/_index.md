@@ -1,24 +1,24 @@
 ---
-title: OfxRequestDocument.EmailRequestMessageSetV1
-second_title: Aspose.Finance untuk Referensi .NET API
-description: OfxRequestDocument Properti. Mendapat atau menyetelEmailRequestMessageSetV1 .
+title: "EmailRequestMessageSetV1"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur EmailRequestMessageSetV1aspose.finance.ofx/ofxrequestdocument/emailrequestmessagesetv1."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx/ofxrequestdocument/emailrequestmessagesetv1/
 ---
 ## OfxRequestDocument.EmailRequestMessageSetV1 property
 
-Mendapat atau menyetel`EmailRequestMessageSetV1` .
+Mendapatkan atau mengatur `EmailRequestMessageSetV1`.
 
 ```csharp
 public EmailRequestMessageSetV1 EmailRequestMessageSetV1 { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [EmailRequestMessageSetV1](../../emailrequestmessagesetv1/)
-* class [OfxRequestDocument](../)
-* ruang nama [Aspose.Finance.Ofx](../../ofxrequestdocument/)
-* perakitan [Aspose.Finance](../../../)
+* class [EmailRequestMessageSetV1](../../emailrequestmessagesetv1)
+* class [OfxRequestDocument](../../ofxrequestdocument)
+* namespace [Aspose.Finance.Ofx](../../ofxrequestdocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class LoanStatementTransaction
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Loan.LoanStatementTransaction kelas. Kelas ini menjelaskan satu transaksi. Ini mengidentifikasi jenis transaksi dan tanggal diposting. Kelas juga dapat memberikan informasi tambahan untuk membantu pelanggan mengenali transaksi nomor cek nama memo dan gambar.
+title: "LoanStatementTransaction"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas ini menjelaskan satu transaksi. Ini mengidentifikasi jenis transaksi dan tanggal transaksi diposting. Kelas ini juga dapat menyediakan informasi tambahan untuk membantu pelanggan mengenali nomor cek, nama, memo, dan gambar transaksi."
 type: docs
 weight: 3980
 url: /id/net/aspose.finance.ofx.loan/loanstatementtransaction/
 ---
 ## LoanStatementTransaction class
 
-Kelas ini menjelaskan satu transaksi. Ini mengidentifikasi jenis transaksi dan tanggal diposting. Kelas juga dapat memberikan informasi tambahan untuk membantu pelanggan mengenali transaksi: nomor cek, nama, memo, dan gambar.
+Kelas ini menggambarkan satu transaksi. Ini mengidentifikasi jenis transaksi dan tanggal transaksi diposting. Kelas ini juga dapat memberikan informasi tambahan untuk membantu pelanggan mengenali transaksi: nomor cek, nama, memo, dan gambar.
 
 ```csharp
 public class LoanStatementTransaction
@@ -16,36 +16,36 @@ public class LoanStatementTransaction
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [LoanStatementTransaction](loanstatementtransaction/)() | Menginisialisasi instance baru dari`LoanStatementTransaction` kelas. |
+| [LoanStatementTransaction](loanstatementtransaction)() | Menginisialisasi sebuah instance baru dari kelas [`LoanStatementTransaction`](../loanstatementtransaction). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [AccountTo](../../aspose.finance.ofx.loan/loanstatementtransaction/accountto/) { get; set; } | Mendapat atau menyetel ke akun,[`BankAccount`](../../aspose.finance.ofx/bankaccount/) atau[`LoanAccount`](../../aspose.finance.ofx/loanaccount/) . |
-| [CheckNumber](../../aspose.finance.ofx.loan/loanstatementtransaction/checknumber/) { get; set; } | Mendapat atau mengatur nomor cek. |
-| [CorrectFITransactionId](../../aspose.finance.ofx.loan/loanstatementtransaction/correctfitransactionid/) { get; set; } | Mendapat atau menetapkan ID transaksi yang diperbaiki. Jika ada, FITransactionId dari transaksi yang dikirim sebelumnya yang dikoreksi oleh catatan ini. |
-| [CorrectiveAction](../../aspose.finance.ofx.loan/loanstatementtransaction/correctiveaction/) { get; set; } | Mendapat atau menyetel tindakan korektif. |
-| [Currency](../../aspose.finance.ofx.loan/loanstatementtransaction/currency/) { get; set; } | Mendapat atau menyetel[`Currency`](./currency/) . |
-| [ExtendedName](../../aspose.finance.ofx.loan/loanstatementtransaction/extendedname/) { get; set; } | Mendapatkan atau menetapkan nama panjang penerima pembayaran atau deskripsi transaksi. |
-| [FITransactionId](../../aspose.finance.ofx.loan/loanstatementtransaction/fitransactionid/) { get; set; } | Mendapat atau menetapkan ID transaksi yang dikeluarkan oleh lembaga keuangan. |
-| [ImageDatas](../../aspose.finance.ofx.loan/loanstatementtransaction/imagedatas/) { get; set; } | Mendapat atau menyetel koleksi dari[`ImageData`](../../aspose.finance.ofx/imagedata/) . |
-| [LoanTransactionAmount](../../aspose.finance.ofx.loan/loanstatementtransaction/loantransactionamount/) { get; set; } | Mendapat atau menyetel[`LoanTransactionAmount`](./loantransactionamount/) . |
-| [LoanTransactionType](../../aspose.finance.ofx.loan/loanstatementtransaction/loantransactiontype/) { get; set; } | Mendapat atau mengatur jenis transaksi pinjaman. |
-| [Memo](../../aspose.finance.ofx.loan/loanstatementtransaction/memo/) { get; set; } | Mendapat atau menyetel informasi tambahan. |
-| [Name](../../aspose.finance.ofx.loan/loanstatementtransaction/name/) { get; set; } | Mendapat atau menetapkan nama penerima pembayaran atau deskripsi transaksi. |
-| [OriginCurrency](../../aspose.finance.ofx.loan/loanstatementtransaction/origincurrency/) { get; set; } | Mendapat atau menetapkan Asal[`Currency`](./currency/) . |
-| [PostedDate](../../aspose.finance.ofx.loan/loanstatementtransaction/posteddate/) { get; set; } | Mendapat atau menetapkan tanggal transaksi diposting ke akun. |
-| [ReferenceNumber](../../aspose.finance.ofx.loan/loanstatementtransaction/referencenumber/) { get; set; } | Mendapat atau menetapkan nomor referensi yang mengidentifikasi transaksi secara unik. |
-| [ServerTransactionId](../../aspose.finance.ofx.loan/loanstatementtransaction/servertransactionid/) { get; set; } | Mendapat atau menyetel ID transaksi yang ditetapkan server. |
-| [TransactionAmount](../../aspose.finance.ofx.loan/loanstatementtransaction/transactionamount/) { get; set; } | Mendapat atau mengatur jumlah transaksi. |
-| [UserDate](../../aspose.finance.ofx.loan/loanstatementtransaction/userdate/) { get; set; } | Mendapat atau menetapkan tanggal transaksi yang dimulai pengguna, jika diketahui. |
+| [AccountTo](../../aspose.finance.ofx.loan/loanstatementtransaction/accountto) { get; set; } | Mendapatkan atau mengatur akun tujuan, [`BankAccount`](../../aspose.finance.ofx/bankaccount) atau [`LoanAccount`](../../aspose.finance.ofx/loanaccount). |
+| [CheckNumber](../../aspose.finance.ofx.loan/loanstatementtransaction/checknumber) { get; set; } | Mendapatkan atau mengatur nomor cek. |
+| [CorrectFITransactionId](../../aspose.finance.ofx.loan/loanstatementtransaction/correctfitransactionid) { get; set; } | Mendapatkan atau mengatur ID transaksi yang dikoreksi. Jika ada, FITransactionId dari transaksi yang sebelumnya dikirim dan dikoreksi oleh catatan ini. |
+| [CorrectiveAction](../../aspose.finance.ofx.loan/loanstatementtransaction/correctiveaction) { get; set; } | Mendapatkan atau mengatur tindakan korektif. |
+| [Currency](../../aspose.finance.ofx.loan/loanstatementtransaction/currency) { get; set; } | Mendapatkan atau mengatur [`Currency`](./currency). |
+| [ExtendedName](../../aspose.finance.ofx.loan/loanstatementtransaction/extendedname) { get; set; } | Mendapatkan atau mengatur nama lengkap penerima atau deskripsi transaksi. |
+| [FITransactionId](../../aspose.finance.ofx.loan/loanstatementtransaction/fitransactionid) { get; set; } | Mendapatkan atau mengatur ID transaksi yang dikeluarkan oleh lembaga keuangan. |
+| [ImageDatas](../../aspose.finance.ofx.loan/loanstatementtransaction/imagedatas) { get; set; } | Mendapatkan atau mengatur koleksi [`ImageData`](../../aspose.finance.ofx/imagedata). |
+| [LoanTransactionAmount](../../aspose.finance.ofx.loan/loanstatementtransaction/loantransactionamount) { get; set; } | Mendapatkan atau mengatur [`LoanTransactionAmount`](./loantransactionamount). |
+| [LoanTransactionType](../../aspose.finance.ofx.loan/loanstatementtransaction/loantransactiontype) { get; set; } | Mendapatkan atau mengatur tipe transaksi pinjaman. |
+| [Memo](../../aspose.finance.ofx.loan/loanstatementtransaction/memo) { get; set; } | Mendapatkan atau mengatur informasi tambahan. |
+| [Name](../../aspose.finance.ofx.loan/loanstatementtransaction/name) { get; set; } | Mendapatkan atau mengatur nama penerima atau deskripsi transaksi. |
+| [OriginCurrency](../../aspose.finance.ofx.loan/loanstatementtransaction/origincurrency) { get; set; } | Mendapatkan atau mengatur Asal [`Currency`](./currency). |
+| [PostedDate](../../aspose.finance.ofx.loan/loanstatementtransaction/posteddate) { get; set; } | Mendapatkan atau mengatur tanggal transaksi diposting ke akun. |
+| [ReferenceNumber](../../aspose.finance.ofx.loan/loanstatementtransaction/referencenumber) { get; set; } | Mendapatkan atau mengatur nomor referensi yang secara unik mengidentifikasi transaksi. |
+| [ServerTransactionId](../../aspose.finance.ofx.loan/loanstatementtransaction/servertransactionid) { get; set; } | Mendapatkan atau mengatur ID transaksi yang diberikan oleh server. |
+| [TransactionAmount](../../aspose.finance.ofx.loan/loanstatementtransaction/transactionamount) { get; set; } | Mendapatkan atau mengatur jumlah transaksi. |
+| [UserDate](../../aspose.finance.ofx.loan/loanstatementtransaction/userdate) { get; set; } | Mendapatkan atau mengatur tanggal transaksi yang dimulai pengguna, jika diketahui. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

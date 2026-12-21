@@ -1,24 +1,24 @@
 ---
-title: PresentmentDetail.BillDetailTables
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentmentDetail Properti. Mendapat atau menyetel koleksi dariBillDetailTable .
+title: "BillDetailTables"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi BillDetailTableaspose.finance.ofx.billerdelivery/billdetailtable."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.billerdelivery/presentmentdetail/billdetailtables/
 ---
 ## PresentmentDetail.BillDetailTables property
 
-Mendapat atau menyetel koleksi dari[`BillDetailTable`](../../billdetailtable/) .
+Mendapatkan atau mengatur koleksi [`BillDetailTable`](../../billdetailtable).
 
 ```csharp
 public List<BillDetailTable> BillDetailTables { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [BillDetailTable](../../billdetailtable/)
-* class [PresentmentDetail](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdetail/)
-* perakitan [Aspose.Finance](../../../)
+* class [BillDetailTable](../../billdetailtable)
+* class [PresentmentDetail](../../presentmentdetail)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdetail)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

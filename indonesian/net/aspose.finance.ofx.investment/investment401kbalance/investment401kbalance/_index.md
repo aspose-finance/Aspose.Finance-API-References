@@ -1,23 +1,23 @@
 ---
-title: Investment401kBalance.Investment401kBalance
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Investment401kBalance konstruktor. Menginisialisasi instance baru dariInvestment401kBalance kelas.
+title: "Investment401kBalance"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas Investment401kBalanceaspose.finance.ofx.investment/investment401kbalance."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.investment/investment401kbalance/investment401kbalance/
 ---
 ## Investment401kBalance constructor
 
-Menginisialisasi instance baru dari[`Investment401kBalance`](../) kelas.
+Menginisialisasi instance baru dari kelas [`Investment401kBalance`](../../investment401kbalance).
 
 ```csharp
 public Investment401kBalance()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Investment401kBalance](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../investment401kbalance/)
-* perakitan [Aspose.Finance](../../../)
+* class [Investment401kBalance](../../investment401kbalance)
+* namespace [Aspose.Finance.Ofx.Investment](../../investment401kbalance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: AdditionalStateTaxWithheldAggregate.AdditionalStateTaxWithheldAggregate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: AdditionalStateTaxWithheldAggregate konstruktor. Menginisialisasi instance baru dariAdditionalStateTaxWithheldAggregate kelas.
+title: "AdditionalStateTaxWithheldAggregate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas AdditionalStateTaxWithheldAggregateaspose.finance.ofx.tax1099/additionalstatetaxwithheldaggregate."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.tax1099/additionalstatetaxwithheldaggregate/additionalstatetaxwithheldaggregate/
 ---
 ## AdditionalStateTaxWithheldAggregate constructor
 
-Menginisialisasi instance baru dari[`AdditionalStateTaxWithheldAggregate`](../) kelas.
+Menginisialisasi instance baru dari kelas [`AdditionalStateTaxWithheldAggregate`](../../additionalstatetaxwithheldaggregate).
 
 ```csharp
 public AdditionalStateTaxWithheldAggregate()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AdditionalStateTaxWithheldAggregate](../)
-* ruang nama [Aspose.Finance.Ofx.Tax1099](../../additionalstatetaxwithheldaggregate/)
-* perakitan [Aspose.Finance](../../../)
+* class [AdditionalStateTaxWithheldAggregate](../../additionalstatetaxwithheldaggregate)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../additionalstatetaxwithheldaggregate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

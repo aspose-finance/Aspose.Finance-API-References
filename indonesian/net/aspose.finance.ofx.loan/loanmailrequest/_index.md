@@ -1,7 +1,7 @@
 ---
-title: Class LoanMailRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Loan.LoanMailRequest kelas. Kelas permintaan email pinjaman.
+title: "LoanMailRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas permintaan email pinjaman."
 type: docs
 weight: 3860
 url: /id/net/aspose.finance.ofx.loan/loanmailrequest/
@@ -16,20 +16,20 @@ public class LoanMailRequest
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [LoanMailRequest](loanmailrequest/)() | Menginisialisasi instance baru dari`LoanMailRequest` kelas. |
+| [LoanMailRequest](loanmailrequest)() | Menginisialisasi instance baru dari kelas [`LoanMailRequest`](../loanmailrequest). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [LoanAccountFrom](../../aspose.finance.ofx.loan/loanmailrequest/loanaccountfrom/) { get; set; } | Mendapat atau mengatur dari[`LoanAccount`](../../aspose.finance.ofx/loanaccount/) . |
-| [Mail](../../aspose.finance.ofx.loan/loanmailrequest/mail/) { get; set; } | Mendapat atau menyetel[`Mail`](./mail/) . |
+| [LoanAccountFrom](../../aspose.finance.ofx.loan/loanmailrequest/loanaccountfrom) { get; set; } | Mendapatkan atau mengatur nilai dari [`LoanAccount`](../../aspose.finance.ofx/loanaccount). |
+| [Mail](../../aspose.finance.ofx.loan/loanmailrequest/mail) { get; set; } | Mendapatkan atau mengatur [`Mail`](./mail). |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

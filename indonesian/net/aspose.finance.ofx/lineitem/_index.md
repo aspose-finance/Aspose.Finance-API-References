@@ -1,7 +1,7 @@
 ---
-title: Class LineItem
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.LineItem kelas. Kelas item baris.
+title: "LineItem"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas item baris."
 type: docs
 weight: 3740
 url: /id/net/aspose.finance.ofx/lineitem/
@@ -16,20 +16,20 @@ public class LineItem
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [LineItem](lineitem/)() | Menginisialisasi instance baru dari`LineItem` kelas. |
+| [LineItem](lineitem)() | Menginisialisasi instance baru dari kelas [`LineItem`](../lineitem). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [LineItemAmount](../../aspose.finance.ofx/lineitem/lineitemamount/) { get; set; } | Mendapat atau menetapkan jumlah item baris. |
-| [LineItemDescription](../../aspose.finance.ofx/lineitem/lineitemdescription/) { get; set; } | Mendapat atau menyetel deskripsi item baris. |
+| [LineItemAmount](../../aspose.finance.ofx/lineitem/lineitemamount) { get; set; } | Mendapatkan atau mengatur jumlah item baris. |
+| [LineItemDescription](../../aspose.finance.ofx/lineitem/lineitemdescription) { get; set; } | Mendapatkan atau mengatur deskripsi item baris. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

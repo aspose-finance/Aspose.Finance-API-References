@@ -1,23 +1,23 @@
 ---
-title: SignonInfo.Spaces
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SignonInfo Properti. Mendapat atau mengatur apakah spasi diperbolehkan di atas karakter tersebut.
+title: "Spasi"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur apakah spasi diizinkan selain karakter tersebut."
 type: docs
 weight: 160
 url: /id/net/aspose.finance.ofx.profile/signoninfo/spaces/
 ---
 ## SignonInfo.Spaces property
 
-Mendapat atau mengatur apakah spasi diperbolehkan di atas karakter tersebut.
+Mendapatkan atau mengatur apakah spasi diizinkan selain karakter tersebut.
 
 ```csharp
 public bool Spaces { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [SignonInfo](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../signoninfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [SignonInfo](../../signoninfo)
+* namespace [Aspose.Finance.Ofx.Profile](../../signoninfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

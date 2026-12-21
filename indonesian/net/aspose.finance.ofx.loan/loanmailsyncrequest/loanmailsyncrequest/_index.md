@@ -1,23 +1,23 @@
 ---
-title: LoanMailSyncRequest.LoanMailSyncRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LoanMailSyncRequest konstruktor. Menginisialisasi instance baru dariLoanMailSyncRequest kelas.
+title: "LoanMailSyncRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari LoanMailSyncRequestaspose.finance.ofx.loan/loanmailsyncrequest class."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.loan/loanmailsyncrequest/loanmailsyncrequest/
 ---
 ## LoanMailSyncRequest constructor
 
-Menginisialisasi instance baru dari[`LoanMailSyncRequest`](../) kelas.
+Menginisialisasi instance baru dari [`LoanMailSyncRequest`](../../loanmailsyncrequest) class.
 
 ```csharp
 public LoanMailSyncRequest()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LoanMailSyncRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Loan](../../loanmailsyncrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [LoanMailSyncRequest](../../loanmailsyncrequest)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanmailsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

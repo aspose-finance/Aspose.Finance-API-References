@@ -1,23 +1,23 @@
 ---
-title: CreditCardStatementTransactionRequest.CreditCardStatementTransactionRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: CreditCardStatementTransactionRequest konstruktor. Menginisialisasi instance baru dariCreditCardStatementTransactionRequest kelas.
+title: "CreditCardStatementTransactionRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari CreditCardStatementTransactionRequestaspose.finance.ofx.creditcard/creditcardstatementtransactionrequest class."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.creditcard/creditcardstatementtransactionrequest/creditcardstatementtransactionrequest/
 ---
 ## CreditCardStatementTransactionRequest constructor
 
-Menginisialisasi instance baru dari[`CreditCardStatementTransactionRequest`](../) kelas.
+Menginisialisasi instance baru dari [`CreditCardStatementTransactionRequest`](../../creditcardstatementtransactionrequest) class.
 
 ```csharp
 public CreditCardStatementTransactionRequest()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [CreditCardStatementTransactionRequest](../)
-* ruang nama [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementtransactionrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [CreditCardStatementTransactionRequest](../../creditcardstatementtransactionrequest)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementtransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

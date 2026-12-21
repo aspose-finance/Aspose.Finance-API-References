@@ -1,23 +1,23 @@
 ---
-title: Investment401k.BrokerContactInformation
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Investment401k Properti. Mendapatkan atau menetapkan nama penghubung di broker ditambah informasi kontak yang tersedia seperti nomor telepon.
+title: "BrokerContactInformation"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nama orang kontak di broker ditambah informasi kontak yang tersedia seperti nomor telepon."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.investment/investment401k/brokercontactinformation/
 ---
 ## Investment401k.BrokerContactInformation property
 
-Mendapatkan atau menetapkan nama penghubung di broker, ditambah informasi kontak yang tersedia, seperti nomor telepon.
+Mendapatkan atau mengatur nama orang kontak di broker, serta informasi kontak yang tersedia, seperti nomor telepon.
 
 ```csharp
 public string BrokerContactInformation { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Investment401k](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../investment401k/)
-* perakitan [Aspose.Finance](../../../)
+* class [Investment401k](../../investment401k)
+* namespace [Aspose.Finance.Ofx.Investment](../../investment401k)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

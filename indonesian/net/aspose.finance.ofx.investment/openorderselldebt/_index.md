@@ -1,14 +1,14 @@
 ---
-title: Class OpenOrderSellDebt
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Investment.OpenOrderSellDebt kelas. Open order sell debt class.
+title: "OpenOrderSellDebt"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas order jual utang terbuka."
 type: docs
 weight: 3280
 url: /id/net/aspose.finance.ofx.investment/openorderselldebt/
 ---
 ## OpenOrderSellDebt class
 
-Open order sell debt class.
+Kelas order jual utang terbuka.
 
 ```csharp
 public class OpenOrderSellDebt : AbstractOpenOrder
@@ -16,20 +16,20 @@ public class OpenOrderSellDebt : AbstractOpenOrder
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [OpenOrderSellDebt](openorderselldebt/)() | Menginisialisasi instance baru dari`OpenOrderSellDebt` kelas. |
+| [OpenOrderSellDebt](openorderselldebt)() | Menginisialisasi instance baru dari kelas [`OpenOrderSellDebt`](../openorderselldebt). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder/) { get; set; } | Mendapat atau menyetel[`GeneralOpenOrder`](../generalopenorder/) . |
+| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder) { get; set; } | Mendapatkan atau mengatur [`GeneralOpenOrder`](../generalopenorder). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractOpenOrder](../abstractopenorder/)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractOpenOrder](../abstractopenorder)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

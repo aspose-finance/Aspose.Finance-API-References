@@ -1,24 +1,24 @@
 ---
-title: InlineFraction.SchemaConcept
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InlineFraction Properti. Mendapat konsep dariInlineFraction .
+title: "SchemaConcept"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan konsep dari InlineFractionaspose.finance.xbrl.inline/inlinefraction."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.xbrl.inline/inlinefraction/schemaconcept/
 ---
 ## InlineFraction.SchemaConcept property
 
-Mendapat konsep dari[`InlineFraction`](../) .
+Mendapatkan konsep dari [`InlineFraction`](../../inlinefraction).
 
 ```csharp
 public Concept SchemaConcept { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Concept](../../../aspose.finance.xbrl/concept/)
-* class [InlineFraction](../)
-* ruang nama [Aspose.Finance.Xbrl.Inline](../../inlinefraction/)
-* perakitan [Aspose.Finance](../../../)
+* class [Concept](../../../aspose.finance.xbrl/concept)
+* class [InlineFraction](../../inlinefraction)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinefraction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

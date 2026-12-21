@@ -1,23 +1,23 @@
 ---
-title: Closing.Closing
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Closing konstruktor. Menginisialisasi instance baru dariClosing kelas.
+title: "Closing"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas Closingaspose.finance.ofx.bank/closing."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.bank/closing/closing/
 ---
 ## Closing constructor
 
-Menginisialisasi instance baru dari[`Closing`](../) kelas.
+Menginisialisasi instance baru dari kelas [`Closing`](../../closing).
 
 ```csharp
 public Closing()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Closing](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../closing/)
-* perakitan [Aspose.Finance](../../../)
+* class [Closing](../../closing)
+* namespace [Aspose.Finance.Ofx.Bank](../../closing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,28 +1,28 @@
 ---
-title: Loc.Loc
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Loc konstruktor. Menginisialisasi instance baru dariLoc kelas.
+title: "Loc"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas Locaspose.finance.xbrl/loc."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.xbrl/loc/loc/
 ---
 ## Loc constructor
 
-Menginisialisasi instance baru dari[`Loc`](../) kelas.
+Menginisialisasi instance baru dari kelas [`Loc`](../../loc).
 
 ```csharp
 public Loc(string href, string label)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | href | String | URI href. |
 | label | String | Label. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [Loc](../)
-* ruang nama [Aspose.Finance.Xbrl](../../loc/)
-* perakitan [Aspose.Finance](../../../)
+* class [Loc](../../loc)
+* namespace [Aspose.Finance.Xbrl](../../loc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

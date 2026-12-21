@@ -1,23 +1,23 @@
 ---
-title: CheckMailResponse.CheckNumber
-second_title: Aspose.Finance untuk Referensi .NET API
-description: CheckMailResponse Properti. Mendapat atau mengatur nomor cek.
+title: "CheckNumber"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nomor cek."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.bank/checkmailresponse/checknumber/
 ---
 ## CheckMailResponse.CheckNumber property
 
-Mendapat atau mengatur nomor cek.
+Mendapatkan atau mengatur nomor cek.
 
 ```csharp
 public string CheckNumber { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [CheckMailResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../checkmailresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [CheckMailResponse](../../checkmailresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../checkmailresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

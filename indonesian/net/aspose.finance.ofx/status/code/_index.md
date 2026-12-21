@@ -1,23 +1,23 @@
 ---
-title: Status.Code
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Status Properti. Mendapat atau menyetel kode kesalahan.
+title: "Code"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur kode kesalahan."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx/status/code/
 ---
 ## Status.Code property
 
-Mendapat atau menyetel kode kesalahan.
+Mendapatkan atau mengatur kode kesalahan.
 
 ```csharp
 public string Code { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Status](../)
-* ruang nama [Aspose.Finance.Ofx](../../status/)
-* perakitan [Aspose.Finance](../../../)
+* class [Status](../../status)
+* namespace [Aspose.Finance.Ofx](../../status)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

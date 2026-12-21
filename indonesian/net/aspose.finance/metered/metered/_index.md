@@ -1,7 +1,7 @@
 ---
-title: Metered.Metered
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Metered konstruktor. Menginisialisasi instance baru dari kelas ini.
+title: "Berukuran"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas ini."
 type: docs
 weight: 10
 url: /id/net/aspose.finance/metered/metered/
@@ -14,10 +14,10 @@ Menginisialisasi instance baru dari kelas ini.
 public Metered()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Metered](../)
-* ruang nama [Aspose.Finance](../../metered/)
-* perakitan [Aspose.Finance](../../../)
+* class [Metered](../../metered)
+* namespace [Aspose.Finance](../../metered)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

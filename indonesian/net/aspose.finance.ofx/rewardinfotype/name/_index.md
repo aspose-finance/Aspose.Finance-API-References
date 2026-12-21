@@ -1,23 +1,23 @@
 ---
-title: RewardInfoType.Name
-second_title: Aspose.Finance untuk Referensi .NET API
-description: RewardInfoType Properti. Mendapat atau menetapkan nama program hadiah.
+title: "Nama"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nama program hadiah."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx/rewardinfotype/name/
 ---
 ## RewardInfoType.Name property
 
-Mendapat atau menetapkan nama program hadiah.
+Mendapatkan atau mengatur nama program hadiah.
 
 ```csharp
 public string Name { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [RewardInfoType](../)
-* ruang nama [Aspose.Finance.Ofx](../../rewardinfotype/)
-* perakitan [Aspose.Finance](../../../)
+* class [RewardInfoType](../../rewardinfotype)
+* namespace [Aspose.Finance.Ofx](../../rewardinfotype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

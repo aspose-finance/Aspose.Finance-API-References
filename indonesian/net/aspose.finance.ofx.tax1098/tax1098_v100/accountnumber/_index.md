@@ -1,23 +1,23 @@
 ---
-title: Tax1098_V100.AccountNumber
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Tax1098_V100 Properti. Mendapat atau menetapkan nomor akun.
+title: "AccountNumber"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nomor akun."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.tax1098/tax1098_v100/accountnumber/
 ---
 ## Tax1098_V100.AccountNumber property
 
-Mendapat atau menetapkan nomor akun.
+Mendapatkan atau mengatur nomor akun.
 
 ```csharp
 public string AccountNumber { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Tax1098_V100](../)
-* ruang nama [Aspose.Finance.Ofx.Tax1098](../../tax1098_v100/)
-* perakitan [Aspose.Finance](../../../)
+* class [Tax1098_V100](../../tax1098_v100)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../tax1098_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

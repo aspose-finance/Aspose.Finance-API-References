@@ -1,23 +1,23 @@
 ---
-title: CreditCardAccountInfo.CreditCardAccountInfo
-second_title: Aspose.Finance untuk Referensi .NET API
-description: CreditCardAccountInfo konstruktor. Menginisialisasi instance baru dariCreditCardAccountInfo kelas.
+title: "CreditCardAccountInfo"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas CreditCardAccountInfoaspose.finance.ofx/creditcardaccountinfo."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx/creditcardaccountinfo/creditcardaccountinfo/
 ---
 ## CreditCardAccountInfo constructor
 
-Menginisialisasi instance baru dari[`CreditCardAccountInfo`](../) kelas.
+Menginisialisasi instance baru dari kelas [`CreditCardAccountInfo`](../../creditcardaccountinfo).
 
 ```csharp
 public CreditCardAccountInfo()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [CreditCardAccountInfo](../)
-* ruang nama [Aspose.Finance.Ofx](../../creditcardaccountinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [CreditCardAccountInfo](../../creditcardaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../creditcardaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

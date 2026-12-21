@@ -1,14 +1,14 @@
 ---
-title: Class Tax1099ResponseMessageSetV1
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Tax1099ResponseMessageSetV1 kelas. Pajak 1099 pesan respons menetapkan kelas versi 1.
+title: "Tax1099ResponseMessageSetV1"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas set pesan respons Tax 1099 versi 1."
 type: docs
 weight: 6130
 url: /id/net/aspose.finance.ofx/tax1099responsemessagesetv1/
 ---
 ## Tax1099ResponseMessageSetV1 class
 
-Pajak 1099 pesan respons menetapkan kelas versi 1.
+Kelas set pesan respons Tax 1099 versi 1.
 
 ```csharp
 public class Tax1099ResponseMessageSetV1 : AbstractResponseMessageSet
@@ -16,20 +16,20 @@ public class Tax1099ResponseMessageSetV1 : AbstractResponseMessageSet
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Tax1099ResponseMessageSetV1](tax1099responsemessagesetv1/)() | Menginisialisasi instance baru dari`Tax1099ResponseMessageSetV1` kelas. |
+| [Tax1099ResponseMessageSetV1](tax1099responsemessagesetv1)() | Menginisialisasi sebuah instance baru dari kelas [`Tax1099ResponseMessageSetV1`](../tax1099responsemessagesetv1) class. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Tax1099TransactionResponses](../../aspose.finance.ofx/tax1099responsemessagesetv1/tax1099transactionresponses/) { get; set; } | Mendapat atau menyetel koleksi dari[`Tax1099TransactionResponse`](../../aspose.finance.ofx.tax1099/tax1099transactionresponse/) . |
+| [Tax1099TransactionResponses](../../aspose.finance.ofx/tax1099responsemessagesetv1/tax1099transactionresponses) { get; set; } | Mendapatkan atau mengatur koleksi dari [`Tax1099TransactionResponse`](../../aspose.finance.ofx.tax1099/tax1099transactionresponse). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractResponseMessageSet](../abstractresponsemessageset/)
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractResponseMessageSet](../abstractresponsemessageset)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

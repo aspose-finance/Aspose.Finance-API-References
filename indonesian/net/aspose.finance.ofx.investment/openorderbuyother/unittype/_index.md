@@ -1,24 +1,24 @@
 ---
-title: OpenOrderBuyOther.UnitType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: OpenOrderBuyOther Properti. Mendapat atau menetapkan apa yang diwakili oleh unit.
+title: "UnitType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur apa yang diwakili oleh unit."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.investment/openorderbuyother/unittype/
 ---
 ## OpenOrderBuyOther.UnitType property
 
-Mendapat atau menetapkan apa yang diwakili oleh unit.
+Mendapatkan atau mengatur apa yang diwakili oleh unit.
 
 ```csharp
 public UnitTypeEnum UnitType { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [UnitTypeEnum](../../unittypeenum/)
-* class [OpenOrderBuyOther](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../openorderbuyother/)
-* perakitan [Aspose.Finance](../../../)
+* enum [UnitTypeEnum](../../unittypeenum)
+* class [OpenOrderBuyOther](../../openorderbuyother)
+* namespace [Aspose.Finance.Ofx.Investment](../../openorderbuyother)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

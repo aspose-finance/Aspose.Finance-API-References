@@ -1,24 +1,24 @@
 ---
-title: StatementEndTransactionRequest.StatementEndRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: StatementEndTransactionRequest Properti. Mendapat atau menyetelStatementEndRequest .
+title: "StatementEndRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nilai StatementEndRequestaspose.finance.ofx.bank/statementendtransactionrequest/statementendrequest."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.bank/statementendtransactionrequest/statementendrequest/
 ---
 ## StatementEndTransactionRequest.StatementEndRequest property
 
-Mendapat atau menyetel`StatementEndRequest` .
+Mendapatkan atau mengatur `StatementEndRequest`.
 
 ```csharp
 public StatementEndRequest StatementEndRequest { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [StatementEndRequest](../../statementendrequest/)
-* class [StatementEndTransactionRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../statementendtransactionrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [StatementEndRequest](../../statementendrequest)
+* class [StatementEndTransactionRequest](../../statementendtransactionrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../statementendtransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

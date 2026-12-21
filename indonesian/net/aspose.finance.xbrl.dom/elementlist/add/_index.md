@@ -1,7 +1,7 @@
 ---
-title: ElementList.Add
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ElementList metode. Menambahkan elemen ke akhir daftar.
+title: "Tambah"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menambahkan elemen ke akhir daftar."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.xbrl.dom/elementlist/add/
@@ -14,15 +14,15 @@ Menambahkan elemen ke akhir daftar.
 public void Add(Element node)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | node | Element |  |
 
-### Lihat juga
+### Lihat Juga
 
-* class [Element](../../element/)
-* class [ElementList](../)
-* ruang nama [Aspose.Finance.Xbrl.Dom](../../elementlist/)
-* perakitan [Aspose.Finance](../../../)
+* class [Element](../../element)
+* class [ElementList](../../elementlist)
+* namespace [Aspose.Finance.Xbrl.Dom](../../elementlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: LoanAccountInfo.TransferSource
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LoanAccountInfo Properti. Jika rekening diaktifkan sebagai sumber transfer antar bank atau antar bank ya jika tidak tidak.
+title: "TransferSource"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Jika akun diaktifkan sebagai sumber untuk transfer intrabank atau interbank, ya, jika tidak, tidak."
 type: docs
 weight: 190
 url: /id/net/aspose.finance.ofx/loanaccountinfo/transfersource/
 ---
 ## LoanAccountInfo.TransferSource property
 
-Jika rekening diaktifkan sebagai sumber transfer antar bank atau antar bank, ya, jika tidak, tidak.
+Jika akun diaktifkan sebagai sumber untuk transfer intrabank atau interbank, ya, jika tidak, tidak.
 
 ```csharp
 public bool TransferSource { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LoanAccountInfo](../)
-* ruang nama [Aspose.Finance.Ofx](../../loanaccountinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [LoanAccountInfo](../../loanaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../loanaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

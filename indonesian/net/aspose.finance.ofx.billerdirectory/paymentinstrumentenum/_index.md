@@ -1,14 +1,14 @@
 ---
-title: Enum PaymentInstrumentEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.BillerDirectory.PaymentInstrumentEnum enum. Jenis instrumen pembayaran enum.
+title: "PaymentInstrumentEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum tipe instrumen pembayaran."
 type: docs
 weight: 1910
 url: /id/net/aspose.finance.ofx.billerdirectory/paymentinstrumentenum/
 ---
 ## PaymentInstrumentEnum enumeration
 
-Jenis instrumen pembayaran enum.
+Enum tipe instrumen pembayaran.
 
 ```csharp
 public enum PaymentInstrumentEnum
@@ -16,16 +16,16 @@ public enum PaymentInstrumentEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| CONCENTRATOR | `0` | Organisasi yang memiliki perjanjian bisnis dengan biller untuk mengirimkan biller funds dan remittance advice. |
-| CHECKINGACCOUNT | `1` | Draf pada rekening giro (AS) |
-| CREDITCARD | `2` | Pembayaran dengan Auth/Settle menggunakan jaringan Kartu Kredit |
-| ECOIN | `3` | Protokol pembayaran dengan uang tunai elektronik |
+| CONCENTRATOR | `0` | Organisasi yang memiliki perjanjian bisnis dengan penagih untuk mengirim dana dan saran remitan kepada penagih. |
+| CHECKINGACCOUNT | `1` | Draf pada akun simpanan permintaan (AS). |
+| CREDITCARD | `2` | Pembayaran melalui Auth/Settle menggunakan jaringan Kartu Kredit. |
+| ECOIN | `3` | Protokol untuk pembayaran dengan uang elektronik. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.BillerDirectory](../../aspose.finance.ofx.billerdirectory/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../aspose.finance.ofx.billerdirectory)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

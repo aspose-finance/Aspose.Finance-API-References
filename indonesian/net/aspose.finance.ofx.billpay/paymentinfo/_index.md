@@ -1,14 +1,14 @@
 ---
-title: Class PaymentInfo
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.BillPay.PaymentInfo kelas. Kelas Informasi Pembayaran digunakan untuk menentukan detail informasi pembayaran. Ini digunakan untuk pembayaran tunggal dan pembayaran berulang.
+title: "PaymentInfo"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas Payment Information digunakan untuk menentukan informasi pembayaran yang terperinci. Ini digunakan untuk pembayaran tunggal maupun pembayaran berulang."
 type: docs
 weight: 1070
 url: /id/net/aspose.finance.ofx.billpay/paymentinfo/
 ---
 ## PaymentInfo class
 
-Kelas Informasi Pembayaran digunakan untuk menentukan detail informasi pembayaran. Ini digunakan untuk pembayaran tunggal dan pembayaran berulang.
+Kelas Payment Information digunakan untuk menentukan informasi pembayaran yang terperinci. Ini digunakan untuk pembayaran tunggal maupun pembayaran berulang.
 
 ```csharp
 public class PaymentInfo
@@ -16,30 +16,30 @@ public class PaymentInfo
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [PaymentInfo](paymentinfo/)() | Menginisialisasi instance baru dari`PaymentInfo` kelas. |
+| [PaymentInfo](paymentinfo)() | Menginisialisasi instance baru dari kelas [`PaymentInfo`](../paymentinfo). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BankAccountFrom](../../aspose.finance.ofx.billpay/paymentinfo/bankaccountfrom/) { get; set; } | Mendapat atau mengatur dari[`BankAccount`](../../aspose.finance.ofx/bankaccount/) . |
-| [BankAccountTo](../../aspose.finance.ofx.billpay/paymentinfo/bankaccountto/) { get; set; } | Mendapat atau menyetel ke dari[`BankAccount`](../../aspose.finance.ofx/bankaccount/) . |
-| [BillPubInfo](../../aspose.finance.ofx.billpay/paymentinfo/billpubinfo/) { get; set; } | Mendapat atau menyetel[`BillPubInfo`](./billpubinfo/) . |
-| [BillReferenceInformation](../../aspose.finance.ofx.billpay/paymentinfo/billreferenceinformation/) { get; set; } | Mendapat atau menyetel informasi referensi yang diberikan oleh penagih saat membayar tagihan, jika tersedia. |
-| [DueDate](../../aspose.finance.ofx.billpay/paymentinfo/duedate/) { get; set; } | Mendapat atau menetapkan tanggal jatuh tempo pembayaran atau tanggal dimana pembayaran harus diterima oleh penerima pembayaran. |
-| [ExtendedPayments](../../aspose.finance.ofx.billpay/paymentinfo/extendedpayments/) { get; set; } | Mendapat atau menyetel koleksi dari[`ExtendedPayment`](../extendedpayment/) . |
-| [Memo](../../aspose.finance.ofx.billpay/paymentinfo/memo/) { get; set; } | Mendapat atau menyetel memo dari pengguna ke penerima pembayaran. |
-| [Payee](../../aspose.finance.ofx.billpay/paymentinfo/payee/) { get; set; } | Mendapat atau menyetel selesai[`Payee`](./payee/) informasi tagihan. |
-| [PayeeAccount](../../aspose.finance.ofx.billpay/paymentinfo/payeeaccount/) { get; set; } | Mendapat atau menetapkan nomor akun pengguna dengan penerima pembayaran. |
-| [PayeeId](../../aspose.finance.ofx.billpay/paymentinfo/payeeid/) { get; set; } | Mendapat atau menyetel pengidentifikasi penerima pembayaran server (diperlukan jika ditetapkan). |
-| [PayeeListId](../../aspose.finance.ofx.billpay/paymentinfo/payeelistid/) { get; set; } | Mendapat atau menetapkan ID daftar penerima pembayaran (diperlukan jika ditetapkan), |
-| [TransferAmount](../../aspose.finance.ofx.billpay/paymentinfo/transferamount/) { get; set; } | Mendapat atau menetapkan jumlah pembayaran. |
+| [BankAccountFrom](../../aspose.finance.ofx.billpay/paymentinfo/bankaccountfrom) { get; set; } | Mendapatkan atau mengatur nilai from dari [`BankAccount`](../../aspose.finance.ofx/bankaccount). |
+| [BankAccountTo](../../aspose.finance.ofx.billpay/paymentinfo/bankaccountto) { get; set; } | Mendapatkan atau mengatur nilai to dari [`BankAccount`](../../aspose.finance.ofx/bankaccount). |
+| [BillPubInfo](../../aspose.finance.ofx.billpay/paymentinfo/billpubinfo) { get; set; } | Mendapatkan atau mengatur [`BillPubInfo`](./billpubinfo). |
+| [BillReferenceInformation](../../aspose.finance.ofx.billpay/paymentinfo/billreferenceinformation) { get; set; } | Mendapatkan atau mengatur informasi referensi yang disediakan oleh penagih saat membayar tagihan, jika tersedia. |
+| [DueDate](../../aspose.finance.ofx.billpay/paymentinfo/duedate) { get; set; } | Mendapatkan atau mengatur tanggal jatuh tempo pembayaran atau tanggal di mana pembayaran harus diterima oleh penerima. |
+| [ExtendedPayments](../../aspose.finance.ofx.billpay/paymentinfo/extendedpayments) { get; set; } | Mendapatkan atau mengatur koleksi [`ExtendedPayment`](../extendedpayment). |
+| [Memo](../../aspose.finance.ofx.billpay/paymentinfo/memo) { get; set; } | Mendapatkan atau mengatur memo dari pengguna ke penerima. |
+| [Payee](../../aspose.finance.ofx.billpay/paymentinfo/payee) { get; set; } | Mendapatkan atau mengatur informasi penagihan lengkap [`Payee`](./payee). |
+| [PayeeAccount](../../aspose.finance.ofx.billpay/paymentinfo/payeeaccount) { get; set; } | Mendapatkan atau mengatur nomor akun pengguna dengan penerima. |
+| [PayeeId](../../aspose.finance.ofx.billpay/paymentinfo/payeeid) { get; set; } | Mendapatkan atau mengatur pengidentifikasi penerima server (wajib jika sudah ditetapkan). |
+| [PayeeListId](../../aspose.finance.ofx.billpay/paymentinfo/payeelistid) { get; set; } | Mendapatkan atau mengatur ID daftar penerima pembayaran (wajib jika ditetapkan), |
+| [TransferAmount](../../aspose.finance.ofx.billpay/paymentinfo/transferamount) { get; set; } | Mendapatkan atau mengatur jumlah pembayaran. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

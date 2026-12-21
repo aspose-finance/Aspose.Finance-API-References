@@ -1,23 +1,23 @@
 ---
-title: LoanStatementTransaction.CheckNumber
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LoanStatementTransaction Properti. Mendapat atau mengatur nomor cek.
+title: "CheckNumber"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nomor cek."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.loan/loanstatementtransaction/checknumber/
 ---
 ## LoanStatementTransaction.CheckNumber property
 
-Mendapat atau mengatur nomor cek.
+Mendapatkan atau mengatur nomor cek.
 
 ```csharp
 public string CheckNumber { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LoanStatementTransaction](../)
-* ruang nama [Aspose.Finance.Ofx.Loan](../../loanstatementtransaction/)
-* perakitan [Aspose.Finance](../../../)
+* class [LoanStatementTransaction](../../loanstatementtransaction)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanstatementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

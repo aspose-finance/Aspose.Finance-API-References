@@ -1,24 +1,24 @@
 ---
-title: BillPayRequestMessageSetV1.PayeeSyncRequests
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BillPayRequestMessageSetV1 Properti. Mendapat atau menyetel koleksi dariPayeeSyncRequest .
+title: "PayeeSyncRequests"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi PayeeSyncRequestaspose.finance.ofx.billpay/payeesyncrequest."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx/billpayrequestmessagesetv1/payeesyncrequests/
 ---
 ## BillPayRequestMessageSetV1.PayeeSyncRequests property
 
-Mendapat atau menyetel koleksi dari[`PayeeSyncRequest`](../../../aspose.finance.ofx.billpay/payeesyncrequest/) .
+Mendapatkan atau mengatur koleksi [`PayeeSyncRequest`](../../../aspose.finance.ofx.billpay/payeesyncrequest).
 
 ```csharp
 public List<PayeeSyncRequest> PayeeSyncRequests { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PayeeSyncRequest](../../../aspose.finance.ofx.billpay/payeesyncrequest/)
-* class [BillPayRequestMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx](../../billpayrequestmessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [PayeeSyncRequest](../../../aspose.finance.ofx.billpay/payeesyncrequest)
+* class [BillPayRequestMessageSetV1](../../billpayrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../billpayrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

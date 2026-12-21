@@ -1,23 +1,23 @@
 ---
-title: PrincipalBalanceType.BalanceAmount
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PrincipalBalanceType Properti. Mendapat atau menetapkan saldo pokok pinjaman saat ini
+title: "BalanceAmount"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur saldo pokok pinjaman saat ini"
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx/principalbalancetype/balanceamount/
 ---
 ## PrincipalBalanceType.BalanceAmount property
 
-Mendapat atau menetapkan saldo pokok pinjaman saat ini
+Mendapatkan atau mengatur saldo pokok pinjaman saat ini
 
 ```csharp
 public string BalanceAmount { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PrincipalBalanceType](../)
-* ruang nama [Aspose.Finance.Ofx](../../principalbalancetype/)
-* perakitan [Aspose.Finance](../../../)
+* class [PrincipalBalanceType](../../principalbalancetype)
+* namespace [Aspose.Finance.Ofx](../../principalbalancetype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

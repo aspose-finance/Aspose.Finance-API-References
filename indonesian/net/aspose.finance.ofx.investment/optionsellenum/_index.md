@@ -1,14 +1,14 @@
 ---
-title: Enum OptionSellEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Investment.OptionSellEnum enum. Opsi jual enum.
+title: "OptionSellEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum jual opsi."
 type: docs
 weight: 3360
 url: /id/net/aspose.finance.ofx.investment/optionsellenum/
 ---
 ## OptionSellEnum enumeration
 
-Opsi jual enum.
+Enum jual opsi.
 
 ```csharp
 public enum OptionSellEnum
@@ -16,14 +16,14 @@ public enum OptionSellEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| SELLTOOPEN | `0` | Jual Untuk Dibuka |
-| SELLTOCLOSE | `1` | Jual Sampai Tutup |
+| SELLTOOPEN | `0` | Jual Untuk Membuka |
+| SELLTOCLOSE | `1` | Jual Untuk Menutup |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

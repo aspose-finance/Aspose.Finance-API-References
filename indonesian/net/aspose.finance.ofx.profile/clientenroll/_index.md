@@ -1,7 +1,7 @@
 ---
-title: Class ClientEnroll
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Profile.ClientEnroll kelas. Pendaftaran berbasis klien didukung.
+title: "ClientEnroll"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Pendaftaran berbasis klien didukung."
 type: docs
 weight: 4440
 url: /id/net/aspose.finance.ofx.profile/clientenroll/
@@ -16,19 +16,19 @@ public class ClientEnroll
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ClientEnroll](clientenroll/)() | Menginisialisasi instance baru dari`ClientEnroll` kelas. |
+| [ClientEnroll](clientenroll)() | Menginisialisasi instance baru dari kelas [`ClientEnroll`](../clientenroll) class. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [AccountRequired](../../aspose.finance.ofx.profile/clientenroll/accountrequired/) { get; set; } | Mendapatkan atau menetapkan apakah nomor akun diperlukan sebagai bagian dari pendaftaran. |
+| [AccountRequired](../../aspose.finance.ofx.profile/clientenroll/accountrequired) { get; set; } | Mendapatkan atau mengatur apakah nomor akun diperlukan sebagai bagian dari pendaftaran. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class TransferProcessingStatus
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.TransferProcessingStatus kelas. Status Pemrosesan Transfer berisi status pemrosesan saat ini untuk transfer. Kelas ini dimaksudkan untuk menjelaskan perubahan status pada transfer terkait setelah pembuatan.
+title: "TransferProcessingStatus"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Status Pemrosesan Transfer berisi status pemrosesan terkini untuk sebuah transfer. Kelas ini dimaksudkan untuk menggambarkan perubahan status pada transfer terkait setelah dibuat."
 type: docs
 weight: 6310
 url: /id/net/aspose.finance.ofx/transferprocessingstatus/
 ---
 ## TransferProcessingStatus class
 
-Status Pemrosesan Transfer berisi status pemrosesan saat ini untuk transfer. Kelas ini dimaksudkan untuk menjelaskan perubahan status pada transfer terkait setelah pembuatan.
+Status Pemrosesan Transfer berisi status pemrosesan terkini untuk sebuah transfer. Kelas ini dimaksudkan untuk menggambarkan perubahan status pada transfer terkait setelah dibuat.
 
 ```csharp
 public class TransferProcessingStatus
@@ -16,20 +16,20 @@ public class TransferProcessingStatus
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [TransferProcessingStatus](transferprocessingstatus/)() | Menginisialisasi instance baru dari`TransferProcessingStatus` kelas. |
+| [TransferProcessingStatus](transferprocessingstatus)() | Menginisialisasi instance baru dari kelas [`TransferProcessingStatus`](../transferprocessingstatus). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [TransferProcessingCode](../../aspose.finance.ofx/transferprocessingstatus/transferprocessingcode/) { get; set; } | Mendapat atau menyetel kode pemrosesan transfer. |
-| [TransferProcessingDate](../../aspose.finance.ofx/transferprocessingstatus/transferprocessingdate/) { get; set; } | Mendapat atau menyetel tanggal pemrosesan transfer. |
+| [TransferProcessingCode](../../aspose.finance.ofx/transferprocessingstatus/transferprocessingcode) { get; set; } | Mendapatkan atau mengatur kode pemrosesan transfer. |
+| [TransferProcessingDate](../../aspose.finance.ofx/transferprocessingstatus/transferprocessingdate) { get; set; } | Mendapatkan atau mengatur tanggal pemrosesan transfer. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

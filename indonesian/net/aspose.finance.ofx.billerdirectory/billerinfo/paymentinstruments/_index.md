@@ -1,24 +1,24 @@
 ---
-title: BillerInfo.PaymentInstruments
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BillerInfo Properti. Mendapat atau menyetel koleksi dariPaymentInstrument .
+title: "PaymentInstruments"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi PaymentInstrumentaspose.finance.ofx.billerdirectory/paymentinstrument."
 type: docs
 weight: 150
 url: /id/net/aspose.finance.ofx.billerdirectory/billerinfo/paymentinstruments/
 ---
 ## BillerInfo.PaymentInstruments property
 
-Mendapat atau menyetel koleksi dari[`PaymentInstrument`](../../paymentinstrument/) .
+Mendapatkan atau mengatur koleksi [`PaymentInstrument`](../../paymentinstrument).
 
 ```csharp
 public List<PaymentInstrument> PaymentInstruments { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PaymentInstrument](../../paymentinstrument/)
-* class [BillerInfo](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [PaymentInstrument](../../paymentinstrument)
+* class [BillerInfo](../../billerinfo)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

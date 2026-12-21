@@ -1,23 +1,23 @@
 ---
-title: IntraSyncRequest.IntraSyncRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: IntraSyncRequest konstruktor. Menginisialisasi instance baru dariIntraSyncRequest kelas.
+title: "IntraSyncRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas IntraSyncRequestaspose.finance.ofx.bank/intrasyncrequest."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.bank/intrasyncrequest/intrasyncrequest/
 ---
 ## IntraSyncRequest constructor
 
-Menginisialisasi instance baru dari[`IntraSyncRequest`](../) kelas.
+Menginisialisasi instance baru dari kelas [`IntraSyncRequest`](../../intrasyncrequest).
 
 ```csharp
 public IntraSyncRequest()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [IntraSyncRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../intrasyncrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [IntraSyncRequest](../../intrasyncrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../intrasyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

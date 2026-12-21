@@ -1,7 +1,7 @@
 ---
-title: Class IntraModRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Bank.IntraModRequest kelas. Kelas permintaan modifikasi transfer intrabank.
+title: "IntraModRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas permintaan modifikasi transfer intrabank."
 type: docs
 weight: 450
 url: /id/net/aspose.finance.ofx.bank/intramodrequest/
@@ -16,21 +16,21 @@ public class IntraModRequest : AbstractIntraRequest
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [IntraModRequest](intramodrequest/)() | Menginisialisasi instance baru dari`IntraModRequest` kelas. |
+| [IntraModRequest](intramodrequest)() | Menginisialisasi instance baru dari kelas [`IntraModRequest`](../intramodrequest). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ServerId](../../aspose.finance.ofx.bank/intramodrequest/serverid/) { get; set; } | Mendapat atau menyetel ID yang ditetapkan oleh server untuk transfer yang sedang dimodifikasi. |
-| [TransferInfo](../../aspose.finance.ofx.bank/intramodrequest/transferinfo/) { get; set; } | Mendapat atau menyetel[`TransferInfo`](./transferinfo/) . |
+| [ServerId](../../aspose.finance.ofx.bank/intramodrequest/serverid) { get; set; } | Mendapatkan atau mengatur ID yang diberikan oleh server kepada transfer yang sedang dimodifikasi. |
+| [TransferInfo](../../aspose.finance.ofx.bank/intramodrequest/transferinfo) { get; set; } | Mendapatkan atau mengatur [`TransferInfo`](./transferinfo). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractIntraRequest](../abstractintrarequest/)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractIntraRequest](../abstractintrarequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

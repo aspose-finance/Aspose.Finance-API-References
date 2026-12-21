@@ -1,23 +1,23 @@
 ---
-title: InvestmentSell.Penalty
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentSell Properti. Mendapat atau menetapkan jumlah yang ditahan karena penalti
+title: "Denda"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur jumlah yang ditahan karena penalti"
 type: docs
 weight: 110
 url: /id/net/aspose.finance.ofx.investment/investmentsell/penalty/
 ---
 ## InvestmentSell.Penalty property
 
-Mendapat atau menetapkan jumlah yang ditahan karena penalti
+Mendapatkan atau mengatur jumlah yang ditahan karena penalti
 
 ```csharp
 public string Penalty { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InvestmentSell](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../investmentsell/)
-* perakitan [Aspose.Finance](../../../)
+* class [InvestmentSell](../../investmentsell)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentsell)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

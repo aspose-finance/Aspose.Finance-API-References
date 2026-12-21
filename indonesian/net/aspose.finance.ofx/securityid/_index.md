@@ -1,14 +1,14 @@
 ---
-title: Class SecurityId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.SecurityId kelas. Sekuritas harus diidentifikasi secara konsisten untuk memungkinkan aplikasi klien menyiapkan laporan investasi yang akurat di semua akun investasi pengguna bahkan di beberapa FI. Saat ini baik nama sekuritas maupun simbolnya tidak dibakukan. digit alphanumeric identifier untuk mengidentifikasi sekuritas. Nomor CUSIP tersedia untuk sebagian besar sekuritas yang diperdagangkan hari ini termasuk yang tanpa simbol seperti obligasi. Untuk sekuritas yang tidak memiliki CUSIP lembaga keuangan a harus mengikuti prosedur standar penetapan CUSIP dengan menggunakan dirinya sendiri sebagai penerbit untuk menghindari konflik dengan CUSIP lainnya.
+title: "SecurityId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Sekuritas harus diidentifikasi secara konsisten untuk memungkinkan aplikasi klien menyiapkan laporan investasi yang akurat di semua akun investasi pengguna bahkan pada banyak FI. Saat ini tidak ada nama sekuritas maupun simbolnya yang distandarisasi. Oleh karena itu OFX menggunakan nomor CUSIP, sebuah pengenal alfanumerik unik 9 digit untuk mengidentifikasi sekuritas. Nomor CUSIP tersedia untuk sebagian besar sekuritas yang diperdagangkan saat ini termasuk yang tidak memiliki simbol seperti obligasi. Untuk sekuritas yang tidak memiliki CUSIP, lembaga keuangan harus mengikuti prosedur standar dengan menetapkan CUSIP menggunakan dirinya sendiri sebagai penerbit untuk menghindari konflik dengan CUSIP lain."
 type: docs
 weight: 5230
 url: /id/net/aspose.finance.ofx/securityid/
 ---
 ## SecurityId class
 
-Sekuritas harus diidentifikasi secara konsisten untuk memungkinkan aplikasi klien menyiapkan laporan investasi yang akurat di semua akun investasi pengguna, bahkan di beberapa FI. Saat ini, baik nama sekuritas maupun simbolnya tidak dibakukan. -digit alphanumeric identifier) untuk mengidentifikasi sekuritas. Nomor CUSIP tersedia untuk sebagian besar sekuritas yang diperdagangkan hari ini, termasuk yang tanpa simbol seperti obligasi. Untuk sekuritas yang tidak memiliki CUSIP, lembaga keuangan a harus mengikuti prosedur standar penetapan CUSIP dengan menggunakan dirinya sendiri sebagai penerbit untuk menghindari konflik dengan CUSIP lainnya.
+Sekuritas harus diidentifikasi secara konsisten untuk memungkinkan aplikasi klien menyiapkan laporan investasi yang akurat di semua akun investasi pengguna, bahkan pada banyak Lembaga Keuangan. Saat ini, baik nama sekuritas maupun simbolnya belum distandarisasi. Oleh karena itu, OFX menggunakan nomor CUSIP (pengidentifikasi alfanumerik unik 9 digit) untuk mengidentifikasi sekuritas. Nomor CUSIP tersedia untuk sebagian besar sekuritas yang diperdagangkan saat ini, termasuk yang tidak memiliki simbol seperti obligasi. Untuk sekuritas yang tidak memiliki CUSIP, lembaga keuangan harus mengikuti prosedur standar penetapan CUSIP dengan menggunakan dirinya sendiri sebagai penerbit untuk menghindari konflik dengan CUSIP lain.
 
 ```csharp
 public class SecurityId
@@ -16,20 +16,20 @@ public class SecurityId
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [SecurityId](securityid/)() | Menginisialisasi instance baru dari`SecurityId` kelas. |
+| [SecurityId](securityid)() | Menginisialisasi instance baru dari kelas [`SecurityId`](../securityid). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [UniqueId](../../aspose.finance.ofx/securityid/uniqueid/) { get; set; } | Mendapat atau menetapkan pengidentifikasi unik untuk keamanan. CUSIP untuk FI AS. |
-| [UniqueIdType](../../aspose.finance.ofx/securityid/uniqueidtype/) { get; set; } | Mendapatkan atau menetapkan nama standar yang digunakan untuk mengidentifikasi keamanan yaitu, “CUSIP” untuk FI di Amerika Serikat. |
+| [UniqueId](../../aspose.finance.ofx/securityid/uniqueid) { get; set; } | Mendapatkan atau mengatur pengenal unik untuk sekuritas. CUSIP untuk FI di AS. |
+| [UniqueIdType](../../aspose.finance.ofx/securityid/uniqueidtype) { get; set; } | Mendapatkan atau mengatur nama standar yang digunakan untuk mengidentifikasi sekuritas, misalnya “CUSIP” untuk FI di Amerika Serikat. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

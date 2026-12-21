@@ -1,23 +1,23 @@
 ---
-title: FindBillerRequest.Address3
-second_title: Aspose.Finance untuk Referensi .NET API
-description: FindBillerRequest Properti. Mendapat atau menyetel baris alamat tagihan 3.
+title: "Alamat3"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur baris alamat 3 penagih."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.billerdirectory/findbillerrequest/address3/
 ---
 ## FindBillerRequest.Address3 property
 
-Mendapat atau menyetel baris alamat tagihan 3.
+Mendapatkan atau mengatur baris alamat penagih 3.
 
 ```csharp
 public string Address3 { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [FindBillerRequest](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [FindBillerRequest](../../findbillerrequest)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

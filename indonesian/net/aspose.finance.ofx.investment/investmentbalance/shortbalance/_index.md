@@ -1,23 +1,23 @@
 ---
-title: InvestmentBalance.ShortBalance
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentBalance Properti. Mendapat atau menetapkan nilai pasar dari semua posisi short. Ini adalah keseimbangan positif.
+title: "ShortBalance"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nilai pasar semua posisi short. Ini adalah saldo positif."
 type: docs
 weight: 60
 url: /id/net/aspose.finance.ofx.investment/investmentbalance/shortbalance/
 ---
 ## InvestmentBalance.ShortBalance property
 
-Mendapat atau menetapkan nilai pasar dari semua posisi short. Ini adalah keseimbangan positif.
+Mendapatkan atau mengatur nilai pasar semua posisi short. Ini adalah saldo positif.
 
 ```csharp
 public string ShortBalance { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InvestmentBalance](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../investmentbalance/)
-* perakitan [Aspose.Finance](../../../)
+* class [InvestmentBalance](../../investmentbalance)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentbalance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

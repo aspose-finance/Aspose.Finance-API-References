@@ -1,23 +1,23 @@
 ---
-title: Node.TEXT_NODE
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Node bidang. Jenis node teks.
+title: "TEXT_NODE"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Tipe node teks."
 type: docs
 weight: 250
 url: /id/net/aspose.finance.xbrl.dom/node/text_node/
 ---
 ## Node.TEXT_NODE field
 
-Jenis node teks.
+Tipe node teks.
 
 ```csharp
 public const ushort TEXT_NODE;
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Node](../)
-* ruang nama [Aspose.Finance.Xbrl.Dom](../../node/)
-* perakitan [Aspose.Finance](../../../)
+* class [Node](../../node)
+* namespace [Aspose.Finance.Xbrl.Dom](../../node)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

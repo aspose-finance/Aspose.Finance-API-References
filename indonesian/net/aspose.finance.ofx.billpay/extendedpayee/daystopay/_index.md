@@ -1,23 +1,23 @@
 ---
-title: ExtendedPayee.DaysToPay
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ExtendedPayee Properti. Mendapatkan atau menetapkan jumlah hari kerja minimum yang diperlukan untuk diproses.
+title: "DaysToPay"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur jumlah minimum hari kerja yang diperlukan untuk memproses."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.billpay/extendedpayee/daystopay/
 ---
 ## ExtendedPayee.DaysToPay property
 
-Mendapatkan atau menetapkan jumlah hari kerja minimum yang diperlukan untuk diproses.
+Mendapatkan atau mengatur jumlah minimum hari kerja yang diperlukan untuk memproses.
 
 ```csharp
 public string DaysToPay { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ExtendedPayee](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../extendedpayee/)
-* perakitan [Aspose.Finance](../../../)
+* class [ExtendedPayee](../../extendedpayee)
+* namespace [Aspose.Finance.Ofx.BillPay](../../extendedpayee)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

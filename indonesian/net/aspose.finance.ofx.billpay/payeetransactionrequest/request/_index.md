@@ -1,24 +1,24 @@
 ---
-title: PayeeTransactionRequest.Request
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PayeeTransactionRequest Properti. Mendapat atau menyetelPayeeRequest atauPayeeModRequest atauPayeeDeleteRequest .
+title: "Request"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur PayeeRequestaspose.finance.ofx.billpay/payeerequest atau PayeeModRequestaspose.finance.ofx.billpay/payeemodrequest atau PayeeDeleteRequestaspose.finance.ofx.billpay/payeedeleterequest."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.billpay/payeetransactionrequest/request/
 ---
 ## PayeeTransactionRequest.Request property
 
-Mendapat atau menyetel[`PayeeRequest`](../../payeerequest/) atau[`PayeeModRequest`](../../payeemodrequest/) atau[`PayeeDeleteRequest`](../../payeedeleterequest/) .
+Mendapatkan atau mengatur [`PayeeRequest`](../../payeerequest) atau [`PayeeModRequest`](../../payeemodrequest) atau [`PayeeDeleteRequest`](../../payeedeleterequest).
 
 ```csharp
 public AbstractPayeeRequest Request { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractPayeeRequest](../../abstractpayeerequest/)
-* class [PayeeTransactionRequest](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../payeetransactionrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [AbstractPayeeRequest](../../abstractpayeerequest)
+* class [PayeeTransactionRequest](../../payeetransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../payeetransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

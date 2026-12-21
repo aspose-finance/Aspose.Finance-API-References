@@ -1,7 +1,7 @@
 ---
-title: Class PaymentCancelResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.BillPay.PaymentCancelResponse kelas. Kelas respons pembatalan pembayaran.
+title: "PaymentCancelResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas respons pembatalan pembayaran."
 type: docs
 weight: 1060
 url: /id/net/aspose.finance.ofx.billpay/paymentcancelresponse/
@@ -16,20 +16,20 @@ public class PaymentCancelResponse : AbstractPaymentResponse
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [PaymentCancelResponse](paymentcancelresponse/)() | Menginisialisasi instance baru dari`PaymentCancelResponse` kelas. |
+| [PaymentCancelResponse](paymentcancelresponse)() | Menginisialisasi instance baru dari kelas [`PaymentCancelResponse`](../paymentcancelresponse). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ServerId](../../aspose.finance.ofx.billpay/abstractpaymentresponse/serverid/) { get; set; } | Mendapat atau menyetel ID yang ditetapkan oleh server untuk pembayaran. |
+| [ServerId](../../aspose.finance.ofx.billpay/abstractpaymentresponse/serverid) { get; set; } | Mendapatkan atau mengatur ID yang diberikan server kepada pembayaran. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractPaymentResponse](../abstractpaymentresponse/)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractPaymentResponse](../abstractpaymentresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class InterModResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.InterTransfer.InterModResponse kelas. Kelas respon modifikasi transfer antar bank.
+title: "InterModResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas respons modifikasi transfer antarbank."
 type: docs
 weight: 2430
 url: /id/net/aspose.finance.ofx.intertransfer/intermodresponse/
 ---
 ## InterModResponse class
 
-Kelas respon modifikasi transfer antar bank.
+Kelas respons modifikasi transfer antarbank.
 
 ```csharp
 public class InterModResponse : AbstractInterResponse
@@ -16,22 +16,22 @@ public class InterModResponse : AbstractInterResponse
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [InterModResponse](intermodresponse/)() | Menginisialisasi instance baru dari`InterModResponse` kelas. |
+| [InterModResponse](intermodresponse)() | Menginisialisasi sebuah instance baru dari kelas [`InterModResponse`](../intermodresponse). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ServerId](../../aspose.finance.ofx.intertransfer/intermodresponse/serverid/) { get; set; } | Mendapat atau menyetel ID yang ditetapkan oleh server untuk transfer yang sedang dimodifikasi. |
-| [TransferInfo](../../aspose.finance.ofx.intertransfer/intermodresponse/transferinfo/) { get; set; } | Mendapat atau menyetel[`TransferInfo`](./transferinfo/) . |
-| [TransferProcessingStatus](../../aspose.finance.ofx.intertransfer/intermodresponse/transferprocessingstatus/) { get; set; } | Mendapat atau menyetel[`TransferProcessingStatus`](./transferprocessingstatus/) . |
+| [ServerId](../../aspose.finance.ofx.intertransfer/intermodresponse/serverid) { get; set; } | Mendapatkan atau mengatur ID yang diberikan oleh server kepada transfer yang sedang dimodifikasi. |
+| [TransferInfo](../../aspose.finance.ofx.intertransfer/intermodresponse/transferinfo) { get; set; } | Mendapatkan atau mengatur [`TransferInfo`](./transferinfo). |
+| [TransferProcessingStatus](../../aspose.finance.ofx.intertransfer/intermodresponse/transferprocessingstatus) { get; set; } | Mendapatkan atau mengatur [`TransferProcessingStatus`](./transferprocessingstatus). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractInterResponse](../abstractinterresponse/)
-* ruang nama [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractInterResponse](../abstractinterresponse)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

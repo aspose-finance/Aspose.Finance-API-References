@@ -1,23 +1,23 @@
 ---
-title: Attr.NamespaceUri
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Attr Properti. Mendapat URI namespace dari atribut.
+title: "NamespaceUri"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan URI namespace atribut."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.xbrl.dom/attr/namespaceuri/
 ---
 ## Attr.NamespaceUri property
 
-Mendapat URI namespace dari atribut.
+Mendapatkan URI namespace atribut.
 
 ```csharp
 public string NamespaceUri { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Attr](../)
-* ruang nama [Aspose.Finance.Xbrl.Dom](../../attr/)
-* perakitan [Aspose.Finance](../../../)
+* class [Attr](../../attr)
+* namespace [Aspose.Finance.Xbrl.Dom](../../attr)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

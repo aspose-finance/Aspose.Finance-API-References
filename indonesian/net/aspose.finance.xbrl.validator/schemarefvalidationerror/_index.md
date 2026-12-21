@@ -1,7 +1,7 @@
 ---
-title: Class SchemaRefValidationError
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Xbrl.Validator.SchemaRefValidationError kelas. Kelas ini untuk kesalahan terkait validasi Arc.
+title: "SchemaRefValidationError"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas ini untuk kesalahan terkait validasi Arc."
 type: docs
 weight: 8190
 url: /id/net/aspose.finance.xbrl.validator/schemarefvalidationerror/
@@ -16,16 +16,16 @@ public class SchemaRefValidationError : ValidationError
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Code](../../aspose.finance.xbrl.validator/validationerror/code/) { get; } | Mendapat kode error validasi. |
-| [Message](../../aspose.finance.xbrl.validator/validationerror/message/) { get; } | Mendapat pesan kesalahan. |
-| [Object](../../aspose.finance.xbrl.validator/schemarefvalidationerror/object/) { get; } | Mendapatkan[`SchemaRef`](../../aspose.finance.xbrl/schemaref/)objek yang memiliki kesalahan validasi. |
+| [Code](../../aspose.finance.xbrl.validator/validationerror/code) { get; } | Mendapatkan kode kesalahan validasi. |
+| [Message](../../aspose.finance.xbrl.validator/validationerror/message) { get; } | Mendapatkan pesan kesalahan. |
+| [Object](../../aspose.finance.xbrl.validator/schemarefvalidationerror/object) { get; } | Mendapatkan objek [`SchemaRef`](../../aspose.finance.xbrl/schemaref) yang memiliki kesalahan validasi. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [ValidationError](../validationerror/)
-* ruang nama [Aspose.Finance.Xbrl.Validator](../../aspose.finance.xbrl.validator/)
-* perakitan [Aspose.Finance](../../)
+* class [ValidationError](../validationerror)
+* namespace [Aspose.Finance.Xbrl.Validator](../../aspose.finance.xbrl.validator)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,24 +1,24 @@
 ---
-title: AmortizationTransactionRequest.AmortizationRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: AmortizationTransactionRequest Properti. Mendapat atau menyetelAmortizationRequest .
+title: "AmortizationRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur AmortizationRequestaspose.finance.ofx.loan/amortizationtransactionrequest/amortizationrequest."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.loan/amortizationtransactionrequest/amortizationrequest/
 ---
 ## AmortizationTransactionRequest.AmortizationRequest property
 
-Mendapat atau menyetel`AmortizationRequest` .
+Mendapatkan atau mengatur `AmortizationRequest`.
 
 ```csharp
 public AmortizationRequest AmortizationRequest { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AmortizationRequest](../../amortizationrequest/)
-* class [AmortizationTransactionRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Loan](../../amortizationtransactionrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [AmortizationRequest](../../amortizationrequest)
+* class [AmortizationTransactionRequest](../../amortizationtransactionrequest)
+* namespace [Aspose.Finance.Ofx.Loan](../../amortizationtransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

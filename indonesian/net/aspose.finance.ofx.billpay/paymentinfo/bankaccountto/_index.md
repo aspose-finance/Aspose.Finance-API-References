@@ -1,24 +1,24 @@
 ---
-title: PaymentInfo.BankAccountTo
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PaymentInfo Properti. Mendapat atau menyetel ke dariBankAccount .
+title: "BankAccountTo"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nilai to dari BankAccountaspose.finance.ofx/bankaccount."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.billpay/paymentinfo/bankaccountto/
 ---
 ## PaymentInfo.BankAccountTo property
 
-Mendapat atau menyetel ke dari[`BankAccount`](../../../aspose.finance.ofx/bankaccount/) .
+Mendapatkan atau mengatur nilai to dari [`BankAccount`](../../../aspose.finance.ofx/bankaccount).
 
 ```csharp
 public BankAccount BankAccountTo { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [BankAccount](../../../aspose.finance.ofx/bankaccount/)
-* class [PaymentInfo](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../paymentinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [BankAccount](../../../aspose.finance.ofx/bankaccount)
+* class [PaymentInfo](../../paymentinfo)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class MFAChallengeAnswer
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Signon.MFAChallengeAnswer kelas. Signon menjawab pertanyaan tantangan.
+title: "MFAChallengeAnswer"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Jawaban signon untuk pertanyaan tantangan."
 type: docs
 weight: 5350
 url: /id/net/aspose.finance.ofx.signon/mfachallengeanswer/
 ---
 ## MFAChallengeAnswer class
 
-Signon menjawab pertanyaan tantangan.
+Jawaban signon untuk pertanyaan tantangan.
 
 ```csharp
 public class MFAChallengeAnswer
@@ -16,20 +16,20 @@ public class MFAChallengeAnswer
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [MFAChallengeAnswer](mfachallengeanswer/)() | Menginisialisasi instance baru dari`MFAChallengeAnswer` kelas. |
+| [MFAChallengeAnswer](mfachallengeanswer)() | Menginisialisasi instance baru dari kelas [`MFAChallengeAnswer`](../mfachallengeanswer). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [MFAPhraseAnswer](../../aspose.finance.ofx.signon/mfachallengeanswer/mfaphraseanswer/) { get; set; } | Mendapat atau menyetel jawaban pengguna atas pertanyaan tantangan. |
-| [MFAPhraseId](../../aspose.finance.ofx.signon/mfachallengeanswer/mfaphraseid/) { get; set; } | Mendapat atau menetapkan pengenal untuk pertanyaan tantangan. Itu harus unik untuk pertanyaan tantangan ini tetapi tidak unik untuk pengguna, session. |
+| [MFAPhraseAnswer](../../aspose.finance.ofx.signon/mfachallengeanswer/mfaphraseanswer) { get; set; } | Mendapatkan atau mengatur jawaban pengguna untuk pertanyaan tantangan. |
+| [MFAPhraseId](../../aspose.finance.ofx.signon/mfachallengeanswer/mfaphraseid) { get; set; } | Mendapatkan atau mengatur pengidentifikasi untuk pertanyaan tantangan. Harus unik untuk pertanyaan tantangan ini tetapi tidak unik untuk pengguna, sesi. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

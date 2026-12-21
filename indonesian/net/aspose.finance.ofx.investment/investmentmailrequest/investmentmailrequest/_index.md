@@ -1,23 +1,23 @@
 ---
-title: InvestmentMailRequest.InvestmentMailRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentMailRequest konstruktor. Menginisialisasi instance baru dariInvestmentMailRequest kelas.
+title: "InvestmentMailRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas InvestmentMailRequestaspose.finance.ofx.investment/investmentmailrequest."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.investment/investmentmailrequest/investmentmailrequest/
 ---
 ## InvestmentMailRequest constructor
 
-Menginisialisasi instance baru dari[`InvestmentMailRequest`](../) kelas.
+Menginisialisasi instance baru dari [`InvestmentMailRequest`](../../investmentmailrequest) kelas.
 
 ```csharp
 public InvestmentMailRequest()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InvestmentMailRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../investmentmailrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [InvestmentMailRequest](../../investmentmailrequest)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentmailrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

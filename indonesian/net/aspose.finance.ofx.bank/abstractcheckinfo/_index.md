@@ -1,22 +1,22 @@
 ---
-title: Class AbstractCheckInfo
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Bank.AbstractCheckInfo kelas. Kelas dasar abstrak untuk semua kelas terkait informasi pemeriksaan.
+title: "AbstractCheckInfo"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas dasar abstrak untuk semua kelas yang terkait dengan informasi cek."
 type: docs
 weight: 250
 url: /id/net/aspose.finance.ofx.bank/abstractcheckinfo/
 ---
 ## AbstractCheckInfo class
 
-Kelas dasar abstrak untuk semua kelas terkait informasi pemeriksaan.
+Kelas dasar abstrak untuk semua kelas yang terkait dengan informasi cek.
 
 ```csharp
 public abstract class AbstractCheckInfo
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

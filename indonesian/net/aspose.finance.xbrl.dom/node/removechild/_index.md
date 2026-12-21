@@ -1,27 +1,27 @@
 ---
-title: Node.RemoveChild
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Node metode. Menghapus simpul anak yang ditunjukkan oleh anak lama dari daftar anak.
+title: "RemoveChild"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menghapus node anak yang ditunjukkan oleh old child dari daftar anak."
 type: docs
 weight: 180
 url: /id/net/aspose.finance.xbrl.dom/node/removechild/
 ---
 ## Node.RemoveChild method
 
-Menghapus simpul anak yang ditunjukkan oleh anak lama dari daftar anak.
+Menghapus node anak yang ditunjukkan oleh old child dari daftar anak.
 
 ```csharp
 public void RemoveChild(Node node)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| node | Node | Anak tua. |
+| node | Node | Anak lama. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [Node](../)
-* ruang nama [Aspose.Finance.Xbrl.Dom](../../node/)
-* perakitan [Aspose.Finance](../../../)
+* class [Node](../../node)
+* namespace [Aspose.Finance.Xbrl.Dom](../../node)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

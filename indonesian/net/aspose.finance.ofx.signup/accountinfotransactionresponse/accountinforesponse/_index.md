@@ -1,24 +1,24 @@
 ---
-title: AccountInfoTransactionResponse.AccountInfoResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: AccountInfoTransactionResponse Properti. Mendapat atau menyetelAccountInfoResponse .
+title: "AccountInfoResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur AccountInfoResponseaspose.finance.ofx.signup/accountinfotransactionresponse/accountinforesponse."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.signup/accountinfotransactionresponse/accountinforesponse/
 ---
 ## AccountInfoTransactionResponse.AccountInfoResponse property
 
-Mendapat atau menyetel`AccountInfoResponse` .
+Mendapatkan atau mengatur `AccountInfoResponse`.
 
 ```csharp
 public AccountInfoResponse AccountInfoResponse { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AccountInfoResponse](../../../aspose.finance.ofx/accountinforesponse/)
-* class [AccountInfoTransactionResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Signup](../../accountinfotransactionresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [AccountInfoResponse](../../../aspose.finance.ofx/accountinforesponse)
+* class [AccountInfoTransactionResponse](../../accountinfotransactionresponse)
+* namespace [Aspose.Finance.Ofx.Signup](../../accountinfotransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

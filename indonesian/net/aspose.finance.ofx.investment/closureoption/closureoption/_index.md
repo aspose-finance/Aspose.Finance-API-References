@@ -1,23 +1,23 @@
 ---
-title: ClosureOption.ClosureOption
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ClosureOption konstruktor. Menginisialisasi instance baru dariClosureOption kelas.
+title: "ClosureOption"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari ClosureOptionaspose.finance.ofx.investment/closureoption class."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.investment/closureoption/closureoption/
 ---
 ## ClosureOption constructor
 
-Menginisialisasi instance baru dari[`ClosureOption`](../) kelas.
+Menginisialisasi instance baru dari [`ClosureOption`](../../closureoption) class.
 
 ```csharp
 public ClosureOption()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ClosureOption](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../closureoption/)
-* perakitan [Aspose.Finance](../../../)
+* class [ClosureOption](../../closureoption)
+* namespace [Aspose.Finance.Ofx.Investment](../../closureoption)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

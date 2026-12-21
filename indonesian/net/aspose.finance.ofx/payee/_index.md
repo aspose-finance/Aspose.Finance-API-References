@@ -1,7 +1,7 @@
 ---
-title: Class Payee
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Payee kelas. Kelas ini menentukan alamat penagihan lengkap untuk penerima pembayaran.
+title: "Penerima"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas ini menentukan alamat penagihan lengkap untuk penerima pembayaran."
 type: docs
 weight: 4260
 url: /id/net/aspose.finance.ofx/payee/
@@ -16,27 +16,27 @@ public class Payee
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Payee](payee/)() | Menginisialisasi instance baru dari`Payee` kelas. |
+| [Payee](payee)() | Menginisialisasi instance baru dari kelas [`Payee`](../payee). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Address1](../../aspose.finance.ofx/payee/address1/) { get; set; } | Mendapat atau menyetel baris alamat penerima pembayaran 1. |
-| [Address2](../../aspose.finance.ofx/payee/address2/) { get; set; } | Mendapat atau menyetel baris alamat penerima pembayaran 2. |
-| [Address3](../../aspose.finance.ofx/payee/address3/) { get; set; } | Mendapat atau menyetel baris alamat penerima pembayaran 3. |
-| [City](../../aspose.finance.ofx/payee/city/) { get; set; } | Mendapat atau menetapkan kota penerima pembayaran. |
-| [Country](../../aspose.finance.ofx/payee/country/) { get; set; } | Mendapat atau menyetel negara penerima pembayaran, kode negara 3 huruf dari ISO/DIS-3166. |
-| [Name](../../aspose.finance.ofx/payee/name/) { get; set; } | Mendapat atau menetapkan nama penerima pembayaran. |
-| [Phone](../../aspose.finance.ofx/payee/phone/) { get; set; } | Mendapat atau menetapkan nomor telepon penerima pembayaran. |
-| [PostalCode](../../aspose.finance.ofx/payee/postalcode/) { get; set; } | Mendapat atau menetapkan kode pos penerima pembayaran. |
-| [State](../../aspose.finance.ofx/payee/state/) { get; set; } | Mendapat atau menyetel status penerima pembayaran. |
+| [Address1](../../aspose.finance.ofx/payee/address1) { get; set; } | Mendapatkan atau mengatur baris alamat penerima ke-1. |
+| [Address2](../../aspose.finance.ofx/payee/address2) { get; set; } | Mendapatkan atau mengatur baris alamat penerima ke-2. |
+| [Address3](../../aspose.finance.ofx/payee/address3) { get; set; } | Mendapatkan atau mengatur baris alamat penerima ke-3. |
+| [City](../../aspose.finance.ofx/payee/city) { get; set; } | Mendapatkan atau mengatur kota penerima. |
+| [Country](../../aspose.finance.ofx/payee/country) { get; set; } | Mendapatkan atau mengatur negara penerima, kode negara 3 huruf dari ISO/DIS-3166. |
+| [Name](../../aspose.finance.ofx/payee/name) { get; set; } | Mendapatkan atau mengatur nama penerima. |
+| [Phone](../../aspose.finance.ofx/payee/phone) { get; set; } | Mendapatkan atau mengatur nomor telepon penerima. |
+| [PostalCode](../../aspose.finance.ofx/payee/postalcode) { get; set; } | Mendapatkan atau mengatur kode pos penerima pembayaran. |
+| [State](../../aspose.finance.ofx/payee/state) { get; set; } | Mendapatkan atau mengatur negara bagian penerima pembayaran. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

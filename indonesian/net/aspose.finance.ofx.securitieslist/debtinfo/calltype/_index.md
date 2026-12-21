@@ -1,24 +1,24 @@
 ---
-title: DebtInfo.CallType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: DebtInfo Properti. Mendapat atau menyetel jenis panggilan berikutnya.
+title: "CallType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tipe panggilan berikutnya."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx.securitieslist/debtinfo/calltype/
 ---
 ## DebtInfo.CallType property
 
-Mendapat atau menyetel jenis panggilan berikutnya.
+Mendapatkan atau mengatur tipe panggilan berikutnya.
 
 ```csharp
 public CallTypeEnum CallType { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [CallTypeEnum](../../calltypeenum/)
-* class [DebtInfo](../)
-* ruang nama [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo/)
-* perakitan [Aspose.Finance](../../../)
+* enum [CallTypeEnum](../../calltypeenum)
+* class [DebtInfo](../../debtinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

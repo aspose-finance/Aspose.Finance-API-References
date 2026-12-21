@@ -1,23 +1,23 @@
 ---
-title: SecurityListMessageSetV1.SecurityListRequestDownload
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SecurityListMessageSetV1 Properti. Mendapat atau menyetel apakah server FI merespons permintaan daftar keamanan.
+title: "SecurityListRequestDownload"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur apakah server FI merespons permintaan daftar sekuritas."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.profile/securitylistmessagesetv1/securitylistrequestdownload/
 ---
 ## SecurityListMessageSetV1.SecurityListRequestDownload property
 
-Mendapat atau menyetel apakah server FI merespons permintaan daftar keamanan.
+Mendapatkan atau mengatur apakah server FI merespons permintaan daftar sekuritas.
 
 ```csharp
 public bool SecurityListRequestDownload { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [SecurityListMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../securitylistmessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [SecurityListMessageSetV1](../../securitylistmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../securitylistmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

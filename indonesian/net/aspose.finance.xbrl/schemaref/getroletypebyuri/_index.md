@@ -1,32 +1,32 @@
 ---
-title: SchemaRef.GetRoleTypeByURI
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SchemaRef metode. Mendapat RoleType yang memiliki uri. yang ditentukan
+title: "GetRoleTypeByURI"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan RoleType yang memiliki uri yang ditentukan."
 type: docs
 weight: 130
 url: /id/net/aspose.finance.xbrl/schemaref/getroletypebyuri/
 ---
 ## SchemaRef.GetRoleTypeByURI method
 
-Mendapat RoleType yang memiliki uri. yang ditentukan
+Mendapatkan RoleType yang memiliki uri yang ditentukan.
 
 ```csharp
 public RoleType GetRoleTypeByURI(string roleTypeUri)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| roleTypeUri | String | Jenis peran uri. |
+| roleTypeUri | String | URI tipe peran. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Tipe Peran.
+RoleType.
 
-### Lihat juga
+### Lihat Juga
 
-* class [RoleType](../../roletype/)
-* class [SchemaRef](../)
-* ruang nama [Aspose.Finance.Xbrl](../../schemaref/)
-* perakitan [Aspose.Finance](../../../)
+* class [RoleType](../../roletype)
+* class [SchemaRef](../../schemaref)
+* namespace [Aspose.Finance.Xbrl](../../schemaref)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

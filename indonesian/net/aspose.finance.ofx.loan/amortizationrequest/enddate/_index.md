@@ -1,23 +1,23 @@
 ---
-title: AmortizationRequest.EndDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: AmortizationRequest Properti. Mendapat atau menetapkan tanggal akhir untuk data transaksi.
+title: "EndDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal akhir untuk data transaksi."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.loan/amortizationrequest/enddate/
 ---
 ## AmortizationRequest.EndDate property
 
-Mendapat atau menetapkan tanggal akhir untuk data transaksi.
+Mendapatkan atau mengatur tanggal akhir untuk data transaksi.
 
 ```csharp
 public string EndDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AmortizationRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Loan](../../amortizationrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [AmortizationRequest](../../amortizationrequest)
+* namespace [Aspose.Finance.Ofx.Loan](../../amortizationrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

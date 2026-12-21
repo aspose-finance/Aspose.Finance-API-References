@@ -1,23 +1,23 @@
 ---
-title: AccountHolderType.PostalCode
-second_title: Aspose.Finance untuk Referensi .NET API
-description: AccountHolderType Properti. Mendapat atau menyetel kode pos.
+title: "KodePos"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur kode pos."
 type: docs
 weight: 140
 url: /id/net/aspose.finance.ofx/accountholdertype/postalcode/
 ---
 ## AccountHolderType.PostalCode property
 
-Mendapat atau menyetel kode pos.
+Mendapatkan atau mengatur kode pos.
 
 ```csharp
 public string PostalCode { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AccountHolderType](../)
-* ruang nama [Aspose.Finance.Ofx](../../accountholdertype/)
-* perakitan [Aspose.Finance](../../../)
+* class [AccountHolderType](../../accountholdertype)
+* namespace [Aspose.Finance.Ofx](../../accountholdertype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

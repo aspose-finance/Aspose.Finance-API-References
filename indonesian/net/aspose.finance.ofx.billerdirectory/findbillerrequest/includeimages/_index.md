@@ -1,7 +1,7 @@
 ---
-title: FindBillerRequest.IncludeImages
-second_title: Aspose.Finance untuk Referensi .NET API
-description: FindBillerRequest Properti. Benar jika klien menginginkan gambar logo dikembalikan.
+title: "IncludeImages"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Benar jika klien menginginkan gambar logo dikembalikan."
 type: docs
 weight: 90
 url: /id/net/aspose.finance.ofx.billerdirectory/findbillerrequest/includeimages/
@@ -14,10 +14,10 @@ Benar jika klien menginginkan gambar (logo) dikembalikan.
 public bool IncludeImages { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [FindBillerRequest](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [FindBillerRequest](../../findbillerrequest)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

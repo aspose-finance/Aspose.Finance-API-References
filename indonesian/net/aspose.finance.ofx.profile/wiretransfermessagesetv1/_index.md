@@ -1,14 +1,14 @@
 ---
-title: Class WireTransferMessageSetV1
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Profile.WireTransferMessageSetV1 kelas. Kumpulan pesan transfer kawat Versi 1.
+title: "WireTransferMessageSetV1"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Versi 1 dari set pesan transfer kawat."
 type: docs
 weight: 4950
 url: /id/net/aspose.finance.ofx.profile/wiretransfermessagesetv1/
 ---
 ## WireTransferMessageSetV1 class
 
-Kumpulan pesan transfer kawat Versi 1.
+Versi 1 dari set pesan transfer kawat.
 
 ```csharp
 public class WireTransferMessageSetV1 : AbstractMessageSetVersion
@@ -16,25 +16,25 @@ public class WireTransferMessageSetV1 : AbstractMessageSetVersion
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [WireTransferMessageSetV1](wiretransfermessagesetv1/)() | Menginisialisasi instance baru dari`WireTransferMessageSetV1` kelas. |
+| [WireTransferMessageSetV1](wiretransfermessagesetv1)() | Menginisialisasi sebuah instance baru dari kelas [`WireTransferMessageSetV1`](../wiretransfermessagesetv1). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [CanScheduled](../../aspose.finance.ofx.profile/wiretransfermessagesetv1/canscheduled/) { get; set; } | Mendapatkan atau menetapkan apakah mendukung transfer terjadwal. |
-| [DomesticTransferFee](../../aspose.finance.ofx.profile/wiretransfermessagesetv1/domestictransferfee/) { get; set; } | Mendapat atau menetapkan biaya standar untuk transfer kawat domestik. |
-| [InternationalTransferFee](../../aspose.finance.ofx.profile/wiretransfermessagesetv1/internationaltransferfee/) { get; set; } | Mendapatkan atau menetapkan biaya standar untuk transfer kawat internasional. |
-| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore/) { get; set; } | Mendapat atau menyetel[`MessageSetCore`](../abstractmessagesetversion/messagesetcore/) . |
-| [ProcessingDaysOffs](../../aspose.finance.ofx.profile/wiretransfermessagesetv1/processingdaysoffs/) { get; set; } | Mendapat atau menetapkan hari dalam seminggu saat tidak ada pemrosesan. |
-| [ProcessingEndTime](../../aspose.finance.ofx.profile/wiretransfermessagesetv1/processingendtime/) { get; set; } | Mendapat atau menyetel waktu hari pemrosesan hari itu berakhir. |
+| [CanScheduled](../../aspose.finance.ofx.profile/wiretransfermessagesetv1/canscheduled) { get; set; } | Mendapatkan atau mengatur apakah mendukung transfer terjadwal. |
+| [DomesticTransferFee](../../aspose.finance.ofx.profile/wiretransfermessagesetv1/domestictransferfee) { get; set; } | Mendapatkan atau mengatur biaya standar untuk transfer kawat domestik. |
+| [InternationalTransferFee](../../aspose.finance.ofx.profile/wiretransfermessagesetv1/internationaltransferfee) { get; set; } | Mendapatkan atau mengatur biaya standar untuk transfer kawat internasional. |
+| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | Mendapatkan atau mengatur [`MessageSetCore`](../abstractmessagesetversion/messagesetcore). |
+| [ProcessingDaysOffs](../../aspose.finance.ofx.profile/wiretransfermessagesetv1/processingdaysoffs) { get; set; } | Mendapatkan atau mengatur hari dalam seminggu ketika tidak ada pemrosesan. |
+| [ProcessingEndTime](../../aspose.finance.ofx.profile/wiretransfermessagesetv1/processingendtime) { get; set; } | Mendapatkan atau mengatur waktu pada hari tersebut ketika pemrosesan berakhir. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractMessageSetVersion](../abstractmessagesetversion/)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractMessageSetVersion](../abstractmessagesetversion)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

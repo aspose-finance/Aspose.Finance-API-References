@@ -1,24 +1,24 @@
 ---
-title: CreditCardStatementResponse.LedgerBalance
-second_title: Aspose.Finance untuk Referensi .NET API
-description: CreditCardStatementResponse Properti. Mendapat atau mengatur dariLedgerBalance .
+title: "LedgerBalance"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur from dari LedgerBalanceaspose.finance.ofx.creditcard/creditcardstatementresponse/ledgerbalance."
 type: docs
 weight: 110
 url: /id/net/aspose.finance.ofx.creditcard/creditcardstatementresponse/ledgerbalance/
 ---
 ## CreditCardStatementResponse.LedgerBalance property
 
-Mendapat atau mengatur dari`LedgerBalance` .
+Mendapatkan atau mengatur from dari `LedgerBalance`.
 
 ```csharp
 public LedgerBalance LedgerBalance { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LedgerBalance](../../../aspose.finance.ofx/ledgerbalance/)
-* class [CreditCardStatementResponse](../)
-* ruang nama [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [LedgerBalance](../../../aspose.finance.ofx/ledgerbalance)
+* class [CreditCardStatementResponse](../../creditcardstatementresponse)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

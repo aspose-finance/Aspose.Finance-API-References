@@ -1,24 +1,24 @@
 ---
-title: SignonRequest.MFAChallengeAnswers
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SignonRequest Properti. Mendapat atau menyetel koleksi dariMFAChallengeAnswer .
+title: "MFAChallengeAnswers"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi MFAChallengeAnsweraspose.finance.ofx.signon/mfachallengeanswer."
 type: docs
 weight: 130
 url: /id/net/aspose.finance.ofx.signon/signonrequest/mfachallengeanswers/
 ---
 ## SignonRequest.MFAChallengeAnswers property
 
-Mendapat atau menyetel koleksi dari[`MFAChallengeAnswer`](../../mfachallengeanswer/) .
+Mendapatkan atau mengatur koleksi [`MFAChallengeAnswer`](../../mfachallengeanswer).
 
 ```csharp
 public List<MFAChallengeAnswer> MFAChallengeAnswers { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [MFAChallengeAnswer](../../mfachallengeanswer/)
-* class [SignonRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Signon](../../signonrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [MFAChallengeAnswer](../../mfachallengeanswer)
+* class [SignonRequest](../../signonrequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../signonrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

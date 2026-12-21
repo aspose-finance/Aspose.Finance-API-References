@@ -1,24 +1,24 @@
 ---
-title: OpenOrderBuyOption.OptionBuyType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: OpenOrderBuyOption Properti. Mendapat atau menetapkan jenis pembelian.
+title: "OptionBuyType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur jenis pembelian."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.investment/openorderbuyoption/optionbuytype/
 ---
 ## OpenOrderBuyOption.OptionBuyType property
 
-Mendapat atau menetapkan jenis pembelian.
+Mendapatkan atau mengatur jenis pembelian.
 
 ```csharp
 public OptionBuyEnum OptionBuyType { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [OptionBuyEnum](../../optionbuyenum/)
-* class [OpenOrderBuyOption](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../openorderbuyoption/)
-* perakitan [Aspose.Finance](../../../)
+* enum [OptionBuyEnum](../../optionbuyenum)
+* class [OpenOrderBuyOption](../../openorderbuyoption)
+* namespace [Aspose.Finance.Ofx.Investment](../../openorderbuyoption)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

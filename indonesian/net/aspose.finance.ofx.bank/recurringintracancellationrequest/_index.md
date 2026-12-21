@@ -1,7 +1,7 @@
 ---
-title: Class RecurringIntraCancellationRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Bank.RecurringIntraCancellationRequest kelas. Kelas permintaan pembatalan transfer intrabank berulang.
+title: "RecurringIntraCancellationRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas permintaan pembatalan transfer intrabank berulang."
 type: docs
 weight: 530
 url: /id/net/aspose.finance.ofx.bank/recurringintracancellationrequest/
@@ -16,21 +16,21 @@ public class RecurringIntraCancellationRequest : AbstractRecurringIntraRequest
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [RecurringIntraCancellationRequest](recurringintracancellationrequest/)() | Menginisialisasi instance baru dari`RecurringIntraCancellationRequest` kelas. |
+| [RecurringIntraCancellationRequest](recurringintracancellationrequest)() | Menginisialisasi instance baru dari kelas [`RecurringIntraCancellationRequest`](../recurringintracancellationrequest). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [CancelPending](../../aspose.finance.ofx.bank/recurringintracancellationrequest/cancelpending/) { get; set; } | Mendapat atau menyetel tanda batal tertunda. Jika ya, server harus membatalkan semua transfer yang tertunda dan tidak muncul. Jika tidak, server harus membatalkan hanya model (dan transfer yang tidak muncul). |
-| [RecurringServerId](../../aspose.finance.ofx.bank/recurringintracancellationrequest/recurringserverid/) { get; set; } | Mendapat atau menyetel ID yang ditetapkan oleh server ke model yang dibatalkan. |
+| [CancelPending](../../aspose.finance.ofx.bank/recurringintracancellationrequest/cancelpending) { get; set; } | Mendapatkan atau mengatur flag pembatalan tertunda. Jika ya, server harus membatalkan semua transfer yang tertunda dan belum diproses. Jika tidak, server harus membatalkan hanya model (dan transfer yang belum diproses). |
+| [RecurringServerId](../../aspose.finance.ofx.bank/recurringintracancellationrequest/recurringserverid) { get; set; } | Mendapatkan atau mengatur ID yang diberikan oleh server kepada model yang dibatalkan. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractRecurringIntraRequest](../abstractrecurringintrarequest/)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractRecurringIntraRequest](../abstractrecurringintrarequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

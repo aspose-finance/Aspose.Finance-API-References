@@ -1,14 +1,14 @@
 ---
-title: Enum UnitType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Xbrl.UnitType enum. Jenis unit enum.
+title: "UnitType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum tipe satuan."
 type: docs
 weight: 8120
 url: /id/net/aspose.finance.xbrl/unittype/
 ---
 ## UnitType enumeration
 
-Jenis unit enum.
+Enum tipe satuan.
 
 ```csharp
 public enum UnitType
@@ -16,14 +16,14 @@ public enum UnitType
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| Measure | `0` | Mengukur jenis. |
-| Divide | `1` | Jenis pembagian. |
+| Measure | `0` | Tipe ukuran. |
+| Divide | `1` | Tipe pembagian. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

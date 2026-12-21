@@ -1,23 +1,23 @@
 ---
-title: Concept.NamespaceUri
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Concept Properti. Mendapat URI namespace dari konsep.
+title: "NamespaceUri"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan URI namespace dari konsep."
 type: docs
 weight: 80
 url: /id/net/aspose.finance.xbrl/concept/namespaceuri/
 ---
 ## Concept.NamespaceUri property
 
-Mendapat URI namespace dari konsep.
+Mendapatkan URI namespace dari konsep.
 
 ```csharp
 public string NamespaceUri { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Concept](../)
-* ruang nama [Aspose.Finance.Xbrl](../../concept/)
-* perakitan [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* namespace [Aspose.Finance.Xbrl](../../concept)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

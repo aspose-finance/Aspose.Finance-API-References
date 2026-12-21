@@ -1,23 +1,23 @@
 ---
-title: PresentmentListRequest.DueByDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentmentListRequest Properti. Mendapat atau menetapkan tanggal pelanggan meminta tagihan jatuh tempo pada atau sebelumnya.
+title: "DueByDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal di mana pelanggan meminta tagihan yang jatuh tempo pada atau sebelum tanggal tersebut."
 type: docs
 weight: 80
 url: /id/net/aspose.finance.ofx.billerdelivery/presentmentlistrequest/duebydate/
 ---
 ## PresentmentListRequest.DueByDate property
 
-Mendapat atau menetapkan tanggal pelanggan meminta tagihan jatuh tempo pada atau sebelumnya.
+Mendapatkan atau mengatur tanggal di mana pelanggan meminta tagihan yang jatuh tempo pada atau sebelum tanggal tersebut.
 
 ```csharp
 public string DueByDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PresentmentListRequest](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [PresentmentListRequest](../../presentmentlistrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

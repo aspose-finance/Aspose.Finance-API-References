@@ -1,23 +1,23 @@
 ---
-title: BillTableStructureRequest.BillDetailTableType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BillTableStructureRequest Properti. Mendapat atau mengatur jenis tabel yang strukturnya diminta.
+title: "BillDetailTableType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tipe tabel untuk mana struktur diminta."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.billerdelivery/billtablestructurerequest/billdetailtabletype/
 ---
 ## BillTableStructureRequest.BillDetailTableType property
 
-Mendapat atau mengatur jenis tabel yang strukturnya diminta.
+Mendapatkan atau mengatur tipe tabel untuk mana struktur diminta.
 
 ```csharp
 public string BillDetailTableType { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [BillTableStructureRequest](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../billtablestructurerequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [BillTableStructureRequest](../../billtablestructurerequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billtablestructurerequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

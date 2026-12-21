@@ -1,24 +1,24 @@
 ---
-title: DebtInfo.AssetClass
-second_title: Aspose.Finance untuk Referensi .NET API
-description: DebtInfo Properti. Mendapat atau menyetel kelas aset.
+title: "AssetClass"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur kelas aset."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.securitieslist/debtinfo/assetclass/
 ---
 ## DebtInfo.AssetClass property
 
-Mendapat atau menyetel kelas aset.
+Mendapatkan atau mengatur kelas aset.
 
 ```csharp
 public AssetClassEnum AssetClass { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [AssetClassEnum](../../assetclassenum/)
-* class [DebtInfo](../)
-* ruang nama [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo/)
-* perakitan [Aspose.Finance](../../../)
+* enum [AssetClassEnum](../../assetclassenum)
+* class [DebtInfo](../../debtinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

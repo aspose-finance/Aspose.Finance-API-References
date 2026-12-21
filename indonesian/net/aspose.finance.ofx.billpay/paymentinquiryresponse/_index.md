@@ -1,14 +1,14 @@
 ---
-title: Class PaymentInquiryResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.BillPay.PaymentInquiryResponse kelas. Kelas respons pertanyaan status pembayaran.
+title: "PaymentInquiryResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas respons penyelidikan status pembayaran."
 type: docs
 weight: 1090
 url: /id/net/aspose.finance.ofx.billpay/paymentinquiryresponse/
 ---
 ## PaymentInquiryResponse class
 
-Kelas respons pertanyaan status pembayaran.
+Kelas respons penyelidikan status pembayaran.
 
 ```csharp
 public class PaymentInquiryResponse
@@ -16,21 +16,21 @@ public class PaymentInquiryResponse
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [PaymentInquiryResponse](paymentinquiryresponse/)() | Menginisialisasi instance baru dari`PaymentInquiryResponse` kelas. |
+| [PaymentInquiryResponse](paymentinquiryresponse)() | Menginisialisasi instance baru dari kelas [`PaymentInquiryResponse`](../paymentinquiryresponse). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [CheckNumber](../../aspose.finance.ofx.billpay/paymentinquiryresponse/checknumber/) { get; set; } | Mendapat atau menyetel nomor cek yang ditetapkan oleh server untuk pembayaran ini. |
-| [PaymentProcessingStatus](../../aspose.finance.ofx.billpay/paymentinquiryresponse/paymentprocessingstatus/) { get; set; } | Mendapat atau menyetel[`PaymentProcessingStatus`](./paymentprocessingstatus/) . |
-| [ServerId](../../aspose.finance.ofx.billpay/paymentinquiryresponse/serverid/) { get; set; } | Mendapat atau menyetel ID yang ditetapkan oleh server untuk pembayaran yang diminta. |
+| [CheckNumber](../../aspose.finance.ofx.billpay/paymentinquiryresponse/checknumber) { get; set; } | Mendapatkan atau mengatur nomor cek yang diberikan oleh server untuk pembayaran ini. |
+| [PaymentProcessingStatus](../../aspose.finance.ofx.billpay/paymentinquiryresponse/paymentprocessingstatus) { get; set; } | Mendapatkan atau mengatur [`PaymentProcessingStatus`](./paymentprocessingstatus). |
+| [ServerId](../../aspose.finance.ofx.billpay/paymentinquiryresponse/serverid) { get; set; } | Mendapatkan atau mengatur ID yang diberikan oleh server untuk pembayaran yang sedang dipertanyakan. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: GeneralSecurityInfo.GeneralSecurityInfo
-second_title: Aspose.Finance untuk Referensi .NET API
-description: GeneralSecurityInfo konstruktor. Menginisialisasi instance baru dariGeneralSecurityInfo kelas.
+title: "GeneralSecurityInfo"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas GeneralSecurityInfoaspose.finance.ofx.securitieslist/generalsecurityinfo."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.securitieslist/generalsecurityinfo/generalsecurityinfo/
 ---
 ## GeneralSecurityInfo constructor
 
-Menginisialisasi instance baru dari[`GeneralSecurityInfo`](../) kelas.
+Menginisialisasi instance baru dari kelas [`GeneralSecurityInfo`](../../generalsecurityinfo).
 
 ```csharp
 public GeneralSecurityInfo()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [GeneralSecurityInfo](../)
-* ruang nama [Aspose.Finance.Ofx.SecuritiesList](../../generalsecurityinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [GeneralSecurityInfo](../../generalsecurityinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../generalsecurityinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class BuyDebt
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Investment.BuyDebt kelas. Kelas transaksi beli utang investasi.
+title: "BuyDebt"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas transaksi pembelian utang investasi."
 type: docs
 weight: 2680
 url: /id/net/aspose.finance.ofx.investment/buydebt/
 ---
 ## BuyDebt class
 
-Kelas transaksi beli utang investasi.
+Kelas transaksi pembelian utang investasi.
 
 ```csharp
 public class BuyDebt : AbstractInvestmentBuyTransaction
@@ -16,21 +16,21 @@ public class BuyDebt : AbstractInvestmentBuyTransaction
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BuyDebt](buydebt/)() | Menginisialisasi instance baru dari`BuyDebt` kelas. |
+| [BuyDebt](buydebt)() | Menginisialisasi instance baru dari kelas [`BuyDebt`](../buydebt). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [AccruedInterest](../../aspose.finance.ofx.investment/buydebt/accruedinterest/) { get; set; } | Mendapat atau menetapkan bunga akrual. |
-| [InvestmentBuy](../../aspose.finance.ofx.investment/abstractinvestmentbuytransaction/investmentbuy/) { get; set; } | Mendapat atau menyetel[`InvestmentBuy`](../abstractinvestmentbuytransaction/investmentbuy/) . |
+| [AccruedInterest](../../aspose.finance.ofx.investment/buydebt/accruedinterest) { get; set; } | Mendapatkan atau mengatur bunga yang terakumulasi. |
+| [InvestmentBuy](../../aspose.finance.ofx.investment/abstractinvestmentbuytransaction/investmentbuy) { get; set; } | Mendapatkan atau mengatur [`InvestmentBuy`](../abstractinvestmentbuytransaction/investmentbuy). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractInvestmentBuyTransaction](../abstractinvestmentbuytransaction/)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractInvestmentBuyTransaction](../abstractinvestmentbuytransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: LoanPaymentAmount.LateFeeAmount
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LoanPaymentAmount Properti. Mendapatkan atau menetapkan biaya keterlambatan.
+title: "LateFeeAmount"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur biaya keterlambatan."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx/loanpaymentamount/latefeeamount/
 ---
 ## LoanPaymentAmount.LateFeeAmount property
 
-Mendapatkan atau menetapkan biaya keterlambatan.
+Mendapatkan atau mengatur biaya keterlambatan.
 
 ```csharp
 public string LateFeeAmount { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LoanPaymentAmount](../)
-* ruang nama [Aspose.Finance.Ofx](../../loanpaymentamount/)
-* perakitan [Aspose.Finance](../../../)
+* class [LoanPaymentAmount](../../loanpaymentamount)
+* namespace [Aspose.Finance.Ofx](../../loanpaymentamount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

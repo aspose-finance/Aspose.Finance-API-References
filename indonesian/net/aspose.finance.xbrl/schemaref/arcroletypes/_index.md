@@ -1,24 +1,24 @@
 ---
-title: SchemaRef.ArcroleTypes
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SchemaRef Properti. Mendapat koleksiArcroleType objek dalam skema.
+title: "ArcroleTypes"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan koleksi objek ArcroleTypeaspose.finance.xbrl/arcroletype dalam skema."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.xbrl/schemaref/arcroletypes/
 ---
 ## SchemaRef.ArcroleTypes property
 
-Mendapat koleksi[`ArcroleType`](../../arcroletype/) objek dalam skema.
+Mendapatkan koleksi objek [`ArcroleType`](../../arcroletype) dalam skema.
 
 ```csharp
 public List<ArcroleType> ArcroleTypes { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ArcroleType](../../arcroletype/)
-* class [SchemaRef](../)
-* ruang nama [Aspose.Finance.Xbrl](../../schemaref/)
-* perakitan [Aspose.Finance](../../../)
+* class [ArcroleType](../../arcroletype)
+* class [SchemaRef](../../schemaref)
+* namespace [Aspose.Finance.Xbrl](../../schemaref)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

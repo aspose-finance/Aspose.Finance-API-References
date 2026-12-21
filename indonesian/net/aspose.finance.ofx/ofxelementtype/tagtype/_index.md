@@ -1,23 +1,23 @@
 ---
-title: OfxElementType.TagType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: OfxElementType Properti. Mendapat atau menetapkan jenis OFX apa pun yang ditentukan tanggal jumlah dll. atau format standar untuk menentukan bidang alfa atau numerik.
+title: "TagType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tipe OFX apa pun yang didefinisikan, tanggal, jumlah, dll., atau format standar untuk mendefinisikan bidang alfanumerik atau numerik."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx/ofxelementtype/tagtype/
 ---
 ## OfxElementType.TagType property
 
-Mendapat atau menetapkan jenis OFX apa pun yang ditentukan (tanggal, jumlah, dll.) atau format standar untuk menentukan bidang alfa atau numerik.
+Mendapatkan atau mengatur tipe OFX apa pun yang didefinisikan (tanggal, jumlah, dll.) atau format standar untuk mendefinisikan bidang alfanumerik atau numerik.
 
 ```csharp
 public string TagType { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [OfxElementType](../)
-* ruang nama [Aspose.Finance.Ofx](../../ofxelementtype/)
-* perakitan [Aspose.Finance](../../../)
+* class [OfxElementType](../../ofxelementtype)
+* namespace [Aspose.Finance.Ofx](../../ofxelementtype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: AccountInfoRequest.AccountUpdateDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: AccountInfoRequest Properti. Mendapat atau mengatur tanggal dan waktu pembaruan terakhir untuk informasi akun di server.
+title: "AccountUpdateDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal dan waktu pembaruan terakhir informasi akun di server."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx/accountinforequest/accountupdatedate/
 ---
 ## AccountInfoRequest.AccountUpdateDate property
 
-Mendapat atau mengatur tanggal dan waktu pembaruan terakhir untuk informasi akun di server.
+Mendapatkan atau mengatur tanggal dan waktu pembaruan terakhir informasi akun di server.
 
 ```csharp
 public string AccountUpdateDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AccountInfoRequest](../)
-* ruang nama [Aspose.Finance.Ofx](../../accountinforequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [AccountInfoRequest](../../accountinforequest)
+* namespace [Aspose.Finance.Ofx](../../accountinforequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: BuyStock.BuyStock
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BuyStock konstruktor. Menginisialisasi instance baru dariBuyStock kelas.
+title: "BuyStock"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas BuyStockaspose.finance.ofx.investment/buystock."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.investment/buystock/buystock/
 ---
 ## BuyStock constructor
 
-Menginisialisasi instance baru dari[`BuyStock`](../) kelas.
+Menginisialisasi instance baru dari kelas [`BuyStock`](../../buystock).
 
 ```csharp
 public BuyStock()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [BuyStock](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../buystock/)
-* perakitan [Aspose.Finance](../../../)
+* class [BuyStock](../../buystock)
+* namespace [Aspose.Finance.Ofx.Investment](../../buystock)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

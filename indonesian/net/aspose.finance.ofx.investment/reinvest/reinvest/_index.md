@@ -1,23 +1,23 @@
 ---
-title: Reinvest.Reinvest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Reinvest konstruktor. Menginisialisasi instance baru dariReinvest kelas.
+title: "Reinvestasi"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas Reinvestaspose.finance.ofx.investment/reinvest."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.investment/reinvest/reinvest/
 ---
 ## Reinvest constructor
 
-Menginisialisasi instance baru dari[`Reinvest`](../) kelas.
+Menginisialisasi instance baru dari kelas [`Reinvest`](../../reinvest).
 
 ```csharp
 public Reinvest()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Reinvest](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../reinvest/)
-* perakitan [Aspose.Finance](../../../)
+* class [Reinvest](../../reinvest)
+* namespace [Aspose.Finance.Ofx.Investment](../../reinvest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

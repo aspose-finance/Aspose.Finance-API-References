@@ -1,23 +1,23 @@
 ---
-title: FindBillerRequest.PostalCode
-second_title: Aspose.Finance untuk Referensi .NET API
-description: FindBillerRequest Properti. Mendapat atau menyetel kode pos tagihan.
+title: "KodePos"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur kode pos penagih."
 type: docs
 weight: 110
 url: /id/net/aspose.finance.ofx.billerdirectory/findbillerrequest/postalcode/
 ---
 ## FindBillerRequest.PostalCode property
 
-Mendapat atau menyetel kode pos tagihan.
+Mendapatkan atau mengatur kode pos penagih.
 
 ```csharp
 public string PostalCode { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [FindBillerRequest](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [FindBillerRequest](../../findbillerrequest)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: Class YearToDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Investment.YearToDate kelas. Kontribusi hingga saat ini untuk tahun kalender ini.
+title: "YearToDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kontribusi hingga saat ini untuk tahun kalender ini."
 type: docs
 weight: 3620
 url: /id/net/aspose.finance.ofx.investment/yeartodate/
@@ -16,23 +16,23 @@ public class YearToDate
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [YearToDate](yeartodate/)() | Menginisialisasi instance baru dari`YearToDate` kelas. |
+| [YearToDate](yeartodate)() | Menginisialisasi instance baru dari kelas [`YearToDate`](../yeartodate). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Contributions](../../aspose.finance.ofx.investment/yeartodate/contributions/) { get; set; } | Mendapat atau menyetel[`Contributions`](./contributions/) . |
-| [Earnings](../../aspose.finance.ofx.investment/yeartodate/earnings/) { get; set; } | Mendapat atau menyetel[`Earnings`](./earnings/) . |
-| [EndDate](../../aspose.finance.ofx.investment/yeartodate/enddate/) { get; set; } | Mendapat atau menyetel tanggal akhir untuk informasi tahun-ke-tanggal ini. |
-| [StartDate](../../aspose.finance.ofx.investment/yeartodate/startdate/) { get; set; } | Mendapatkan atau menetapkan tanggal mulai untuk tahun kalender ini. |
-| [Withdrawals](../../aspose.finance.ofx.investment/yeartodate/withdrawals/) { get; set; } | Mendapat atau menyetel[`Withdrawals`](./withdrawals/) . |
+| [Contributions](../../aspose.finance.ofx.investment/yeartodate/contributions) { get; set; } | Mendapatkan atau mengatur [`Contributions`](./contributions). |
+| [Earnings](../../aspose.finance.ofx.investment/yeartodate/earnings) { get; set; } | Mendapatkan atau mengatur [`Earnings`](./earnings). |
+| [EndDate](../../aspose.finance.ofx.investment/yeartodate/enddate) { get; set; } | Mendapatkan atau mengatur tanggal akhir untuk informasi year-to-date ini. |
+| [StartDate](../../aspose.finance.ofx.investment/yeartodate/startdate) { get; set; } | Mendapatkan atau mengatur tanggal mulai untuk tahun kalender ini. |
+| [Withdrawals](../../aspose.finance.ofx.investment/yeartodate/withdrawals) { get; set; } | Mendapatkan atau mengatur [`Withdrawals`](./withdrawals). |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

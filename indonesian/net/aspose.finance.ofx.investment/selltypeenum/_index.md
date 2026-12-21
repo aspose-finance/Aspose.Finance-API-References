@@ -1,14 +1,14 @@
 ---
-title: Enum SellTypeEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Investment.SellTypeEnum enum. Jenis jual enum.
+title: "SellTypeEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum tipe penjualan."
 type: docs
 weight: 3550
 url: /id/net/aspose.finance.ofx.investment/selltypeenum/
 ---
 ## SellTypeEnum enumeration
 
-Jenis jual enum.
+Enum tipe penjualan.
 
 ```csharp
 public enum SellTypeEnum
@@ -16,14 +16,14 @@ public enum SellTypeEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
 | SELL | `0` | Jual |
 | SELLSHORT | `1` | Jual Pendek |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

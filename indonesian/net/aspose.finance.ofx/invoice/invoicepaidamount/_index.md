@@ -1,23 +1,23 @@
 ---
-title: Invoice.InvoicePaidAmount
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Invoice Properti. Mendapat atau menetapkan jumlah tagihan yang dibayar
+title: "InvoicePaidAmount"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur jumlah faktur yang dibayar"
 type: docs
 weight: 70
 url: /id/net/aspose.finance.ofx/invoice/invoicepaidamount/
 ---
 ## Invoice.InvoicePaidAmount property
 
-Mendapat atau menetapkan jumlah tagihan yang dibayar
+Mendapatkan atau mengatur jumlah faktur yang dibayar
 
 ```csharp
 public string InvoicePaidAmount { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Invoice](../)
-* ruang nama [Aspose.Finance.Ofx](../../invoice/)
-* perakitan [Aspose.Finance](../../../)
+* class [Invoice](../../invoice)
+* namespace [Aspose.Finance.Ofx](../../invoice)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

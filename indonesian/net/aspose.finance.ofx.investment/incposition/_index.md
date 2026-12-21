@@ -1,14 +1,14 @@
 ---
-title: Class IncPosition
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Investment.IncPosition kelas. Sertakan posisi investasi sebagai tanggapan.
+title: "IncPosition"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Sertakan posisi investasi dalam respons."
 type: docs
 weight: 2860
 url: /id/net/aspose.finance.ofx.investment/incposition/
 ---
 ## IncPosition class
 
-Sertakan posisi investasi sebagai tanggapan.
+Sertakan posisi investasi dalam respons.
 
 ```csharp
 public class IncPosition
@@ -16,20 +16,20 @@ public class IncPosition
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [IncPosition](incposition/)() | Menginisialisasi instance baru dari`IncPosition` kelas. |
+| [IncPosition](incposition)() | Menginisialisasi instance baru dari [`IncPosition`](../incposition) kelas. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [DateAsOf](../../aspose.finance.ofx.investment/incposition/dateasof/) { get; set; } | Mendapatkan atau menetapkan tanggal pengiriman posisi. |
-| [Include](../../aspose.finance.ofx.investment/incposition/include/) { get; set; } | Mendapat atau mengatur apakah akan menyertakan posisi dalam unduhan pernyataan. |
+| [DateAsOf](../../aspose.finance.ofx.investment/incposition/dateasof) { get; set; } | Mendapatkan atau mengatur tanggal yang posisi harus dikirimkan. |
+| [Include](../../aspose.finance.ofx.investment/incposition/include) { get; set; } | Mendapatkan atau mengatur apakah posisi termasuk dalam unduhan pernyataan. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

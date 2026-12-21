@@ -1,24 +1,24 @@
 ---
-title: SignupRequestMessageSetV1.AccountInfoTransactionRequests
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SignupRequestMessageSetV1 Properti. Mendapat atau menyetel koleksi dariAccountInfoTransactionRequest .
+title: "AccountInfoTransactionRequests"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi AccountInfoTransactionRequestaspose.finance.ofx.signup/accountinfotransactionrequest."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx/signuprequestmessagesetv1/accountinfotransactionrequests/
 ---
 ## SignupRequestMessageSetV1.AccountInfoTransactionRequests property
 
-Mendapat atau menyetel koleksi dari[`AccountInfoTransactionRequest`](../../../aspose.finance.ofx.signup/accountinfotransactionrequest/) .
+Mendapatkan atau mengatur koleksi [`AccountInfoTransactionRequest`](../../../aspose.finance.ofx.signup/accountinfotransactionrequest).
 
 ```csharp
 public List<AccountInfoTransactionRequest> AccountInfoTransactionRequests { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AccountInfoTransactionRequest](../../../aspose.finance.ofx.signup/accountinfotransactionrequest/)
-* class [SignupRequestMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx](../../signuprequestmessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [AccountInfoTransactionRequest](../../../aspose.finance.ofx.signup/accountinfotransactionrequest)
+* class [SignupRequestMessageSetV1](../../signuprequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../signuprequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,24 +1,24 @@
 ---
-title: SignupMessageSetV1.WebEnroll
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SignupMessageSetV1 Properti. Mendapat atau menyetelWebEnroll .
+title: "WebEnroll"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur WebEnrollaspose.finance.ofx.profile/signupmessagesetv1/webenroll."
 type: docs
 weight: 70
 url: /id/net/aspose.finance.ofx.profile/signupmessagesetv1/webenroll/
 ---
 ## SignupMessageSetV1.WebEnroll property
 
-Mendapat atau menyetel`WebEnroll` .
+Mendapatkan atau mengatur `WebEnroll`.
 
 ```csharp
 public WebEnroll WebEnroll { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [WebEnroll](../../webenroll/)
-* class [SignupMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../signupmessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [WebEnroll](../../webenroll)
+* class [SignupMessageSetV1](../../signupmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../signupmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

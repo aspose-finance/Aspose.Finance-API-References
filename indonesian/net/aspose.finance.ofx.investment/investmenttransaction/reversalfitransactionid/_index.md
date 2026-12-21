@@ -1,23 +1,23 @@
 ---
-title: InvestmentTransaction.ReversalFITransactionId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentTransaction Properti. Mendapat atau menetapkan id transaksi pembalikan.
+title: "ReversalFITransactionId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur ID transaksi pembalikan."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.investment/investmenttransaction/reversalfitransactionid/
 ---
 ## InvestmentTransaction.ReversalFITransactionId property
 
-Mendapat atau menetapkan id transaksi pembalikan.
+Mendapatkan atau mengatur ID transaksi pembalikan.
 
 ```csharp
 public string ReversalFITransactionId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InvestmentTransaction](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../investmenttransaction/)
-* perakitan [Aspose.Finance](../../../)
+* class [InvestmentTransaction](../../investmenttransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmenttransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

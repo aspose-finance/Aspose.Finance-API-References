@@ -1,23 +1,23 @@
 ---
-title: Item.Decimals
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Item Properti. Mendapat atau menetapkan desimal.
+title: "Decimals"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur desimal."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.xbrl/item/decimals/
 ---
 ## Item.Decimals property
 
-Mendapat atau menetapkan desimal.
+Mendapatkan atau mengatur desimal.
 
 ```csharp
 public int Decimals { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Item](../)
-* ruang nama [Aspose.Finance.Xbrl](../../item/)
-* perakitan [Aspose.Finance](../../../)
+* class [Item](../../item)
+* namespace [Aspose.Finance.Xbrl](../../item)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

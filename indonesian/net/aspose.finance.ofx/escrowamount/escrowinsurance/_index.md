@@ -1,23 +1,23 @@
 ---
-title: EscrowAmount.EscrowInsurance
-second_title: Aspose.Finance untuk Referensi .NET API
-description: EscrowAmount Properti. Mendapat atau menetapkan jumlah asuransi yang disisihkan di Escrow.
+title: "EscrowInsurance"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur jumlah asuransi yang disisihkan dalam Escrow."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx/escrowamount/escrowinsurance/
 ---
 ## EscrowAmount.EscrowInsurance property
 
-Mendapat atau menetapkan jumlah asuransi yang disisihkan di Escrow.
+Mendapatkan atau mengatur jumlah asuransi yang disisihkan dalam Escrow.
 
 ```csharp
 public string EscrowInsurance { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [EscrowAmount](../)
-* ruang nama [Aspose.Finance.Ofx](../../escrowamount/)
-* perakitan [Aspose.Finance](../../../)
+* class [EscrowAmount](../../escrowamount)
+* namespace [Aspose.Finance.Ofx](../../escrowamount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

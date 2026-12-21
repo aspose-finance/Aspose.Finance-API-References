@@ -1,23 +1,23 @@
 ---
-title: Adjustment.Adjustment
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Adjustment konstruktor. Menginisialisasi instance baru dariAdjustment kelas.
+title: "Penyesuaian"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi sebuah instance baru dari Adjustmentaspose.finance.ofx/adjustment class."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx/adjustment/adjustment/
 ---
 ## Adjustment constructor
 
-Menginisialisasi instance baru dari[`Adjustment`](../) kelas.
+Menginisialisasi sebuah instance baru dari [`Adjustment`](../../adjustment) class.
 
 ```csharp
 public Adjustment()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Adjustment](../)
-* ruang nama [Aspose.Finance.Ofx](../../adjustment/)
-* perakitan [Aspose.Finance](../../../)
+* class [Adjustment](../../adjustment)
+* namespace [Aspose.Finance.Ofx](../../adjustment)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

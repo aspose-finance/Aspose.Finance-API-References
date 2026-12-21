@@ -1,23 +1,23 @@
 ---
-title: LoanPaymentAmount.PaymentAmount
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LoanPaymentAmount Properti. Mendapat atau menetapkan jumlah pembayaran pinjaman berikutnya.
+title: "PaymentAmount"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur jumlah pembayaran pinjaman berikutnya."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx/loanpaymentamount/paymentamount/
 ---
 ## LoanPaymentAmount.PaymentAmount property
 
-Mendapat atau menetapkan jumlah pembayaran pinjaman berikutnya.
+Mendapatkan atau mengatur jumlah pembayaran pinjaman berikutnya.
 
 ```csharp
 public string PaymentAmount { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LoanPaymentAmount](../)
-* ruang nama [Aspose.Finance.Ofx](../../loanpaymentamount/)
-* perakitan [Aspose.Finance](../../../)
+* class [LoanPaymentAmount](../../loanpaymentamount)
+* namespace [Aspose.Finance.Ofx](../../loanpaymentamount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: FootnoteLink.FootnoteLink
-second_title: Aspose.Finance untuk Referensi .NET API
-description: FootnoteLink konstruktor. Menginisialisasi instance baru dariFootnoteLink kelas.
+title: "FootnoteLink"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas FootnoteLinkaspose.finance.xbrl/footnotelink."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.xbrl/footnotelink/footnotelink/
 ---
 ## FootnoteLink constructor
 
-Menginisialisasi instance baru dari[`FootnoteLink`](../) kelas.
+Menginisialisasi instance baru dari kelas [`FootnoteLink`](../../footnotelink).
 
 ```csharp
 public FootnoteLink()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [FootnoteLink](../)
-* ruang nama [Aspose.Finance.Xbrl](../../footnotelink/)
-* perakitan [Aspose.Finance](../../../)
+* class [FootnoteLink](../../footnotelink)
+* namespace [Aspose.Finance.Xbrl](../../footnotelink)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

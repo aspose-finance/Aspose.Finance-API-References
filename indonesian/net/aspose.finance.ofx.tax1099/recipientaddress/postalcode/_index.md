@@ -1,23 +1,23 @@
 ---
-title: RecipientAddress.PostalCode
-second_title: Aspose.Finance untuk Referensi .NET API
-description: RecipientAddress Properti. Mendapat atau menetapkan kode pos penerima.
+title: "KodePos"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur kode pos penerima."
 type: docs
 weight: 80
 url: /id/net/aspose.finance.ofx.tax1099/recipientaddress/postalcode/
 ---
 ## RecipientAddress.PostalCode property
 
-Mendapat atau menetapkan kode pos penerima.
+Mendapatkan atau mengatur kode pos penerima.
 
 ```csharp
 public string PostalCode { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [RecipientAddress](../)
-* ruang nama [Aspose.Finance.Ofx.Tax1099](../../recipientaddress/)
-* perakitan [Aspose.Finance](../../../)
+* class [RecipientAddress](../../recipientaddress)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../recipientaddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

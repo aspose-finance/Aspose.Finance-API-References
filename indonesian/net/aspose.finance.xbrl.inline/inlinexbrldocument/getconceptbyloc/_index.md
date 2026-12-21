@@ -1,33 +1,33 @@
 ---
-title: InlineXbrlDocument.GetConceptByLoc
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InlineXbrlDocument metode. Mendapat konsep dari locator.
+title: "GetConceptByLoc"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan konsep berdasarkan penentu."
 type: docs
 weight: 190
 url: /id/net/aspose.finance.xbrl.inline/inlinexbrldocument/getconceptbyloc/
 ---
 ## InlineXbrlDocument.GetConceptByLoc method
 
-Mendapat konsep dari locator.
+Mendapatkan konsep berdasarkan penentu.
 
 ```csharp
 public Concept GetConceptByLoc(Loc loc)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| loc | Loc | Pencari lokasi |
+| loc | Loc | Penunjuk |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
 Konsep.
 
-### Lihat juga
+### Lihat Juga
 
-* class [Concept](../../../aspose.finance.xbrl/concept/)
-* class [Loc](../../../aspose.finance.xbrl/loc/)
-* class [InlineXbrlDocument](../)
-* ruang nama [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* perakitan [Aspose.Finance](../../../)
+* class [Concept](../../../aspose.finance.xbrl/concept)
+* class [Loc](../../../aspose.finance.xbrl/loc)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

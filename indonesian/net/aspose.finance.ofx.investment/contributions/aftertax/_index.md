@@ -1,23 +1,23 @@
 ---
-title: Contributions.AfterTax
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Contributions Properti. Mendapat atau menetapkan kontribusi setelah pajak.
+title: "AfterTax"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur kontribusi setelah pajak."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.investment/contributions/aftertax/
 ---
 ## Contributions.AfterTax property
 
-Mendapat atau menetapkan kontribusi setelah pajak.
+Mendapatkan atau mengatur kontribusi setelah pajak.
 
 ```csharp
 public string AfterTax { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Contributions](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../contributions/)
-* perakitan [Aspose.Finance](../../../)
+* class [Contributions](../../contributions)
+* namespace [Aspose.Finance.Ofx.Investment](../../contributions)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

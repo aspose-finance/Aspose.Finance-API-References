@@ -1,23 +1,23 @@
 ---
-title: InlineNonfraction.Precision
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InlineNonfraction Properti. Mendapat atau menyetel presisi dariInlineNonfraction .
+title: "Precision"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur presisi dari InlineNonfractionaspose.finance.xbrl.inline/inlinenonfraction."
 type: docs
 weight: 70
 url: /id/net/aspose.finance.xbrl.inline/inlinenonfraction/precision/
 ---
 ## InlineNonfraction.Precision property
 
-Mendapat atau menyetel presisi dari[`InlineNonfraction`](../) .
+Mendapatkan atau mengatur presisi dari [`InlineNonfraction`](../../inlinenonfraction).
 
 ```csharp
 public int Precision { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InlineNonfraction](../)
-* ruang nama [Aspose.Finance.Xbrl.Inline](../../inlinenonfraction/)
-* perakitan [Aspose.Finance](../../../)
+* class [InlineNonfraction](../../inlinenonfraction)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinenonfraction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

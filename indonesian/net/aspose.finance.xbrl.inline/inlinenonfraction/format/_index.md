@@ -1,23 +1,23 @@
 ---
-title: InlineNonfraction.Format
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InlineNonfraction Properti. Mendapat atau mengatur format dariInlineNonfraction .
+title: "Format"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur format dari InlineNonfractionaspose.finance.xbrl.inline/inlinenonfraction."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.xbrl.inline/inlinenonfraction/format/
 ---
 ## InlineNonfraction.Format property
 
-Mendapat atau mengatur format dari[`InlineNonfraction`](../) .
+Mendapatkan atau mengatur format dari [`InlineNonfraction`](../../inlinenonfraction).
 
 ```csharp
 public XmlQualifiedName Format { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InlineNonfraction](../)
-* ruang nama [Aspose.Finance.Xbrl.Inline](../../inlinenonfraction/)
-* perakitan [Aspose.Finance](../../../)
+* class [InlineNonfraction](../../inlinenonfraction)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinenonfraction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

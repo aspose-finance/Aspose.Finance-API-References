@@ -1,23 +1,23 @@
 ---
-title: StatementTransaction.StandardIndustrialCode
-second_title: Aspose.Finance untuk Referensi .NET API
-description: StatementTransaction Properti. Mendapat atau menetapkan Kode Industri Standar.
+title: "StandardIndustrialCode"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur Standard Industrial Code."
 type: docs
 weight: 200
 url: /id/net/aspose.finance.ofx/statementtransaction/standardindustrialcode/
 ---
 ## StatementTransaction.StandardIndustrialCode property
 
-Mendapat atau menetapkan Kode Industri Standar.
+Mendapatkan atau mengatur Standard Industrial Code.
 
 ```csharp
 public string StandardIndustrialCode { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [StatementTransaction](../)
-* ruang nama [Aspose.Finance.Ofx](../../statementtransaction/)
-* perakitan [Aspose.Finance](../../../)
+* class [StatementTransaction](../../statementtransaction)
+* namespace [Aspose.Finance.Ofx](../../statementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

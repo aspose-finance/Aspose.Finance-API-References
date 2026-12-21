@@ -1,7 +1,7 @@
 ---
-title: Class ImageRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Image.ImageRequest kelas. Kelas permintaan gambar.
+title: "ImageRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas permintaan gambar."
 type: docs
 weight: 2290
 url: /id/net/aspose.finance.ofx.image/imagerequest/
@@ -16,19 +16,19 @@ public class ImageRequest
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ImageRequest](imagerequest/)() | Menginisialisasi instance baru dari`ImageRequest` kelas. |
+| [ImageRequest](imagerequest)() | Menginisialisasi instance baru dari kelas [`ImageRequest`](../imagerequest). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ImageRef](../../aspose.finance.ofx.image/imagerequest/imageref/) { get; set; } | Mendapat atau menyetel pengidentifikasi gambar. |
+| [ImageRef](../../aspose.finance.ofx.image/imagerequest/imageref) { get; set; } | Mendapatkan atau mengatur pengidentifikasi gambar. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Image](../../aspose.finance.ofx.image/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Image](../../aspose.finance.ofx.image)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

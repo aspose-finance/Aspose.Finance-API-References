@@ -1,24 +1,24 @@
 ---
-title: InlineReferences.LinkbaseRefCollection
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InlineReferences Properti. MendapatkanLinkbaseRefCollection dalamInlineReferences .
+title: "LinkbaseRefCollection"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan LinkbaseRefCollectionaspose.finance.xbrl.inline/inlinereferences/linkbaserefcollection di InlineReferencesaspose.finance.xbrl.inline/inlinereferences."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.xbrl.inline/inlinereferences/linkbaserefcollection/
 ---
 ## InlineReferences.LinkbaseRefCollection property
 
-Mendapatkan`LinkbaseRefCollection` dalam[`InlineReferences`](../) .
+Mendapatkan `LinkbaseRefCollection` di [`InlineReferences`](../../inlinereferences).
 
 ```csharp
 public LinkbaseRefCollection LinkbaseRefCollection { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LinkbaseRefCollection](../../../aspose.finance.xbrl/linkbaserefcollection/)
-* class [InlineReferences](../)
-* ruang nama [Aspose.Finance.Xbrl.Inline](../../inlinereferences/)
-* perakitan [Aspose.Finance](../../../)
+* class [LinkbaseRefCollection](../../../aspose.finance.xbrl/linkbaserefcollection)
+* class [InlineReferences](../../inlinereferences)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinereferences)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

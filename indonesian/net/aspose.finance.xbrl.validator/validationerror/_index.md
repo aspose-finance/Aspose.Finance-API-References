@@ -1,7 +1,7 @@
 ---
-title: Class ValidationError
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Xbrl.Validator.ValidationError kelas. kelas ini untuk kelas dasar kesalahan terkait validasi.
+title: "ValidationError"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "kelas ini untuk kelas dasar kesalahan terkait validasi."
 type: docs
 weight: 8200
 url: /id/net/aspose.finance.xbrl.validator/validationerror/
@@ -16,14 +16,14 @@ public abstract class ValidationError
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Code](../../aspose.finance.xbrl.validator/validationerror/code/) { get; } | Mendapat kode error validasi. |
-| [Message](../../aspose.finance.xbrl.validator/validationerror/message/) { get; } | Mendapat pesan kesalahan. |
+| [Code](../../aspose.finance.xbrl.validator/validationerror/code) { get; } | Mendapatkan kode kesalahan validasi. |
+| [Message](../../aspose.finance.xbrl.validator/validationerror/message) { get; } | Mendapatkan pesan kesalahan. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Xbrl.Validator](../../aspose.finance.xbrl.validator/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl.Validator](../../aspose.finance.xbrl.validator)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

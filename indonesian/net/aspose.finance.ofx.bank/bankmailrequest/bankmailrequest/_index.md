@@ -1,23 +1,23 @@
 ---
-title: BankMailRequest.BankMailRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BankMailRequest konstruktor. Menginisialisasi instance baru dariBankMailRequest kelas.
+title: "BankMailRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas BankMailRequestaspose.finance.ofx.bank/bankmailrequest."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.bank/bankmailrequest/bankmailrequest/
 ---
 ## BankMailRequest constructor
 
-Menginisialisasi instance baru dari[`BankMailRequest`](../) kelas.
+Menginisialisasi instance baru dari kelas [`BankMailRequest`](../../bankmailrequest).
 
 ```csharp
 public BankMailRequest()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [BankMailRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../bankmailrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [BankMailRequest](../../bankmailrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../bankmailrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

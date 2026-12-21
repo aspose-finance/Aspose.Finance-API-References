@@ -1,14 +1,14 @@
 ---
-title: Class SecurityListMessageSet
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Profile.SecurityListMessageSet kelas. Kumpulan pesan informasi keamanan.
+title: "SecurityListMessageSet"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Set pesan informasi keamanan."
 type: docs
 weight: 4770
 url: /id/net/aspose.finance.ofx.profile/securitylistmessageset/
 ---
 ## SecurityListMessageSet class
 
-Kumpulan pesan informasi keamanan.
+Set pesan informasi keamanan.
 
 ```csharp
 public class SecurityListMessageSet : AbstractMessageSet
@@ -16,20 +16,20 @@ public class SecurityListMessageSet : AbstractMessageSet
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [SecurityListMessageSet](securitylistmessageset/)() | Menginisialisasi instance baru dari`SecurityListMessageSet` kelas. |
+| [SecurityListMessageSet](securitylistmessageset)() | Menginisialisasi instance baru dari kelas [`SecurityListMessageSet`](../securitylistmessageset). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [SecurityListMessageSetV1](../../aspose.finance.ofx.profile/securitylistmessageset/securitylistmessagesetv1/) { get; set; } | Mendapat atau menyetel[`SecurityListMessageSetV1`](./securitylistmessagesetv1/) . |
+| [SecurityListMessageSetV1](../../aspose.finance.ofx.profile/securitylistmessageset/securitylistmessagesetv1) { get; set; } | Mendapatkan atau mengatur [`SecurityListMessageSetV1`](./securitylistmessagesetv1). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractMessageSet](../abstractmessageset/)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractMessageSet](../abstractmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

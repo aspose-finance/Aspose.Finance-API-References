@@ -1,14 +1,14 @@
 ---
-title: Enum ArcUse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Xbrl.ArcUse enum. Arc menggunakan enum.
+title: "ArcUse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum penggunaan busur."
 type: docs
 weight: 6500
 url: /id/net/aspose.finance.xbrl/arcuse/
 ---
 ## ArcUse enumeration
 
-Arc menggunakan enum.
+Enum penggunaan busur.
 
 ```csharp
 public enum ArcUse
@@ -16,15 +16,15 @@ public enum ArcUse
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| Unspecified | `0` | Penggunaan arc ini belum ditentukan. |
+| Unspecified | `0` | Penggunaan busur ini belum ditentukan. |
 | Optional | `1` | Penggunaan busur ini bersifat opsional. |
-| Prohibited | `2` | Dilarang menggunakan arc ini. |
+| Prohibited | `2` | Penggunaan busur ini dilarang. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

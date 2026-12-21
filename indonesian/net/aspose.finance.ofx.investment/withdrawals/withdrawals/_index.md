@@ -1,23 +1,23 @@
 ---
-title: Withdrawals.Withdrawals
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Withdrawals konstruktor. Menginisialisasi instance baru dariWithdrawals kelas.
+title: "Withdrawals"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari Withdrawalsaspose.finance.ofx.investment/withdrawals class."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.investment/withdrawals/withdrawals/
 ---
 ## Withdrawals constructor
 
-Menginisialisasi instance baru dari[`Withdrawals`](../) kelas.
+Menginisialisasi instance baru dari [`Withdrawals`](../../withdrawals) class.
 
 ```csharp
 public Withdrawals()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Withdrawals](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../withdrawals/)
-* perakitan [Aspose.Finance](../../../)
+* class [Withdrawals](../../withdrawals)
+* namespace [Aspose.Finance.Ofx.Investment](../../withdrawals)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

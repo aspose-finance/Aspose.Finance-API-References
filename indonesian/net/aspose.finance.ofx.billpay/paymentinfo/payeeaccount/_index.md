@@ -1,23 +1,23 @@
 ---
-title: PaymentInfo.PayeeAccount
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PaymentInfo Properti. Mendapat atau menetapkan nomor akun pengguna dengan penerima pembayaran.
+title: "PayeeAccount"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nomor akun pengguna dengan penerima."
 type: docs
 weight: 100
 url: /id/net/aspose.finance.ofx.billpay/paymentinfo/payeeaccount/
 ---
 ## PaymentInfo.PayeeAccount property
 
-Mendapat atau menetapkan nomor akun pengguna dengan penerima pembayaran.
+Mendapatkan atau mengatur nomor akun pengguna dengan penerima.
 
 ```csharp
 public string PayeeAccount { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PaymentInfo](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../paymentinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [PaymentInfo](../../paymentinfo)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

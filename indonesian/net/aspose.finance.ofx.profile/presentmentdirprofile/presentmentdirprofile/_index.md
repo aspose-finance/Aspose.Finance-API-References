@@ -1,23 +1,23 @@
 ---
-title: PresentmentDirProfile.PresentmentDirProfile
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentmentDirProfile konstruktor. Menginisialisasi instance baru dariPresentmentDirProfile kelas.
+title: "PresentmentDirProfile"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi sebuah instance baru dari kelas PresentmentDirProfileaspose.finance.ofx.profile/presentmentdirprofile."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.profile/presentmentdirprofile/presentmentdirprofile/
 ---
 ## PresentmentDirProfile constructor
 
-Menginisialisasi instance baru dari[`PresentmentDirProfile`](../) kelas.
+Menginisialisasi instance baru dari kelas [`PresentmentDirProfile`](../../presentmentdirprofile).
 
 ```csharp
 public PresentmentDirProfile()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PresentmentDirProfile](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../presentmentdirprofile/)
-* perakitan [Aspose.Finance](../../../)
+* class [PresentmentDirProfile](../../presentmentdirprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../presentmentdirprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

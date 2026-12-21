@@ -1,23 +1,23 @@
 ---
-title: RoleType.Id
-second_title: Aspose.Finance untuk Referensi .NET API
-description: RoleType Properti. Mendapat id diRoleType .
+title: "Id"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan id dalam RoleTypeaspose.finance.xbrl/roletype."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.xbrl/roletype/id/
 ---
 ## RoleType.Id property
 
-Mendapat id di[`RoleType`](../) .
+Mendapatkan id dalam [`RoleType`](../../roletype).
 
 ```csharp
 public string Id { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [RoleType](../)
-* ruang nama [Aspose.Finance.Xbrl](../../roletype/)
-* perakitan [Aspose.Finance](../../../)
+* class [RoleType](../../roletype)
+* namespace [Aspose.Finance.Xbrl](../../roletype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

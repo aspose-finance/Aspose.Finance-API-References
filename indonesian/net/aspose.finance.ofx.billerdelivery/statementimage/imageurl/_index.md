@@ -1,23 +1,23 @@
 ---
-title: StatementImage.ImageUrl
-second_title: Aspose.Finance untuk Referensi .NET API
-description: StatementImage Properti. Mendapat atau menyetel alamat URL untuk mengambil gambar tagihan lengkap yang disandikan sebagai HTML.
+title: "ImageUrl"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur alamat URL untuk mengambil gambar tagihan lengkap yang dikodekan sebagai HTML."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.billerdelivery/statementimage/imageurl/
 ---
 ## StatementImage.ImageUrl property
 
-Mendapat atau menyetel alamat URL untuk mengambil gambar tagihan lengkap yang disandikan sebagai HTML.
+Mendapatkan atau mengatur alamat URL untuk mengambil gambar tagihan lengkap yang dikodekan sebagai HTML.
 
 ```csharp
 public string ImageUrl { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [StatementImage](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../statementimage/)
-* perakitan [Aspose.Finance](../../../)
+* class [StatementImage](../../statementimage)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../statementimage)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

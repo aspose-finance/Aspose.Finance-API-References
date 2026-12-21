@@ -1,23 +1,23 @@
 ---
-title: LoanMessageSet.LoanMessageSet
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LoanMessageSet konstruktor. Menginisialisasi instance baru dariLoanMessageSet kelas.
+title: "LoanMessageSet"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari LoanMessageSetaspose.finance.ofx.profile/loanmessageset class."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.profile/loanmessageset/loanmessageset/
 ---
 ## LoanMessageSet constructor
 
-Menginisialisasi instance baru dari[`LoanMessageSet`](../) kelas.
+Menginisialisasi instance baru dari [`LoanMessageSet`](../../loanmessageset) class.
 
 ```csharp
 public LoanMessageSet()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LoanMessageSet](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../loanmessageset/)
-* perakitan [Aspose.Finance](../../../)
+* class [LoanMessageSet](../../loanmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../loanmessageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

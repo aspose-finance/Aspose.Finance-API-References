@@ -1,23 +1,23 @@
 ---
-title: CreditCardAccountInfo.SupportTransactionDetailDownload
-second_title: Aspose.Finance untuk Referensi .NET API
-description: CreditCardAccountInfo Properti. Jika akun mendukung unduhan detail transaksi ya jika saldo saja tidak.
+title: "SupportTransactionDetailDownload"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Jika akun mendukung unduhan detail transaksi, ya, jika hanya saldo, tidak."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx/creditcardaccountinfo/supporttransactiondetaildownload/
 ---
 ## CreditCardAccountInfo.SupportTransactionDetailDownload property
 
-Jika akun mendukung unduhan detail transaksi, ya, jika saldo saja, tidak.
+Jika akun mendukung pengunduhan detail transaksi, ya, jika hanya saldo, tidak.
 
 ```csharp
 public bool SupportTransactionDetailDownload { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [CreditCardAccountInfo](../)
-* ruang nama [Aspose.Finance.Ofx](../../creditcardaccountinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [CreditCardAccountInfo](../../creditcardaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../creditcardaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

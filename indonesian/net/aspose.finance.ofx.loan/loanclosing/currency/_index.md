@@ -1,24 +1,24 @@
 ---
-title: LoanClosing.Currency
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LoanClosing Properti. Mendapat atau menyetelCurrency .
+title: "Currency"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur Currencyaspose.finance.ofx.loan/loanclosing/currency."
 type: docs
 weight: 70
 url: /id/net/aspose.finance.ofx.loan/loanclosing/currency/
 ---
 ## LoanClosing.Currency property
 
-Mendapat atau menyetel`Currency` .
+Mendapatkan atau mengatur `Currency`.
 
 ```csharp
 public Currency Currency { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Currency](../../../aspose.finance.ofx/currency/)
-* class [LoanClosing](../)
-* ruang nama [Aspose.Finance.Ofx.Loan](../../loanclosing/)
-* perakitan [Aspose.Finance](../../../)
+* class [Currency](../../../aspose.finance.ofx/currency)
+* class [LoanClosing](../../loanclosing)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanclosing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

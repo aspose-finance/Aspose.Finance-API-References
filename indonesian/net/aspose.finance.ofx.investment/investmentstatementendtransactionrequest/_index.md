@@ -1,7 +1,7 @@
 ---
-title: Class InvestmentStatementEndTransactionRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Investment.InvestmentStatementEndTransactionRequest kelas. Kelas permintaan transaksi pernyataan penutupan investasi.
+title: "InvestmentStatementEndTransactionRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas permintaan transaksi pernyataan penutupan investasi."
 type: docs
 weight: 3100
 url: /id/net/aspose.finance.ofx.investment/investmentstatementendtransactionrequest/
@@ -16,24 +16,24 @@ public class InvestmentStatementEndTransactionRequest : AbstractTransactionReque
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [InvestmentStatementEndTransactionRequest](investmentstatementendtransactionrequest/)() | Menginisialisasi instance baru dari`InvestmentStatementEndTransactionRequest` kelas. |
+| [InvestmentStatementEndTransactionRequest](investmentstatementendtransactionrequest)() | Menginisialisasi instance baru dari kelas [`InvestmentStatementEndTransactionRequest`](../investmentstatementendtransactionrequest). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie/) { get; set; } | Mendapat atau menyetel data yang akan di-echo dalam respons transaksi |
-| [InvestmentStatementEndRequest](../../aspose.finance.ofx.investment/investmentstatementendtransactionrequest/investmentstatementendrequest/) { get; set; } | Mendapat atau menyetel[`InvestmentStatementEndRequest`](./investmentstatementendrequest/) . |
-| [OfxExtension](../../aspose.finance.ofx.investment/investmentstatementendtransactionrequest/ofxextension/) { get; set; } | Mendapat atau menyetel[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber/) { get; set; } | Mendapat atau menetapkan nomor otorisasi transaksi. |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid/) { get; set; } | Mendapat atau menyetel ID unik global yang ditetapkan klien untuk transaksi ini |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | Mendapatkan atau mengatur data yang akan diulang dalam respons transaksi |
+| [InvestmentStatementEndRequest](../../aspose.finance.ofx.investment/investmentstatementendtransactionrequest/investmentstatementendrequest) { get; set; } | Mendapatkan atau mengatur [`InvestmentStatementEndRequest`](./investmentstatementendrequest). |
+| [OfxExtension](../../aspose.finance.ofx.investment/investmentstatementendtransactionrequest/ofxextension) { get; set; } | Mendapatkan atau mengatur [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | Mendapatkan atau mengatur nomor otorisasi transaksi. |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | Mendapatkan atau mengatur ID unik global yang ditetapkan klien untuk transaksi ini |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest/)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

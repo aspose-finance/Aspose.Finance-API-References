@@ -1,7 +1,7 @@
 ---
-title: Class Resource
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Xbrl.Resource kelas. Kelas abstrak dasar Xlink dengan tipe Resource.
+title: "Sumber Daya"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas abstrak dasar Xlink dengan tipe Resource."
 type: docs
 weight: 8010
 url: /id/net/aspose.finance.xbrl/resource/
@@ -16,24 +16,24 @@ public abstract class Resource : Xlink
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Resource](resource/)() | Menginisialisasi instance baru dari`Resource` kelas. |
+| [Resource](resource)() | Menginisialisasi sebuah instance baru dari kelas [`Resource`](../resource). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Id](../../aspose.finance.xbrl/resource/id/) { get; set; } | Mendapat atau menyetel id sumber daya. |
-| [Label](../../aspose.finance.xbrl/resource/label/) { get; set; } | Mendapat atau menyetel label sumber daya. |
-| [Role](../../aspose.finance.xbrl/resource/role/) { get; set; } | Mendapat atau menetapkan peran sumber daya. |
-| [Title](../../aspose.finance.xbrl/resource/title/) { get; set; } | Mendapat atau menetapkan judul sumber daya. |
-| [Type](../../aspose.finance.xbrl/xlink/type/) { get; } | Mendapatkan jenis tautan. |
+| [Id](../../aspose.finance.xbrl/resource/id) { get; set; } | Mendapatkan atau mengatur id sumber daya. |
+| [Label](../../aspose.finance.xbrl/resource/label) { get; set; } | Mendapatkan atau mengatur label sumber daya. |
+| [Role](../../aspose.finance.xbrl/resource/role) { get; set; } | Mendapatkan atau mengatur peran sumber daya. |
+| [Title](../../aspose.finance.xbrl/resource/title) { get; set; } | Mendapatkan atau mengatur judul sumber daya. |
+| [Type](../../aspose.finance.xbrl/xlink/type) { get; } | Mendapatkan tipe tautan. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [Xlink](../xlink/)
-* ruang nama [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* perakitan [Aspose.Finance](../../)
+* class [Xlink](../xlink)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

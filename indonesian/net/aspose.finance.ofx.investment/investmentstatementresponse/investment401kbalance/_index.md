@@ -1,24 +1,24 @@
 ---
-title: InvestmentStatementResponse.Investment401kBalance
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentStatementResponse Properti. Mendapat atau menyetelInvestment401kBalance .
+title: "Investment401kBalance"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur Investment401kBalanceaspose.finance.ofx.investment/investmentstatementresponse/investment401kbalance."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx.investment/investmentstatementresponse/investment401kbalance/
 ---
 ## InvestmentStatementResponse.Investment401kBalance property
 
-Mendapat atau menyetel`Investment401kBalance` .
+Mendapatkan atau mengatur `Investment401kBalance`.
 
 ```csharp
 public Investment401kBalance Investment401kBalance { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Investment401kBalance](../../investment401kbalance/)
-* class [InvestmentStatementResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../investmentstatementresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [Investment401kBalance](../../investment401kbalance)
+* class [InvestmentStatementResponse](../../investmentstatementresponse)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentstatementresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

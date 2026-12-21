@@ -1,14 +1,14 @@
 ---
-title: Class CreditcardMessageSet
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Profile.CreditcardMessageSet kelas. Kelas kumpulan pesan kartu kredit.
+title: "CreditcardMessageSet"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas set pesan kartu kredit."
 type: docs
 weight: 4460
 url: /id/net/aspose.finance.ofx.profile/creditcardmessageset/
 ---
 ## CreditcardMessageSet class
 
-Kelas kumpulan pesan kartu kredit.
+Kelas set pesan kartu kredit.
 
 ```csharp
 public class CreditcardMessageSet : AbstractMessageSet
@@ -16,20 +16,20 @@ public class CreditcardMessageSet : AbstractMessageSet
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [CreditcardMessageSet](creditcardmessageset/)() | Menginisialisasi instance baru dari`CreditcardMessageSet` kelas. |
+| [CreditcardMessageSet](creditcardmessageset)() | Menginisialisasi instance baru dari kelas [`CreditcardMessageSet`](../creditcardmessageset). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [CreditcardMessageSetV1](../../aspose.finance.ofx.profile/creditcardmessageset/creditcardmessagesetv1/) { get; set; } | Mendapat atau menyetel[`CreditcardMessageSetV1`](./creditcardmessagesetv1/) . |
+| [CreditcardMessageSetV1](../../aspose.finance.ofx.profile/creditcardmessageset/creditcardmessagesetv1) { get; set; } | Mendapatkan atau mengatur [`CreditcardMessageSetV1`](./creditcardmessagesetv1). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractMessageSet](../abstractmessageset/)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractMessageSet](../abstractmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

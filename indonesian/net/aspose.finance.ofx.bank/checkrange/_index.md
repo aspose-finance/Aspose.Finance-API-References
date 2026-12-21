@@ -1,14 +1,14 @@
 ---
-title: Class CheckRange
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Bank.CheckRange kelas. Periksa kelas jangkauan.
+title: "CheckRange"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas rentang cek."
 type: docs
 weight: 390
 url: /id/net/aspose.finance.ofx.bank/checkrange/
 ---
 ## CheckRange class
 
-Periksa kelas jangkauan.
+Kelas rentang cek.
 
 ```csharp
 public class CheckRange : AbstractCheckInfo
@@ -16,21 +16,21 @@ public class CheckRange : AbstractCheckInfo
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [CheckRange](checkrange/)() | Menginisialisasi instance baru dari`CheckRange` kelas. |
+| [CheckRange](checkrange)() | Menginisialisasi sebuah instance baru dari kelas [`CheckRange`](../checkrange). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [EndCheckNumber](../../aspose.finance.ofx.bank/checkrange/endchecknumber/) { get; set; } | Mendapat atau menyetel nomor cek akhir untuk dibatalkan; abaikan jika hanya satu cek yang harus dihentikan, |
-| [StartCheckNumber](../../aspose.finance.ofx.bank/checkrange/startchecknumber/) { get; set; } | Mendapatkan atau menyetel nomor cek awal untuk dibatalkan. |
+| [EndCheckNumber](../../aspose.finance.ofx.bank/checkrange/endchecknumber) { get; set; } | Mendapatkan atau mengatur nomor cek akhir yang akan dibatalkan; abaikan jika hanya satu cek yang akan dihentikan, |
+| [StartCheckNumber](../../aspose.finance.ofx.bank/checkrange/startchecknumber) { get; set; } | Mendapatkan atau mengatur nomor cek awal yang akan dibatalkan. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractCheckInfo](../abstractcheckinfo/)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractCheckInfo](../abstractcheckinfo)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

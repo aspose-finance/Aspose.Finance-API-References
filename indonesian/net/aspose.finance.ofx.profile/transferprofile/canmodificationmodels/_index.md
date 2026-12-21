@@ -1,23 +1,23 @@
 ---
-title: TransferProfile.CanModificationModels
-second_title: Aspose.Finance untuk Referensi .NET API
-description: TransferProfile Properti. Mendapat atau menyetel apakah mengizinkan modifikasi pada model.
+title: "CanModificationModels"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur apakah mengizinkan modifikasi pada model."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.profile/transferprofile/canmodificationmodels/
 ---
 ## TransferProfile.CanModificationModels property
 
-Mendapat atau menyetel apakah mengizinkan modifikasi pada model.
+Mendapatkan atau mengatur apakah mengizinkan modifikasi pada model.
 
 ```csharp
 public bool CanModificationModels { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [TransferProfile](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../transferprofile/)
-* perakitan [Aspose.Finance](../../../)
+* class [TransferProfile](../../transferprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../transferprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

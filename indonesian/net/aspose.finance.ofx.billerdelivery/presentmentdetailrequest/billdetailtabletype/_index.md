@@ -1,23 +1,23 @@
 ---
-title: PresentmentDetailRequest.BillDetailTableType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentmentDetailRequest Properti. Mendapat atau mengatur jenis tabel detail tagihan.
+title: "BillDetailTableType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tipe tabel detail tagihan."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.billerdelivery/presentmentdetailrequest/billdetailtabletype/
 ---
 ## PresentmentDetailRequest.BillDetailTableType property
 
-Mendapat atau mengatur jenis tabel detail tagihan.
+Mendapatkan atau mengatur tipe tabel detail tagihan.
 
 ```csharp
 public string BillDetailTableType { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PresentmentDetailRequest](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdetailrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [PresentmentDetailRequest](../../presentmentdetailrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdetailrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

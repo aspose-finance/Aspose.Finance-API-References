@@ -1,23 +1,23 @@
 ---
-title: Attr.LocalName
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Attr Properti. Mendapat nama lokal dari atribut.
+title: "NamaLokal"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan nama lokal atribut."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.xbrl.dom/attr/localname/
 ---
 ## Attr.LocalName property
 
-Mendapat nama lokal dari atribut.
+Mendapatkan nama lokal atribut.
 
 ```csharp
 public string LocalName { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Attr](../)
-* ruang nama [Aspose.Finance.Xbrl.Dom](../../attr/)
-* perakitan [Aspose.Finance](../../../)
+* class [Attr](../../attr)
+* namespace [Aspose.Finance.Xbrl.Dom](../../attr)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

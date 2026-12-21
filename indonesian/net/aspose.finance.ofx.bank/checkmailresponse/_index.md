@@ -1,14 +1,14 @@
 ---
-title: Class CheckMailResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Bank.CheckMailResponse kelas. Periksa kelas respons pesan notifikasi email. Server mengembalikan respons ini saat cek telah dikembalikan jika menerima pesan sinkronisasi email perbankan.
+title: "CheckMailResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas respons pesan notifikasi cek surat. Server mengembalikan respons ini ketika cek telah dikembalikan jika menerima pesan sinkronisasi email perbankan."
 type: docs
 weight: 380
 url: /id/net/aspose.finance.ofx.bank/checkmailresponse/
 ---
 ## CheckMailResponse class
 
-Periksa kelas respons pesan notifikasi email. Server mengembalikan respons ini (saat cek telah dikembalikan), jika menerima pesan sinkronisasi email perbankan.
+Kelas respons pesan notifikasi surat cek. Server mengembalikan respons ini (ketika cek telah dikembalikan), jika menerima pesan sinkronisasi email perbankan.
 
 ```csharp
 public class CheckMailResponse : AbstractMailResponse
@@ -16,25 +16,25 @@ public class CheckMailResponse : AbstractMailResponse
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [CheckMailResponse](checkmailresponse/)() | Menginisialisasi instance baru dari`CheckMailResponse` kelas. |
+| [CheckMailResponse](checkmailresponse)() | Menginisialisasi instance baru dari kelas [`CheckMailResponse`](../checkmailresponse). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BankAccountFrom](../../aspose.finance.ofx.bank/checkmailresponse/bankaccountfrom/) { get; set; } | Mendapat atau mengatur dari[`BankAccount`](../../aspose.finance.ofx/bankaccount/) . |
-| [CheckNumber](../../aspose.finance.ofx.bank/checkmailresponse/checknumber/) { get; set; } | Mendapat atau mengatur nomor cek. |
-| [Fee](../../aspose.finance.ofx.bank/checkmailresponse/fee/) { get; set; } | Mendapat atau menetapkan biaya yang dinilai untuk NSF. |
-| [Mail](../../aspose.finance.ofx.bank/checkmailresponse/mail/) { get; set; } | Mendapat atau menyetel[`Mail`](./mail/) . |
-| [TransactionAmount](../../aspose.finance.ofx.bank/checkmailresponse/transactionamount/) { get; set; } | Mendapat atau menetapkan jumlah cek. |
-| [UserDate](../../aspose.finance.ofx.bank/checkmailresponse/userdate/) { get; set; } | Mendapat atau menetapkan tanggal pelanggan di cek. |
+| [BankAccountFrom](../../aspose.finance.ofx.bank/checkmailresponse/bankaccountfrom) { get; set; } | Mendapatkan atau mengatur nilai from dari [`BankAccount`](../../aspose.finance.ofx/bankaccount). |
+| [CheckNumber](../../aspose.finance.ofx.bank/checkmailresponse/checknumber) { get; set; } | Mendapatkan atau mengatur nomor cek. |
+| [Fee](../../aspose.finance.ofx.bank/checkmailresponse/fee) { get; set; } | Mendapatkan atau mengatur biaya yang dikenakan untuk NSF. |
+| [Mail](../../aspose.finance.ofx.bank/checkmailresponse/mail) { get; set; } | Mendapatkan atau mengatur [`Mail`](./mail). |
+| [TransactionAmount](../../aspose.finance.ofx.bank/checkmailresponse/transactionamount) { get; set; } | Mendapatkan atau mengatur jumlah cek. |
+| [UserDate](../../aspose.finance.ofx.bank/checkmailresponse/userdate) { get; set; } | Mendapatkan atau mengatur tanggal pelanggan pada cek. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractMailResponse](../abstractmailresponse/)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractMailResponse](../abstractmailresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,24 +1,24 @@
 ---
-title: Status.Severity
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Status Properti. Mendapat atau menyetel tingkat keparahan kesalahan.
+title: "Severity"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tingkat keparahan kesalahan."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx/status/severity/
 ---
 ## Status.Severity property
 
-Mendapat atau menyetel tingkat keparahan kesalahan.
+Mendapatkan atau mengatur tingkat keparahan kesalahan.
 
 ```csharp
 public SeverityEnum Severity { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [SeverityEnum](../../severityenum/)
-* class [Status](../)
-* ruang nama [Aspose.Finance.Ofx](../../status/)
-* perakitan [Aspose.Finance](../../../)
+* enum [SeverityEnum](../../severityenum)
+* class [Status](../../status)
+* namespace [Aspose.Finance.Ofx](../../status)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

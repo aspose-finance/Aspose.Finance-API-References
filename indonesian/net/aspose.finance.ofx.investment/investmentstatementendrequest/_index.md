@@ -1,14 +1,14 @@
 ---
-title: Class InvestmentStatementEndRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Investment.InvestmentStatementEndRequest kelas. Kelas permintaan pernyataan penutup.
+title: "InvestmentStatementEndRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas permintaan pernyataan penutupan."
 type: docs
 weight: 3080
 url: /id/net/aspose.finance.ofx.investment/investmentstatementendrequest/
 ---
 ## InvestmentStatementEndRequest class
 
-Kelas permintaan pernyataan penutup.
+Kelas permintaan pernyataan penutupan.
 
 ```csharp
 public class InvestmentStatementEndRequest
@@ -16,22 +16,22 @@ public class InvestmentStatementEndRequest
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [InvestmentStatementEndRequest](investmentstatementendrequest/)() | Menginisialisasi instance baru dari`InvestmentStatementEndRequest` kelas. |
+| [InvestmentStatementEndRequest](investmentstatementendrequest)() | Menginisialisasi instance baru dari kelas [`InvestmentStatementEndRequest`](../investmentstatementendrequest). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [EndDate](../../aspose.finance.ofx.investment/investmentstatementendrequest/enddate/) { get; set; } | Mendapat atau menetapkan tanggal akhir informasi penutupan pernyataan. |
-| [IncludeStatementImage](../../aspose.finance.ofx.investment/investmentstatementendrequest/includestatementimage/) { get; set; } | Mendapat atau menyetel apakah menyertakan data untuk gambar pernyataan penutup. |
-| [InvestmentAccountFrom](../../aspose.finance.ofx.investment/investmentstatementendrequest/investmentaccountfrom/) { get; set; } | Mendapat atau mengatur dari[`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount/) . |
-| [StartDate](../../aspose.finance.ofx.investment/investmentstatementendrequest/startdate/) { get; set; } | Mendapat atau menetapkan tanggal mulai untuk informasi penutupan pernyataan. |
+| [EndDate](../../aspose.finance.ofx.investment/investmentstatementendrequest/enddate) { get; set; } | Mendapatkan atau mengatur tanggal akhir informasi penutupan pernyataan. |
+| [IncludeStatementImage](../../aspose.finance.ofx.investment/investmentstatementendrequest/includestatementimage) { get; set; } | Mendapatkan atau mengatur apakah menyertakan data untuk gambar pernyataan penutupan. |
+| [InvestmentAccountFrom](../../aspose.finance.ofx.investment/investmentstatementendrequest/investmentaccountfrom) { get; set; } | Mendapatkan atau mengatur nilai from dari [`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount). |
+| [StartDate](../../aspose.finance.ofx.investment/investmentstatementendrequest/startdate) { get; set; } | Mendapatkan atau mengatur tanggal mulai untuk informasi penutupan pernyataan. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

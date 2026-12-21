@@ -1,24 +1,24 @@
 ---
-title: ImageData.CheckSupport
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ImageData Properti. Mendapat atau menyetel informasi gambar cek.
+title: "CheckSupport"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur informasi gambar cek."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx/imagedata/checksupport/
 ---
 ## ImageData.CheckSupport property
 
-Mendapat atau menyetel informasi gambar cek.
+Mendapatkan atau mengatur informasi gambar cek.
 
 ```csharp
 public CheckSupportEnum CheckSupport { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [CheckSupportEnum](../../checksupportenum/)
-* class [ImageData](../)
-* ruang nama [Aspose.Finance.Ofx](../../imagedata/)
-* perakitan [Aspose.Finance](../../../)
+* enum [CheckSupportEnum](../../checksupportenum)
+* class [ImageData](../../imagedata)
+* namespace [Aspose.Finance.Ofx](../../imagedata)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

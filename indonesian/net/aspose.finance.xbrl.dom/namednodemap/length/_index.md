@@ -1,23 +1,23 @@
 ---
-title: NamedNodeMap.Length
-second_title: Aspose.Finance untuk Referensi .NET API
-description: NamedNodeMap Properti. Mendapat jumlah atribut di peta.
+title: "Panjang"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan jumlah atribut dalam peta."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.xbrl.dom/namednodemap/length/
 ---
 ## NamedNodeMap.Length property
 
-Mendapat jumlah atribut di peta.
+Mendapatkan jumlah atribut dalam peta.
 
 ```csharp
 public int Length { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [NamedNodeMap](../)
-* ruang nama [Aspose.Finance.Xbrl.Dom](../../namednodemap/)
-* perakitan [Aspose.Finance](../../../)
+* class [NamedNodeMap](../../namednodemap)
+* namespace [Aspose.Finance.Xbrl.Dom](../../namednodemap)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

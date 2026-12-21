@@ -1,14 +1,14 @@
 ---
-title: Class MailRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Email.MailRequest kelas. kelas permintaan pesan email.
+title: "MailRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas permintaan pesan email."
 type: docs
 weight: 2160
 url: /id/net/aspose.finance.ofx.email/mailrequest/
 ---
 ## MailRequest class
 
-kelas permintaan pesan email.
+Kelas permintaan pesan email.
 
 ```csharp
 public class MailRequest
@@ -16,19 +16,19 @@ public class MailRequest
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [MailRequest](mailrequest/)() | Menginisialisasi instance baru dari`MailRequest` kelas. |
+| [MailRequest](mailrequest)() | Menginisialisasi sebuah instance baru dari kelas [`MailRequest`](../mailrequest). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Mail](../../aspose.finance.ofx.email/mailrequest/mail/) { get; set; } | Mendapat atau menyetel[`Mail`](./mail/) . |
+| [Mail](../../aspose.finance.ofx.email/mailrequest/mail) { get; set; } | Mendapatkan atau mengatur [`Mail`](./mail). |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Email](../../aspose.finance.ofx.email/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Email](../../aspose.finance.ofx.email)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

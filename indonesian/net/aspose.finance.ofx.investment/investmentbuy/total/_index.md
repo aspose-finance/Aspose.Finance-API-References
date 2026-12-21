@@ -1,23 +1,23 @@
 ---
-title: InvestmentBuy.Total
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentBuy Properti. Mendapat atau menetapkan total transaksi.
+title: "Total"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur total transaksi."
 type: docs
 weight: 180
 url: /id/net/aspose.finance.ofx.investment/investmentbuy/total/
 ---
 ## InvestmentBuy.Total property
 
-Mendapat atau menetapkan total transaksi.
+Mendapatkan atau mengatur total transaksi.
 
 ```csharp
 public string Total { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InvestmentBuy](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../investmentbuy/)
-* perakitan [Aspose.Finance](../../../)
+* class [InvestmentBuy](../../investmentbuy)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentbuy)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

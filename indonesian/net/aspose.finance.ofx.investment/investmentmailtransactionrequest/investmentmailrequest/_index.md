@@ -1,24 +1,24 @@
 ---
-title: InvestmentMailTransactionRequest.InvestmentMailRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentMailTransactionRequest Properti. Mendapat atau menyetelInvestmentMailRequest .
+title: "InvestmentMailRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur InvestmentMailRequestaspose.finance.ofx.investment/investmentmailtransactionrequest/investmentmailrequest."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.investment/investmentmailtransactionrequest/investmentmailrequest/
 ---
 ## InvestmentMailTransactionRequest.InvestmentMailRequest property
 
-Mendapat atau menyetel`InvestmentMailRequest` .
+Mendapatkan atau mengatur `InvestmentMailRequest`.
 
 ```csharp
 public InvestmentMailRequest InvestmentMailRequest { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InvestmentMailRequest](../../investmentmailrequest/)
-* class [InvestmentMailTransactionRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../investmentmailtransactionrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [InvestmentMailRequest](../../investmentmailrequest)
+* class [InvestmentMailTransactionRequest](../../investmentmailtransactionrequest)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentmailtransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

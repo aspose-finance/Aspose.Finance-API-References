@@ -1,24 +1,24 @@
 ---
-title: MessageSetCore.OfxSecurity
-second_title: Aspose.Finance untuk Referensi .NET API
-description: MessageSetCore Properti. Mendapatkan atau menyetel tingkat keamanan yang diperlukan untuk kumpulan pesan ini.
+title: "OfxSecurity"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tingkat keamanan yang diperlukan untuk set pesan ini."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.profile/messagesetcore/ofxsecurity/
 ---
 ## MessageSetCore.OfxSecurity property
 
-Mendapatkan atau menyetel tingkat keamanan yang diperlukan untuk kumpulan pesan ini.
+Mendapatkan atau mengatur tingkat keamanan yang diperlukan untuk set pesan ini.
 
 ```csharp
 public SecurityEnum OfxSecurity { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [SecurityEnum](../../securityenum/)
-* class [MessageSetCore](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../messagesetcore/)
-* perakitan [Aspose.Finance](../../../)
+* enum [SecurityEnum](../../securityenum)
+* class [MessageSetCore](../../messagesetcore)
+* namespace [Aspose.Finance.Ofx.Profile](../../messagesetcore)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

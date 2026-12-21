@@ -1,24 +1,24 @@
 ---
-title: InlineXbrlDocument.ArcroleReferences
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InlineXbrlDocument Properti. Mendapat koleksiArcroleReference dalam dokumen XBRL sebaris.
+title: "ArcroleReferences"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan koleksi ArcroleReferenceaspose.finance.xbrl/arcrolereference dalam dokumen XBRL inline."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.xbrl.inline/inlinexbrldocument/arcrolereferences/
 ---
 ## InlineXbrlDocument.ArcroleReferences property
 
-Mendapat koleksi[`ArcroleReference`](../../../aspose.finance.xbrl/arcrolereference/) dalam dokumen XBRL sebaris.
+Mendapatkan koleksi [`ArcroleReference`](../../../aspose.finance.xbrl/arcrolereference) dalam dokumen XBRL inline.
 
 ```csharp
 public List<ArcroleReference> ArcroleReferences { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ArcroleReference](../../../aspose.finance.xbrl/arcrolereference/)
-* class [InlineXbrlDocument](../)
-* ruang nama [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* perakitan [Aspose.Finance](../../../)
+* class [ArcroleReference](../../../aspose.finance.xbrl/arcrolereference)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

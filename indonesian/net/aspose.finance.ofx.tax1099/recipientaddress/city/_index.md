@@ -1,23 +1,23 @@
 ---
-title: RecipientAddress.City
-second_title: Aspose.Finance untuk Referensi .NET API
-description: RecipientAddress Properti. Mendapat atau mengatur kota penerima.
+title: "Kota"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur kota penerima."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx.tax1099/recipientaddress/city/
 ---
 ## RecipientAddress.City property
 
-Mendapat atau mengatur kota penerima.
+Mendapatkan atau mengatur kota penerima.
 
 ```csharp
 public string City { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [RecipientAddress](../)
-* ruang nama [Aspose.Finance.Ofx.Tax1099](../../recipientaddress/)
-* perakitan [Aspose.Finance](../../../)
+* class [RecipientAddress](../../recipientaddress)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../recipientaddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

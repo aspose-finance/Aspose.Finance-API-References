@@ -1,23 +1,23 @@
 ---
-title: SignonRequest.UserId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SignonRequest Properti. Mendapat atau menetapkan string identifikasi pengguna.
+title: "UserId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur string identifikasi pengguna."
 type: docs
 weight: 180
 url: /id/net/aspose.finance.ofx.signon/signonrequest/userid/
 ---
 ## SignonRequest.UserId property
 
-Mendapat atau menetapkan string identifikasi pengguna.
+Mendapatkan atau mengatur string identifikasi pengguna.
 
 ```csharp
 public string UserId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [SignonRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Signon](../../signonrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [SignonRequest](../../signonrequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../signonrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

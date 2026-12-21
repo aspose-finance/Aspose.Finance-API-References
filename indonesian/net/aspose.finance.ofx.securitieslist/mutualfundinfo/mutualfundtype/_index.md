@@ -1,24 +1,24 @@
 ---
-title: MutualFundInfo.MutualFundType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: MutualFundInfo Properti. Mendapat atau menetapkan jenis reksa dana.
+title: "MutualFundType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tipe reksa dana."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.securitieslist/mutualfundinfo/mutualfundtype/
 ---
 ## MutualFundInfo.MutualFundType property
 
-Mendapat atau menetapkan jenis reksa dana.
+Mendapatkan atau mengatur tipe reksa dana.
 
 ```csharp
 public MutualFundTypeEnum MutualFundType { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [MutualFundTypeEnum](../../mutualfundtypeenum/)
-* class [MutualFundInfo](../)
-* ruang nama [Aspose.Finance.Ofx.SecuritiesList](../../mutualfundinfo/)
-* perakitan [Aspose.Finance](../../../)
+* enum [MutualFundTypeEnum](../../mutualfundtypeenum)
+* class [MutualFundInfo](../../mutualfundinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../mutualfundinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

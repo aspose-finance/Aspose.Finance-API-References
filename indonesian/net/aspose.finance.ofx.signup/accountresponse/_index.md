@@ -1,7 +1,7 @@
 ---
-title: Class AccountResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Signup.AccountResponse kelas. Kelas respons layanan akun.
+title: "AccountResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas respons layanan akun."
 type: docs
 weight: 5520
 url: /id/net/aspose.finance.ofx.signup/accountresponse/
@@ -16,21 +16,21 @@ public class AccountResponse
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [AccountResponse](accountresponse/)() | Menginisialisasi instance baru dari`AccountResponse` kelas. |
+| [AccountResponse](accountresponse)() | Menginisialisasi instance baru dari kelas [`AccountResponse`](../accountresponse). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Service](../../aspose.finance.ofx.signup/accountresponse/service/) { get; set; } | Mendapat atau menyetel layanan yang akan ditambahkan/diubah/dihapus. |
-| [ServiceAction](../../aspose.finance.ofx.signup/accountresponse/serviceaction/) { get; set; } | Mendapat atau menyetel[`ServiceAdd`](../serviceadd/) atau[`ServiceChange`](../servicechange/) atau[`ServiceDelete`](../servicedelete/) . |
-| [ServiceStatus](../../aspose.finance.ofx.signup/accountresponse/servicestatus/) { get; set; } | Mendapat atau menyetel status layanan. |
+| [Service](../../aspose.finance.ofx.signup/accountresponse/service) { get; set; } | Mendapatkan atau mengatur layanan yang akan ditambahkan/diubah/dihapus. |
+| [ServiceAction](../../aspose.finance.ofx.signup/accountresponse/serviceaction) { get; set; } | Mendapatkan atau mengatur [`ServiceAdd`](../serviceadd) atau [`ServiceChange`](../servicechange) atau [`ServiceDelete`](../servicedelete). |
+| [ServiceStatus](../../aspose.finance.ofx.signup/accountresponse/servicestatus) { get; set; } | Mendapatkan atau mengatur status layanan. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

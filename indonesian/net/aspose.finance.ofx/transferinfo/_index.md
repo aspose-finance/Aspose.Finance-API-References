@@ -1,14 +1,14 @@
 ---
-title: Class TransferInfo
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.TransferInfo kelas. Kelas ini mengidentifikasi rekening yang merupakan bagian dari transfer jumlah uang yang akan ditransfer dan tanggal transfer.
+title: "TransferInfo"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas ini mengidentifikasi akun yang merupakan bagian dari jumlah uang yang akan ditransfer dan tanggal transfer."
 type: docs
 weight: 6300
 url: /id/net/aspose.finance.ofx/transferinfo/
 ---
 ## TransferInfo class
 
-Kelas ini mengidentifikasi rekening yang merupakan bagian dari transfer, jumlah uang yang akan ditransfer, dan tanggal transfer.
+Kelas ini mengidentifikasi akun yang merupakan bagian dari transfer, jumlah uang yang akan ditransfer, dan tanggal transfer.
 
 ```csharp
 public class TransferInfo
@@ -16,23 +16,23 @@ public class TransferInfo
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [TransferInfo](transferinfo/)() | Menginisialisasi instance baru dari`TransferInfo` kelas. |
+| [TransferInfo](transferinfo)() | Menginisialisasi instance baru dari kelas [`TransferInfo`](../transferinfo). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [AccountFrom](../../aspose.finance.ofx/transferinfo/accountfrom/) { get; set; } | Mendapat atau mengatur dari[`BankAccount`](../bankaccount/) atau[`CreditCardAccount`](../creditcardaccount/) atau[`LoanAccount`](../loanaccount/) . |
-| [AccountTo](../../aspose.finance.ofx/transferinfo/accountto/) { get; set; } | Mendapat atau menyetel ke dari[`BankAccount`](../bankaccount/) atau[`CreditCardAccount`](../creditcardaccount/) atau[`LoanAccount`](../loanaccount/) . |
-| [DateDue](../../aspose.finance.ofx/transferinfo/datedue/) { get; set; } | Mendapat atau mengatur tanggal pengiriman transfer. |
-| [LoanTransactionAmount](../../aspose.finance.ofx/transferinfo/loantransactionamount/) { get; set; } | Mendapat atau menyetel[`LoanTransactionAmount`](./loantransactionamount/) . |
-| [TransferAmount](../../aspose.finance.ofx/transferinfo/transferamount/) { get; set; } | Mendapat atau menetapkan jumlah transfer |
+| [AccountFrom](../../aspose.finance.ofx/transferinfo/accountfrom) { get; set; } | Mendapatkan atau mengatur nilai dari [`BankAccount`](../bankaccount) atau [`CreditCardAccount`](../creditcardaccount) atau [`LoanAccount`](../loanaccount). |
+| [AccountTo](../../aspose.finance.ofx/transferinfo/accountto) { get; set; } | Mendapatkan atau mengatur nilai tujuan dari [`BankAccount`](../bankaccount) atau [`CreditCardAccount`](../creditcardaccount) atau [`LoanAccount`](../loanaccount). |
+| [DateDue](../../aspose.finance.ofx/transferinfo/datedue) { get; set; } | Mendapatkan atau mengatur tanggal pengiriman transfer. |
+| [LoanTransactionAmount](../../aspose.finance.ofx/transferinfo/loantransactionamount) { get; set; } | Mendapatkan atau mengatur [`LoanTransactionAmount`](./loantransactionamount). |
+| [TransferAmount](../../aspose.finance.ofx/transferinfo/transferamount) { get; set; } | Mendapatkan atau mengatur jumlah transfer |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

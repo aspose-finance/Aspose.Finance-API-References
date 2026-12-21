@@ -1,23 +1,23 @@
 ---
-title: Attr.Specified
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Attr Properti. Benar jika atribut ini secara eksplisit diberi nilai dalam dokumen contoh salah jika sebaliknya.
+title: "Ditentukan"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Benar jika atribut ini secara eksplisit diberikan nilai dalam dokumen instance, salah jika tidak."
 type: docs
 weight: 60
 url: /id/net/aspose.finance.xbrl.dom/attr/specified/
 ---
 ## Attr.Specified property
 
-Benar jika atribut ini secara eksplisit diberi nilai dalam dokumen contoh, salah jika sebaliknya.
+Benar jika atribut ini secara eksplisit diberikan nilai dalam dokumen instance, salah jika tidak.
 
 ```csharp
 public bool Specified { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Attr](../)
-* ruang nama [Aspose.Finance.Xbrl.Dom](../../attr/)
-* perakitan [Aspose.Finance](../../../)
+* class [Attr](../../attr)
+* namespace [Aspose.Finance.Xbrl.Dom](../../attr)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

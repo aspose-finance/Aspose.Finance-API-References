@@ -1,24 +1,24 @@
 ---
-title: AccountInfoResponse.AccountInfos
-second_title: Aspose.Finance untuk Referensi .NET API
-description: AccountInfoResponse Properti. Mendapat atau menyetel koleksi dariAccountInfo .
+title: "AccountInfos"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi AccountInfoaspose.finance.ofx/accountinfo."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx/accountinforesponse/accountinfos/
 ---
 ## AccountInfoResponse.AccountInfos property
 
-Mendapat atau menyetel koleksi dari[`AccountInfo`](../../accountinfo/) .
+Mendapatkan atau mengatur koleksi [`AccountInfo`](../../accountinfo).
 
 ```csharp
 public List<AccountInfo> AccountInfos { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AccountInfo](../../accountinfo/)
-* class [AccountInfoResponse](../)
-* ruang nama [Aspose.Finance.Ofx](../../accountinforesponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [AccountInfo](../../accountinfo)
+* class [AccountInfoResponse](../../accountinforesponse)
+* namespace [Aspose.Finance.Ofx](../../accountinforesponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

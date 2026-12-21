@@ -1,23 +1,23 @@
 ---
-title: ChangeUserInfoRequest.State
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ChangeUserInfoRequest Properti. Mendapat atau menetapkan negara bagian atau provinsi.
+title: "State"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur negara bagian atau provinsi."
 type: docs
 weight: 140
 url: /id/net/aspose.finance.ofx.signup/changeuserinforequest/state/
 ---
 ## ChangeUserInfoRequest.State property
 
-Mendapat atau menetapkan negara bagian atau provinsi.
+Mendapatkan atau mengatur negara bagian atau provinsi.
 
 ```csharp
 public string State { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ChangeUserInfoRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Signup](../../changeuserinforequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [ChangeUserInfoRequest](../../changeuserinforequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../changeuserinforequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

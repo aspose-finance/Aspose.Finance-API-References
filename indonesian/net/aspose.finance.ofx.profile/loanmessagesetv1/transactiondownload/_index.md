@@ -1,23 +1,23 @@
 ---
-title: LoanMessageSetV1.TransactionDownload
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LoanMessageSetV1 Properti. Mendapat atau mengatur apakah mengunduh transaksi pernyataan pinjaman tersedia.
+title: "TransactionDownload"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur apakah pengunduhan transaksi pernyataan pinjaman tersedia."
 type: docs
 weight: 60
 url: /id/net/aspose.finance.ofx.profile/loanmessagesetv1/transactiondownload/
 ---
 ## LoanMessageSetV1.TransactionDownload property
 
-Mendapat atau mengatur apakah mengunduh transaksi pernyataan pinjaman tersedia.
+Mendapatkan atau mengatur apakah pengunduhan transaksi pernyataan pinjaman tersedia.
 
 ```csharp
 public bool TransactionDownload { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LoanMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../loanmessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [LoanMessageSetV1](../../loanmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../loanmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

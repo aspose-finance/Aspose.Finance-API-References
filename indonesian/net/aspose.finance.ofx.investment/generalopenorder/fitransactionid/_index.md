@@ -1,23 +1,23 @@
 ---
-title: GeneralOpenOrder.FITransactionId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: GeneralOpenOrder Properti. Mendapat atau menyetel ID transaksi unik yang ditetapkan oleh FI.
+title: "FITransactionId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur ID transaksi unik yang ditetapkan FI."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.investment/generalopenorder/fitransactionid/
 ---
 ## GeneralOpenOrder.FITransactionId property
 
-Mendapat atau menyetel ID transaksi unik yang ditetapkan oleh FI.
+Mendapatkan atau mengatur ID transaksi unik yang ditetapkan FI.
 
 ```csharp
 public string FITransactionId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [GeneralOpenOrder](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../generalopenorder/)
-* perakitan [Aspose.Finance](../../../)
+* class [GeneralOpenOrder](../../generalopenorder)
+* namespace [Aspose.Finance.Ofx.Investment](../../generalopenorder)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

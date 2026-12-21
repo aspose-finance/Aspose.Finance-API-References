@@ -1,23 +1,23 @@
 ---
-title: MatchInfo.MatchPercent
-second_title: Aspose.Finance untuk Referensi .NET API
-description: MatchInfo Properti. Mendapat atau menetapkan persentase kontribusi karyawan yang cocok.
+title: "MatchPercent"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur persentase kontribusi karyawan yang dicocokkan."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.investment/matchinfo/matchpercent/
 ---
 ## MatchInfo.MatchPercent property
 
-Mendapat atau menetapkan persentase kontribusi karyawan yang cocok.
+Mendapatkan atau mengatur persentase kontribusi karyawan yang dicocokkan.
 
 ```csharp
 public string MatchPercent { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [MatchInfo](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../matchinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [MatchInfo](../../matchinfo)
+* namespace [Aspose.Finance.Ofx.Investment](../../matchinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

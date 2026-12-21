@@ -1,23 +1,23 @@
 ---
-title: MessageSetCore.TransportSecurity
-second_title: Aspose.Finance untuk Referensi .NET API
-description: MessageSetCore Properti. Mendapatkan atau menyetel apakah keamanan tingkat transportasi harus digunakan.
+title: "TransportSecurity"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur apakah keamanan tingkat transport harus digunakan."
 type: docs
 weight: 100
 url: /id/net/aspose.finance.ofx.profile/messagesetcore/transportsecurity/
 ---
 ## MessageSetCore.TransportSecurity property
 
-Mendapatkan atau menyetel apakah keamanan tingkat transportasi harus digunakan.
+Mendapatkan atau mengatur apakah keamanan tingkat transport harus digunakan.
 
 ```csharp
 public bool TransportSecurity { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [MessageSetCore](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../messagesetcore/)
-* perakitan [Aspose.Finance](../../../)
+* class [MessageSetCore](../../messagesetcore)
+* namespace [Aspose.Finance.Ofx.Profile](../../messagesetcore)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

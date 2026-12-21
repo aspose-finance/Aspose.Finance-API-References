@@ -1,23 +1,23 @@
 ---
-title: BillerInfo.BillerInfoUrl
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BillerInfo Properti. Mendapatkan atau menyetel URL deskripsi yang dapat dibaca manusia dari informasi tambahan yang diinginkan oleh biller untuk dimiliki pelanggan sehubungan dengan pendaftaran.
+title: "BillerInfoUrl"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur URL deskripsi yang dapat dibaca manusia tentang informasi tambahan yang ingin penagih sampaikan kepada pelanggan terkait pendaftaran."
 type: docs
 weight: 80
 url: /id/net/aspose.finance.ofx.billerdirectory/billerinfo/billerinfourl/
 ---
 ## BillerInfo.BillerInfoUrl property
 
-Mendapatkan atau menyetel URL deskripsi yang dapat dibaca manusia dari informasi tambahan yang diinginkan oleh biller untuk dimiliki pelanggan sehubungan dengan pendaftaran.
+Mendapatkan atau mengatur URL deskripsi yang dapat dibaca manusia tentang informasi tambahan yang ingin penagih sampaikan kepada pelanggan terkait pendaftaran.
 
 ```csharp
 public string BillerInfoUrl { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [BillerInfo](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [BillerInfo](../../billerinfo)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

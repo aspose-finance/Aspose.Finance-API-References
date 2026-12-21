@@ -1,23 +1,23 @@
 ---
-title: InvestmentTransactionList.EndDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentTransactionList Properti. Mendapat atau menetapkan tanggal akhir untuk data transaksi.
+title: "EndDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal akhir untuk data transaksi."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.investment/investmenttransactionlist/enddate/
 ---
 ## InvestmentTransactionList.EndDate property
 
-Mendapat atau menetapkan tanggal akhir untuk data transaksi.
+Mendapatkan atau mengatur tanggal akhir untuk data transaksi.
 
 ```csharp
 public string EndDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InvestmentTransactionList](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../investmenttransactionlist/)
-* perakitan [Aspose.Finance](../../../)
+* class [InvestmentTransactionList](../../investmenttransactionlist)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmenttransactionlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: InlineTuple.TupleId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InlineTuple Properti. Mendapat atau menetapkan id tuple dariInlineTuple .
+title: "TupleId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur id tuple dari InlineTupleaspose.finance.xbrl.inline/inlinetuple."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.xbrl.inline/inlinetuple/tupleid/
 ---
 ## InlineTuple.TupleId property
 
-Mendapat atau menetapkan id tuple dari[`InlineTuple`](../) .
+Mendapatkan atau mengatur id tuple dari [`InlineTuple`](../../inlinetuple).
 
 ```csharp
 public string TupleId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InlineTuple](../)
-* ruang nama [Aspose.Finance.Xbrl.Inline](../../inlinetuple/)
-* perakitan [Aspose.Finance](../../../)
+* class [InlineTuple](../../inlinetuple)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinetuple)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

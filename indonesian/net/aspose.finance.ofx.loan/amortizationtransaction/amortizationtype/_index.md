@@ -1,24 +1,24 @@
 ---
-title: AmortizationTransaction.AmortizationType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: AmortizationTransaction Properti. Mendapat atau menetapkan jenis amortisasi.
+title: "AmortizationType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tipe amortisasi."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.loan/amortizationtransaction/amortizationtype/
 ---
 ## AmortizationTransaction.AmortizationType property
 
-Mendapat atau menetapkan jenis amortisasi.
+Mendapatkan atau mengatur tipe amortisasi.
 
 ```csharp
 public AmortizationType AmortizationType { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [AmortizationType](../../amortizationtype/)
-* class [AmortizationTransaction](../)
-* ruang nama [Aspose.Finance.Ofx.Loan](../../amortizationtransaction/)
-* perakitan [Aspose.Finance](../../../)
+* enum [AmortizationType](../../amortizationtype)
+* class [AmortizationTransaction](../../amortizationtransaction)
+* namespace [Aspose.Finance.Ofx.Loan](../../amortizationtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: ChallengeResponse.Nonce
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ChallengeResponse Properti. Mendapat atau menyetel data acak yang dihasilkan server.
+title: "Nonce"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur data acak yang dihasilkan server."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.signon/challengeresponse/nonce/
 ---
 ## ChallengeResponse.Nonce property
 
-Mendapat atau menyetel data acak yang dihasilkan server.
+Mendapatkan atau mengatur data acak yang dihasilkan server.
 
 ```csharp
 public string Nonce { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ChallengeResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Signon](../../challengeresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [ChallengeResponse](../../challengeresponse)
+* namespace [Aspose.Finance.Ofx.Signon](../../challengeresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class FootnoteLink
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Xbrl.FootnoteLink kelas. Kelas ini berisi Pencari Lokasi sumber daya dan busur yang mendeskripsikan hubungan tidak beraturan antara fakta dalam Instans XBRL.
+title: "FootnoteLink"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas ini berisi sumber daya Locators dan arc yang menggambarkan hubungan tidak teratur antara fakta dalam XBRL Instance."
 type: docs
 weight: 7680
 url: /id/net/aspose.finance.xbrl/footnotelink/
 ---
 ## FootnoteLink class
 
-Kelas ini berisi Pencari Lokasi, sumber daya, dan busur yang mendeskripsikan hubungan tidak beraturan antara fakta dalam Instans XBRL.
+Kelas ini berisi Locator, sumber daya, dan arc yang menggambarkan hubungan tidak teratur antara fakta dalam sebuah XBRL Instance.
 
 ```csharp
 public class FootnoteLink
@@ -16,23 +16,23 @@ public class FootnoteLink
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [FootnoteLink](footnotelink/)() | Menginisialisasi instance baru dari`FootnoteLink` kelas. |
+| [FootnoteLink](footnotelink)() | Menginisialisasi instance baru dari kelas [`FootnoteLink`](../footnotelink). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [FootnoteArcs](../../aspose.finance.xbrl/footnotelink/footnotearcs/) { get; } | Mendapat koleksi[`FootnoteArc`](../footnotearc/) . |
-| [Footnotes](../../aspose.finance.xbrl/footnotelink/footnotes/) { get; } | Mendapat koleksi[`Footnote`](../footnote/) . |
-| [Id](../../aspose.finance.xbrl/footnotelink/id/) { get; set; } | Mendapat atau mengatur id. |
-| [Locators](../../aspose.finance.xbrl/footnotelink/locators/) { get; } | Mendapat koleksi[`Loc`](../loc/) . |
-| [Title](../../aspose.finance.xbrl/footnotelink/title/) { get; set; } | Mendapatkan atau menetapkan judul. |
+| [FootnoteArcs](../../aspose.finance.xbrl/footnotelink/footnotearcs) { get; } | Mendapatkan koleksi [`FootnoteArc`](../footnotearc). |
+| [Footnotes](../../aspose.finance.xbrl/footnotelink/footnotes) { get; } | Mendapatkan koleksi [`Footnote`](../footnote). |
+| [Id](../../aspose.finance.xbrl/footnotelink/id) { get; set; } | Mendapatkan atau mengatur id. |
+| [Locators](../../aspose.finance.xbrl/footnotelink/locators) { get; } | Mendapatkan koleksi [`Loc`](../loc). |
+| [Title](../../aspose.finance.xbrl/footnotelink/title) { get; set; } | Mendapatkan atau mengatur judul. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

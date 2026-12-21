@@ -1,23 +1,23 @@
 ---
-title: InlineFootnote.FootnoteRole
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InlineFootnote Properti. Mendapat atau menyetel peran catatan kaki dariInlineFootnote .
+title: "FootnoteRole"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur peran catatan kaki dari InlineFootnoteaspose.finance.xbrl.inline/inlinefootnote."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.xbrl.inline/inlinefootnote/footnoterole/
 ---
 ## InlineFootnote.FootnoteRole property
 
-Mendapat atau menyetel peran catatan kaki dari[`InlineFootnote`](../) .
+Mendapatkan atau mengatur peran catatan kaki dari [`InlineFootnote`](../../inlinefootnote).
 
 ```csharp
 public string FootnoteRole { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InlineFootnote](../)
-* ruang nama [Aspose.Finance.Xbrl.Inline](../../inlinefootnote/)
-* perakitan [Aspose.Finance](../../../)
+* class [InlineFootnote](../../inlinefootnote)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinefootnote)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

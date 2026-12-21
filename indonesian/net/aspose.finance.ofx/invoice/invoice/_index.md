@@ -1,23 +1,23 @@
 ---
-title: Invoice.Invoice
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Invoice konstruktor. Menginisialisasi instance baru dariInvoice kelas.
+title: "Invoice"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas Invoiceaspose.finance.ofx/invoice."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx/invoice/invoice/
 ---
 ## Invoice constructor
 
-Menginisialisasi instance baru dari[`Invoice`](../) kelas.
+Menginisialisasi instance baru dari kelas [`Invoice`](../../invoice).
 
 ```csharp
 public Invoice()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Invoice](../)
-* ruang nama [Aspose.Finance.Ofx](../../invoice/)
-* perakitan [Aspose.Finance](../../../)
+* class [Invoice](../../invoice)
+* namespace [Aspose.Finance.Ofx](../../invoice)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

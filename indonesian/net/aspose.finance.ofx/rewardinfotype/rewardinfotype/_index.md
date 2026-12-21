@@ -1,23 +1,23 @@
 ---
-title: RewardInfoType.RewardInfoType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: RewardInfoType konstruktor. Menginisialisasi instance baru dariRewardInfoType kelas.
+title: "RewardInfoType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas RewardInfoTypeaspose.finance.ofx/rewardinfotype."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx/rewardinfotype/rewardinfotype/
 ---
 ## RewardInfoType constructor
 
-Menginisialisasi instance baru dari[`RewardInfoType`](../) kelas.
+Menginisialisasi instance baru dari kelas [`RewardInfoType`](../../rewardinfotype).
 
 ```csharp
 public RewardInfoType()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [RewardInfoType](../)
-* ruang nama [Aspose.Finance.Ofx](../../rewardinfotype/)
-* perakitan [Aspose.Finance](../../../)
+* class [RewardInfoType](../../rewardinfotype)
+* namespace [Aspose.Finance.Ofx](../../rewardinfotype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

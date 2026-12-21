@@ -1,14 +1,14 @@
 ---
-title: Class OfxException
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.OfxException kelas. Kelas pengecualian ofx.
+title: "OfxException"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas pengecualian Ofx."
 type: docs
 weight: 4200
 url: /id/net/aspose.finance.ofx/ofxexception/
 ---
 ## OfxException class
 
-Kelas pengecualian ofx.
+Kelas pengecualian Ofx.
 
 ```csharp
 public class OfxException : ApplicationException
@@ -16,13 +16,13 @@ public class OfxException : ApplicationException
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Code](../../aspose.finance.ofx/ofxexception/code/) { get; } | Mewakili kode pengecualian khusus. |
+| [Code](../../aspose.finance.ofx/ofxexception/code) { get; } | Mewakili kode pengecualian khusus. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

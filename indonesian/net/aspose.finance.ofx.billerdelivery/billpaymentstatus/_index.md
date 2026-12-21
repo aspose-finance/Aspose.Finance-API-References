@@ -1,7 +1,7 @@
 ---
-title: Class BillPaymentStatus
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.BillerDelivery.BillPaymentStatus kelas. Kelas status pembayaran tagihan.
+title: "BillPaymentStatus"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas status pembayaran tagihan."
 type: docs
 weight: 1430
 url: /id/net/aspose.finance.ofx.billerdelivery/billpaymentstatus/
@@ -16,22 +16,22 @@ public class BillPaymentStatus
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BillPaymentStatus](billpaymentstatus/)() | Menginisialisasi instance baru dari`BillPaymentStatus` kelas. |
+| [BillPaymentStatus](billpaymentstatus)() | Menginisialisasi instance baru dari kelas [`BillPaymentStatus`](../billpaymentstatus). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BillPaymentStatusCode](../../aspose.finance.ofx.billerdelivery/billpaymentstatus/billpaymentstatuscode/) { get; set; } | Mendapat atau menetapkan kode status pembayaran tagihan. |
-| [EffectiveDate](../../aspose.finance.ofx.billerdelivery/billpaymentstatus/effectivedate/) { get; set; } | Mendapat atau menetapkan Tanggal/Waktu di mana status menjadi efektif. |
-| [ServerID](../../aspose.finance.ofx.billerdelivery/billpaymentstatus/serverid/) { get; set; } | Mendapat atau menyetel ID transaksi server pembayaran terhadap tagihan ini. |
-| [StatusModifiedBy](../../aspose.finance.ofx.billerdelivery/billpaymentstatus/statusmodifiedby/) { get; set; } | Mendapat atau menyetel status diubah oleh. Server tidak diharuskan untuk menyimpan informasi ini. |
+| [BillPaymentStatusCode](../../aspose.finance.ofx.billerdelivery/billpaymentstatus/billpaymentstatuscode) { get; set; } | Mendapatkan atau mengatur kode status pembayaran tagihan. |
+| [EffectiveDate](../../aspose.finance.ofx.billerdelivery/billpaymentstatus/effectivedate) { get; set; } | Mendapatkan atau mengatur Tanggal/Waktu saat status menjadi efektif. |
+| [ServerID](../../aspose.finance.ofx.billerdelivery/billpaymentstatus/serverid) { get; set; } | Mendapatkan atau mengatur ID transaksi server dari pembayaran terhadap tagihan ini. |
+| [StatusModifiedBy](../../aspose.finance.ofx.billerdelivery/billpaymentstatus/statusmodifiedby) { get; set; } | Mendapatkan atau mengatur siapa yang memodifikasi status. Server tidak diwajibkan menyimpan informasi ini. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

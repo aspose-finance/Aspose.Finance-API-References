@@ -1,23 +1,23 @@
 ---
-title: ArcroleType.ArcroleUri
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ArcroleType Properti. Mendapat URI peran busur diArcroleType .
+title: "ArcroleUri"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan URI peran busur dalam ArcroleTypeaspose.finance.xbrl/arcroletype."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.xbrl/arcroletype/arcroleuri/
 ---
 ## ArcroleType.ArcroleUri property
 
-Mendapat URI peran busur di[`ArcroleType`](../) .
+Mendapatkan URI peran busur dalam [`ArcroleType`](../../arcroletype).
 
 ```csharp
 public Uri ArcroleUri { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ArcroleType](../)
-* ruang nama [Aspose.Finance.Xbrl](../../arcroletype/)
-* perakitan [Aspose.Finance](../../../)
+* class [ArcroleType](../../arcroletype)
+* namespace [Aspose.Finance.Xbrl](../../arcroletype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

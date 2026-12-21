@@ -1,23 +1,23 @@
 ---
-title: InvestmentTransaction.FITransactionId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentTransaction Properti. Mendapat atau menyetel ID transaksi unik yang ditetapkan FI
+title: "FITransactionId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur ID transaksi unik yang ditetapkan FI"
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.investment/investmenttransaction/fitransactionid/
 ---
 ## InvestmentTransaction.FITransactionId property
 
-Mendapat atau menyetel ID transaksi unik yang ditetapkan FI
+Mendapatkan atau mengatur ID transaksi unik yang ditetapkan FI
 
 ```csharp
 public string FITransactionId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InvestmentTransaction](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../investmenttransaction/)
-* perakitan [Aspose.Finance](../../../)
+* class [InvestmentTransaction](../../investmenttransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmenttransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: AccountInfoTransactionRequest.AccountInfoTransactionRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: AccountInfoTransactionRequest konstruktor. Menginisialisasi instance baru dariAccountInfoTransactionRequest kelas.
+title: "AccountInfoTransactionRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari AccountInfoTransactionRequestaspose.finance.ofx.signup/accountinfotransactionrequest kelas."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.signup/accountinfotransactionrequest/accountinfotransactionrequest/
 ---
 ## AccountInfoTransactionRequest constructor
 
-Menginisialisasi instance baru dari[`AccountInfoTransactionRequest`](../) kelas.
+Menginisialisasi instance baru dari [`AccountInfoTransactionRequest`](../../accountinfotransactionrequest) kelas.
 
 ```csharp
 public AccountInfoTransactionRequest()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AccountInfoTransactionRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Signup](../../accountinfotransactionrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [AccountInfoTransactionRequest](../../accountinfotransactionrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../accountinfotransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

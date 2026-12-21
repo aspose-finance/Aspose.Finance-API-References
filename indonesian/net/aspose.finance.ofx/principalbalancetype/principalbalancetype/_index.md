@@ -1,23 +1,23 @@
 ---
-title: PrincipalBalanceType.PrincipalBalanceType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PrincipalBalanceType konstruktor. Menginisialisasi instance baru dariPrincipalBalanceType kelas.
+title: "PrincipalBalanceType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas PrincipalBalanceTypeaspose.finance.ofx/principalbalancetype."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx/principalbalancetype/principalbalancetype/
 ---
 ## PrincipalBalanceType constructor
 
-Menginisialisasi instance baru dari[`PrincipalBalanceType`](../) kelas.
+Menginisialisasi instance baru dari kelas [`PrincipalBalanceType`](../../principalbalancetype).
 
 ```csharp
 public PrincipalBalanceType()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PrincipalBalanceType](../)
-* ruang nama [Aspose.Finance.Ofx](../../principalbalancetype/)
-* perakitan [Aspose.Finance](../../../)
+* class [PrincipalBalanceType](../../principalbalancetype)
+* namespace [Aspose.Finance.Ofx](../../principalbalancetype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

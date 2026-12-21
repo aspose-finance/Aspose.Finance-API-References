@@ -1,24 +1,24 @@
 ---
-title: BankMailSyncRequest.BankMailTransactionRequests
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BankMailSyncRequest Properti. Mendapat atau menyetel koleksi dariBankMailTransactionRequest .
+title: "BankMailTransactionRequests"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi BankMailTransactionRequestaspose.finance.ofx.bank/bankmailtransactionrequest."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.bank/bankmailsyncrequest/bankmailtransactionrequests/
 ---
 ## BankMailSyncRequest.BankMailTransactionRequests property
 
-Mendapat atau menyetel koleksi dari[`BankMailTransactionRequest`](../../bankmailtransactionrequest/) .
+Mendapatkan atau mengatur koleksi dari [`BankMailTransactionRequest`](../../bankmailtransactionrequest).
 
 ```csharp
 public List<BankMailTransactionRequest> BankMailTransactionRequests { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [BankMailTransactionRequest](../../bankmailtransactionrequest/)
-* class [BankMailSyncRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../bankmailsyncrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [BankMailTransactionRequest](../../bankmailtransactionrequest)
+* class [BankMailSyncRequest](../../bankmailsyncrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../bankmailsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

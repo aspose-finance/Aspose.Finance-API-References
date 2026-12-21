@@ -1,23 +1,23 @@
 ---
-title: WireResponse.PaymentInstruction
-second_title: Aspose.Finance untuk Referensi .NET API
-description: WireResponse Properti. Mendapat atau mengatur instruksi pembayaran.
+title: "PaymentInstruction"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur instruksi pembayaran."
 type: docs
 weight: 70
 url: /id/net/aspose.finance.ofx.wiretransfer/wireresponse/paymentinstruction/
 ---
 ## WireResponse.PaymentInstruction property
 
-Mendapat atau mengatur instruksi pembayaran.
+Mendapatkan atau mengatur instruksi pembayaran.
 
 ```csharp
 public string PaymentInstruction { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [WireResponse](../)
-* ruang nama [Aspose.Finance.Ofx.WireTransfer](../../wireresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [WireResponse](../../wireresponse)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../wireresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

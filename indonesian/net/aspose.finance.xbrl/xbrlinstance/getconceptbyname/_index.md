@@ -1,32 +1,32 @@
 ---
-title: XbrlInstance.GetConceptByName
-second_title: Aspose.Finance untuk Referensi .NET API
-description: XbrlInstance metode. Mendapat konsep yang memiliki nama tertentu.
+title: "GetConceptByName"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan konsep yang memiliki nama yang ditentukan."
 type: docs
 weight: 180
 url: /id/net/aspose.finance.xbrl/xbrlinstance/getconceptbyname/
 ---
 ## XbrlInstance.GetConceptByName method
 
-Mendapat konsep yang memiliki nama tertentu.
+Mendapatkan konsep yang memiliki nama yang ditentukan.
 
 ```csharp
 public Concept GetConceptByName(string conceptName)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | conceptName | String | Nama konsep. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
 Konsep.
 
-### Lihat juga
+### Lihat Juga
 
-* class [Concept](../../concept/)
-* class [XbrlInstance](../)
-* ruang nama [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* perakitan [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

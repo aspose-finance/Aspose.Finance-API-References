@@ -1,7 +1,7 @@
 ---
-title: Class InvestmentStatementRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Investment.InvestmentStatementRequest kelas. Kelas permintaan pernyataan investasi.
+title: "InvestmentStatementRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas permintaan pernyataan investasi."
 type: docs
 weight: 3120
 url: /id/net/aspose.finance.ofx.investment/investmentstatementrequest/
@@ -16,26 +16,26 @@ public class InvestmentStatementRequest
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [InvestmentStatementRequest](investmentstatementrequest/)() | Menginisialisasi instance baru dari`InvestmentStatementRequest` kelas. |
+| [InvestmentStatementRequest](investmentstatementrequest)() | Menginisialisasi instance baru dari kelas [`InvestmentStatementRequest`](../investmentstatementrequest). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Include401K](../../aspose.finance.ofx.investment/investmentstatementrequest/include401k/) { get; set; } | Mendapatkan atau menetapkan apakah menyertakan informasi 401(k) sebagai tanggapan. |
-| [Include401KBalance](../../aspose.finance.ofx.investment/investmentstatementrequest/include401kbalance/) { get; set; } | Mendapat atau menyetel apakah menyertakan informasi saldo 401(k) sebagai tanggapan. |
-| [IncludeBalance](../../aspose.finance.ofx.investment/investmentstatementrequest/includebalance/) { get; set; } | Mendapatkan atau menetapkan apakah menyertakan saldo investasi sebagai tanggapan. |
-| [IncludeOpenOrder](../../aspose.finance.ofx.investment/investmentstatementrequest/includeopenorder/) { get; set; } | Mendapat atau menetapkan apakah menyertakan pesanan terbuka investasi sebagai tanggapan. |
-| [IncludeTransactionImage](../../aspose.finance.ofx.investment/investmentstatementrequest/includetransactionimage/) { get; set; } | Mendapatkan atau mengatur apakah menyertakan informasi gambar untuk transaksi perbankan. |
-| [IncPosition](../../aspose.finance.ofx.investment/investmentstatementrequest/incposition/) { get; set; } | Mendapat atau menyetel[`IncPosition`](./incposition/) . |
-| [IncTransaction](../../aspose.finance.ofx.investment/investmentstatementrequest/inctransaction/) { get; set; } | Mendapat atau menyetel[`IncTransaction`](./inctransaction/) . |
-| [InvestmentAccountFrom](../../aspose.finance.ofx.investment/investmentstatementrequest/investmentaccountfrom/) { get; set; } | Mendapat atau mengatur dari[`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount/) . |
+| [Include401K](../../aspose.finance.ofx.investment/investmentstatementrequest/include401k) { get; set; } | Mendapatkan atau mengatur apakah menyertakan informasi 401(k) dalam respons. |
+| [Include401KBalance](../../aspose.finance.ofx.investment/investmentstatementrequest/include401kbalance) { get; set; } | Mendapatkan atau mengatur apakah menyertakan informasi saldo 401(k) dalam respons. |
+| [IncludeBalance](../../aspose.finance.ofx.investment/investmentstatementrequest/includebalance) { get; set; } | Mendapatkan atau mengatur apakah menyertakan saldo investasi dalam respons. |
+| [IncludeOpenOrder](../../aspose.finance.ofx.investment/investmentstatementrequest/includeopenorder) { get; set; } | Mendapatkan atau mengatur apakah menyertakan order terbuka investasi dalam respons. |
+| [IncludeTransactionImage](../../aspose.finance.ofx.investment/investmentstatementrequest/includetransactionimage) { get; set; } | Mendapatkan atau mengatur apakah menyertakan informasi gambar untuk transaksi perbankan. |
+| [IncPosition](../../aspose.finance.ofx.investment/investmentstatementrequest/incposition) { get; set; } | Mendapatkan atau mengatur [`IncPosition`](./incposition). |
+| [IncTransaction](../../aspose.finance.ofx.investment/investmentstatementrequest/inctransaction) { get; set; } | Mendapatkan atau mengatur [`IncTransaction`](./inctransaction). |
+| [InvestmentAccountFrom](../../aspose.finance.ofx.investment/investmentstatementrequest/investmentaccountfrom) { get; set; } | Mendapatkan atau mengatur nilai from dari [`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount). |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

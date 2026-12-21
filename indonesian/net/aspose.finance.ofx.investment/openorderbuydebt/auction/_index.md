@@ -1,23 +1,23 @@
 ---
-title: OpenOrderBuyDebt.Auction
-second_title: Aspose.Finance untuk Referensi .NET API
-description: OpenOrderBuyDebt Properti. Mendapat atau menetapkan apakah hutang harus dibeli di pelelangan.
+title: "Auction"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur apakah hutang harus dibeli pada lelang."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.investment/openorderbuydebt/auction/
 ---
 ## OpenOrderBuyDebt.Auction property
 
-Mendapat atau menetapkan apakah hutang harus dibeli di pelelangan.
+Mendapatkan atau mengatur apakah hutang harus dibeli pada lelang.
 
 ```csharp
 public bool Auction { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [OpenOrderBuyDebt](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../openorderbuydebt/)
-* perakitan [Aspose.Finance](../../../)
+* class [OpenOrderBuyDebt](../../openorderbuydebt)
+* namespace [Aspose.Finance.Ofx.Investment](../../openorderbuydebt)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

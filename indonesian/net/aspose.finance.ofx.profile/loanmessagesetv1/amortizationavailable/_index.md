@@ -1,23 +1,23 @@
 ---
-title: LoanMessageSetV1.AmortizationAvailable
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LoanMessageSetV1 Properti. Mendapat atau menetapkan apakah informasi pernyataan amortisasi tersedia
+title: "AmortizationAvailable"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur apakah informasi pernyataan amortisasi tersedia"
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.profile/loanmessagesetv1/amortizationavailable/
 ---
 ## LoanMessageSetV1.AmortizationAvailable property
 
-Mendapat atau menetapkan apakah informasi pernyataan amortisasi tersedia
+Mendapatkan atau mengatur apakah informasi pernyataan amortisasi tersedia
 
 ```csharp
 public bool AmortizationAvailable { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LoanMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../loanmessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [LoanMessageSetV1](../../loanmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../loanmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

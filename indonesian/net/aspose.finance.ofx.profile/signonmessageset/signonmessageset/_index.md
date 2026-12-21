@@ -1,23 +1,23 @@
 ---
-title: SignonMessageSet.SignonMessageSet
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SignonMessageSet konstruktor. Menginisialisasi instance baru dariSignonMessageSet kelas.
+title: "SignonMessageSet"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas SignonMessageSetaspose.finance.ofx.profile/signonmessageset."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.profile/signonmessageset/signonmessageset/
 ---
 ## SignonMessageSet constructor
 
-Menginisialisasi instance baru dari[`SignonMessageSet`](../) kelas.
+Menginisialisasi instance baru dari kelas [`SignonMessageSet`](../../signonmessageset).
 
 ```csharp
 public SignonMessageSet()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [SignonMessageSet](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../signonmessageset/)
-* perakitan [Aspose.Finance](../../../)
+* class [SignonMessageSet](../../signonmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../signonmessageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class PresentmentDirMessageSet
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Profile.PresentmentDirMessageSet kelas. Set pesan direktori Biller.
+title: "PresentmentDirMessageSet"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Set pesan direktori penagih."
 type: docs
 weight: 4640
 url: /id/net/aspose.finance.ofx.profile/presentmentdirmessageset/
 ---
 ## PresentmentDirMessageSet class
 
-Set pesan direktori Biller.
+Set pesan direktori penagih.
 
 ```csharp
 public class PresentmentDirMessageSet : AbstractMessageSet
@@ -16,20 +16,20 @@ public class PresentmentDirMessageSet : AbstractMessageSet
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [PresentmentDirMessageSet](presentmentdirmessageset/)() | Menginisialisasi instance baru dari`PresentmentDirMessageSet` kelas. |
+| [PresentmentDirMessageSet](presentmentdirmessageset)() | Menginisialisasi instance baru dari kelas [`PresentmentDirMessageSet`](../presentmentdirmessageset). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [PresentmentDirMessageSetV1s](../../aspose.finance.ofx.profile/presentmentdirmessageset/presentmentdirmessagesetv1s/) { get; set; } | Mendapat atau menyetel koleksi dari[`PresentmentDirMessageSetV1`](../presentmentdirmessagesetv1/) . |
+| [PresentmentDirMessageSetV1s](../../aspose.finance.ofx.profile/presentmentdirmessageset/presentmentdirmessagesetv1s) { get; set; } | Mendapatkan atau mengatur koleksi [`PresentmentDirMessageSetV1`](../presentmentdirmessagesetv1). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractMessageSet](../abstractmessageset/)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractMessageSet](../abstractmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

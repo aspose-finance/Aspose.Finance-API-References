@@ -1,91 +1,49 @@
 ---
-title: InlineXbrlDocument.InlineXbrlDocument
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InlineXbrlDocument konstruktor. Menginisialisasi instance baru dariInlineXbrlDocument kelas dan buka file.
+title: "InlineXbrlDocument"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi sebuah instance baru dari InlineXbrlDocumentaspose.finance.xbrl.inline/inlinexbrldocument kelas dan membuka sebuah file."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.xbrl.inline/inlinexbrldocument/inlinexbrldocument/
 ---
-## InlineXbrlDocument(string) {#constructor_2}
+## InlineXbrlDocument(string) {#constructor}
 
-Menginisialisasi instance baru dari[`InlineXbrlDocument`](../) kelas dan buka file.
+Menginisialisasi sebuah instance baru dari [`InlineXbrlDocument`](../../inlinexbrldocument) kelas dan membuka sebuah file.
 
 ```csharp
 public InlineXbrlDocument(string fileName)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | fileName | String | Nama file. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [InlineXbrlDocument](../)
-* ruang nama [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* perakitan [Aspose.Finance](../../../)
-
----
-
-## InlineXbrlDocument(Stream) {#constructor}
-
-Menginisialisasi instance baru dari[`InlineXbrlDocument`](../) kelas dan membukanya dengan aliran..
-
-```csharp
-public InlineXbrlDocument(Stream stream)
-```
-
-| Parameter | Jenis | Keterangan |
-| --- | --- | --- |
-| stream | Stream | Aliran file. |
-
-### Lihat juga
-
-* class [InlineXbrlDocument](../)
-* ruang nama [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* perakitan [Aspose.Finance](../../../)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
-## InlineXbrlDocument(string, LoadOptions) {#constructor_3}
+## InlineXbrlDocument(string, LoadOptions) {#constructor_1}
 
-Menginisialisasi instance baru dari[`InlineXbrlDocument`](../) kelas dan buka file.
+Menginisialisasi sebuah instance baru dari [`InlineXbrlDocument`](../../inlinexbrldocument) kelas dan membuka sebuah file.
 
 ```csharp
 public InlineXbrlDocument(string fileName, LoadOptions options)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | fileName | String | Nama file. |
-| options | LoadOptions | Opsi beban. |
+| options | LoadOptions | Opsi pemuatan. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [LoadOptions](../../../aspose.finance.xbrl/loadoptions/)
-* class [InlineXbrlDocument](../)
-* ruang nama [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* perakitan [Aspose.Finance](../../../)
+* class [LoadOptions](../../../aspose.finance.xbrl/loadoptions)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
----
-
-## InlineXbrlDocument(Stream, LoadOptions) {#constructor_1}
-
-Menginisialisasi instance baru dari[`InlineXbrlDocument`](../) kelas dan membukanya dengan aliran.
-
-```csharp
-public InlineXbrlDocument(Stream stream, LoadOptions options)
-```
-
-| Parameter | Jenis | Keterangan |
-| --- | --- | --- |
-| stream | Stream | Nama file. |
-| options | LoadOptions | Opsi beban. |
-
-### Lihat juga
-
-* class [LoadOptions](../../../aspose.finance.xbrl/loadoptions/)
-* class [InlineXbrlDocument](../)
-* ruang nama [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* perakitan [Aspose.Finance](../../../)
-
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

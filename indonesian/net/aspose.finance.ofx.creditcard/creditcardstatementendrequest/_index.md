@@ -1,7 +1,7 @@
 ---
-title: Class CreditCardStatementEndRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.CreditCard.CreditCardStatementEndRequest kelas. Kelas permintaan pernyataan penutupan kartu kredit.
+title: "CreditCardStatementEndRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas permintaan pernyataan penutupan kartu kredit."
 type: docs
 weight: 1960
 url: /id/net/aspose.finance.ofx.creditcard/creditcardstatementendrequest/
@@ -16,22 +16,22 @@ public class CreditCardStatementEndRequest
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [CreditCardStatementEndRequest](creditcardstatementendrequest/)() | Menginisialisasi instance baru dari`CreditCardStatementEndRequest` kelas. |
+| [CreditCardStatementEndRequest](creditcardstatementendrequest)() | Menginisialisasi instance baru dari kelas [`CreditCardStatementEndRequest`](../creditcardstatementendrequest). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [CreditCardAccountFrom](../../aspose.finance.ofx.creditcard/creditcardstatementendrequest/creditcardaccountfrom/) { get; set; } | Mendapat atau mengatur dari[`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount/) . |
-| [EndDate](../../aspose.finance.ofx.creditcard/creditcardstatementendrequest/enddate/) { get; set; } | Mendapat atau menetapkan tanggal akhir informasi penutupan pernyataan. |
-| [IncludeStatementImage](../../aspose.finance.ofx.creditcard/creditcardstatementendrequest/includestatementimage/) { get; set; } | Mendapat atau menyetel apakah menyertakan data untuk gambar pernyataan penutup. |
-| [StartDate](../../aspose.finance.ofx.creditcard/creditcardstatementendrequest/startdate/) { get; set; } | Mendapat atau menetapkan tanggal mulai untuk informasi penutupan pernyataan. |
+| [CreditCardAccountFrom](../../aspose.finance.ofx.creditcard/creditcardstatementendrequest/creditcardaccountfrom) { get; set; } | Mendapatkan atau mengatur nilai from dari [`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount). |
+| [EndDate](../../aspose.finance.ofx.creditcard/creditcardstatementendrequest/enddate) { get; set; } | Mendapatkan atau mengatur tanggal akhir informasi penutupan pernyataan. |
+| [IncludeStatementImage](../../aspose.finance.ofx.creditcard/creditcardstatementendrequest/includestatementimage) { get; set; } | Mendapatkan atau mengatur apakah menyertakan data untuk gambar pernyataan penutupan. |
+| [StartDate](../../aspose.finance.ofx.creditcard/creditcardstatementendrequest/startdate) { get; set; } | Mendapatkan atau mengatur tanggal mulai untuk informasi penutupan pernyataan. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.CreditCard](../../aspose.finance.ofx.creditcard/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../aspose.finance.ofx.creditcard)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

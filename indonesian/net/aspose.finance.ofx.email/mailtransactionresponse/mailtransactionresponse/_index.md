@@ -1,23 +1,23 @@
 ---
-title: MailTransactionResponse.MailTransactionResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: MailTransactionResponse konstruktor. Menginisialisasi instance baru dariMailTransactionResponse kelas.
+title: "MailTransactionResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas MailTransactionResponseaspose.finance.ofx.email/mailtransactionresponse."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.email/mailtransactionresponse/mailtransactionresponse/
 ---
 ## MailTransactionResponse constructor
 
-Menginisialisasi instance baru dari[`MailTransactionResponse`](../) kelas.
+Menginisialisasi instance baru dari kelas [`MailTransactionResponse`](../../mailtransactionresponse).
 
 ```csharp
 public MailTransactionResponse()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [MailTransactionResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Email](../../mailtransactionresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [MailTransactionResponse](../../mailtransactionresponse)
+* namespace [Aspose.Finance.Ofx.Email](../../mailtransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

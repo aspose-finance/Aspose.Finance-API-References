@@ -1,7 +1,7 @@
 ---
-title: Class MailResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Email.MailResponse kelas. Kelas respons pesan email.
+title: "MailResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas respons pesan email."
 type: docs
 weight: 2170
 url: /id/net/aspose.finance.ofx.email/mailresponse/
@@ -16,19 +16,19 @@ public class MailResponse
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [MailResponse](mailresponse/)() | Menginisialisasi instance baru dari`MailResponse` kelas. |
+| [MailResponse](mailresponse)() | Menginisialisasi sebuah instance baru dari kelas [`MailResponse`](../mailresponse). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Mail](../../aspose.finance.ofx.email/mailresponse/mail/) { get; set; } | Mendapat atau menyetel[`Mail`](./mail/) . |
+| [Mail](../../aspose.finance.ofx.email/mailresponse/mail) { get; set; } | Mendapatkan atau mengatur [`Mail`](./mail). |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Email](../../aspose.finance.ofx.email/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Email](../../aspose.finance.ofx.email)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

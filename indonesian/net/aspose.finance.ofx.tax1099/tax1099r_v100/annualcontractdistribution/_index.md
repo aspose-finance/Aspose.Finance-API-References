@@ -1,23 +1,23 @@
 ---
-title: Tax1099R_V100.AnnualContractDistribution
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Tax1099R_V100 Properti. Mendapat atau menetapkan distribusi kontrak tahunan.
+title: "AnnualContractDistribution"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur distribusi kontrak tahunan."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.tax1099/tax1099r_v100/annualcontractdistribution/
 ---
 ## Tax1099R_V100.AnnualContractDistribution property
 
-Mendapat atau menetapkan distribusi kontrak tahunan.
+Mendapatkan atau mengatur distribusi kontrak tahunan.
 
 ```csharp
 public string AnnualContractDistribution { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Tax1099R_V100](../)
-* ruang nama [Aspose.Finance.Ofx.Tax1099](../../tax1099r_v100/)
-* perakitan [Aspose.Finance](../../../)
+* class [Tax1099R_V100](../../tax1099r_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099r_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

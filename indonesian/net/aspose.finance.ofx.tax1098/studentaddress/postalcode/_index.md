@@ -1,23 +1,23 @@
 ---
-title: StudentAddress.PostalCode
-second_title: Aspose.Finance untuk Referensi .NET API
-description: StudentAddress Properti. Mendapat atau menetapkan kode pos alamat siswa.
+title: "KodePos"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur kode pos alamat mahasiswa."
 type: docs
 weight: 70
 url: /id/net/aspose.finance.ofx.tax1098/studentaddress/postalcode/
 ---
 ## StudentAddress.PostalCode property
 
-Mendapat atau menetapkan kode pos alamat siswa.
+Mendapatkan atau mengatur kode pos alamat mahasiswa.
 
 ```csharp
 public string PostalCode { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [StudentAddress](../)
-* ruang nama [Aspose.Finance.Ofx.Tax1098](../../studentaddress/)
-* perakitan [Aspose.Finance](../../../)
+* class [StudentAddress](../../studentaddress)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../studentaddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

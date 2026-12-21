@@ -1,23 +1,23 @@
 ---
-title: PresentmentListRequest.StartDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentmentListRequest Properti. Mendapat atau menyetel tanggal paling awal untuk menyertakan tagihan.
+title: "StartDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal terawal untuk menyertakan tagihan."
 type: docs
 weight: 170
 url: /id/net/aspose.finance.ofx.billerdelivery/presentmentlistrequest/startdate/
 ---
 ## PresentmentListRequest.StartDate property
 
-Mendapat atau menyetel tanggal paling awal untuk menyertakan tagihan.
+Mendapatkan atau mengatur tanggal terawal untuk menyertakan tagihan.
 
 ```csharp
 public string StartDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PresentmentListRequest](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [PresentmentListRequest](../../presentmentlistrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

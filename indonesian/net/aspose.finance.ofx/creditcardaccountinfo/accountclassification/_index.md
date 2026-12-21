@@ -1,24 +1,24 @@
 ---
-title: CreditCardAccountInfo.AccountClassification
-second_title: Aspose.Finance untuk Referensi .NET API
-description: CreditCardAccountInfo Properti. Mendapat atau menetapkan klasifikasi akun.
+title: "AccountClassification"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur klasifikasi akun."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx/creditcardaccountinfo/accountclassification/
 ---
 ## CreditCardAccountInfo.AccountClassification property
 
-Mendapat atau menetapkan klasifikasi akun.
+Mendapatkan atau mengatur klasifikasi akun.
 
 ```csharp
 public AccountClassificationEnum AccountClassification { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [AccountClassificationEnum](../../accountclassificationenum/)
-* class [CreditCardAccountInfo](../)
-* ruang nama [Aspose.Finance.Ofx](../../creditcardaccountinfo/)
-* perakitan [Aspose.Finance](../../../)
+* enum [AccountClassificationEnum](../../accountclassificationenum)
+* class [CreditCardAccountInfo](../../creditcardaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../creditcardaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

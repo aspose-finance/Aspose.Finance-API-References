@@ -1,23 +1,23 @@
 ---
-title: InlineFootnote.Language
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InlineFootnote Properti. Mendapat atau menyetel bahasa dariInlineFootnote .
+title: "Language"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur bahasa dari InlineFootnoteaspose.finance.xbrl.inline/inlinefootnote."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.xbrl.inline/inlinefootnote/language/
 ---
 ## InlineFootnote.Language property
 
-Mendapat atau menyetel bahasa dari[`InlineFootnote`](../) .
+Mendapatkan atau mengatur bahasa dari [`InlineFootnote`](../../inlinefootnote).
 
 ```csharp
 public string Language { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InlineFootnote](../)
-* ruang nama [Aspose.Finance.Xbrl.Inline](../../inlinefootnote/)
-* perakitan [Aspose.Finance](../../../)
+* class [InlineFootnote](../../inlinefootnote)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinefootnote)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: ContextPeriod.PeriodEndDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ContextPeriod Properti. Mendapat atau menetapkan tanggal akhir periode.
+title: "PeriodEndDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal akhir periode."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.xbrl/contextperiod/periodenddate/
 ---
 ## ContextPeriod.PeriodEndDate property
 
-Mendapat atau menetapkan tanggal akhir periode.
+Mendapatkan atau mengatur tanggal akhir periode.
 
 ```csharp
 public DateTime PeriodEndDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ContextPeriod](../)
-* ruang nama [Aspose.Finance.Xbrl](../../contextperiod/)
-* perakitan [Aspose.Finance](../../../)
+* class [ContextPeriod](../../contextperiod)
+* namespace [Aspose.Finance.Xbrl](../../contextperiod)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

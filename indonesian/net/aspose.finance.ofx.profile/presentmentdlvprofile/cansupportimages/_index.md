@@ -1,23 +1,23 @@
 ---
-title: PresentmentDlvProfile.CanSupportImages
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentmentDlvProfile Properti. Mendapatkan atau menyetel apakah mendukung pengiriman gambar sebagai MIME multibagian.
+title: "CanSupportImages"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur apakah mendukung pengiriman gambar sebagai multipart MIME."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.profile/presentmentdlvprofile/cansupportimages/
 ---
 ## PresentmentDlvProfile.CanSupportImages property
 
-Mendapatkan atau menyetel apakah mendukung pengiriman gambar sebagai MIME multibagian.
+Mendapatkan atau mengatur apakah mendukung pengiriman gambar sebagai multipart MIME.
 
 ```csharp
 public bool CanSupportImages { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PresentmentDlvProfile](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../presentmentdlvprofile/)
-* perakitan [Aspose.Finance](../../../)
+* class [PresentmentDlvProfile](../../presentmentdlvprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../presentmentdlvprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

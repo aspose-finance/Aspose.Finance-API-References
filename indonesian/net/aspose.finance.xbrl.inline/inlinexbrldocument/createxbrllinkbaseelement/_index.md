@@ -1,33 +1,33 @@
 ---
-title: InlineXbrlDocument.CreateXbrlLinkbaseElement
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InlineXbrlDocument metode. Membuat elemen xbrl linkbase.
+title: "CreateXbrlLinkbaseElement"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Membuat elemen linkbase xbrl."
 type: docs
 weight: 150
 url: /id/net/aspose.finance.xbrl.inline/inlinexbrldocument/createxbrllinkbaseelement/
 ---
 ## InlineXbrlDocument.CreateXbrlLinkbaseElement method
 
-Membuat elemen xbrl linkbase.
+Membuat elemen linkbase xbrl.
 
 ```csharp
 public XbrlLinkbaseElement CreateXbrlLinkbaseElement(string name, string prefix = null)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| name | String | Nama lokal linkbase xbrl. |
-| prefix | String | Awalan elemen xbrl linkbase. |
+| nama | String | Nama lokal linkbase xbrl. |
+| prefiks | String | Prefiks elemen linkbase xbrl. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
 Elemen linkbase xbrl yang dibuat.
 
-### Lihat juga
+### Lihat Juga
 
-* class [XbrlLinkbaseElement](../../../aspose.finance.xbrl.dom.xbrllinkbase/xbrllinkbaseelement/)
-* class [InlineXbrlDocument](../)
-* ruang nama [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* perakitan [Aspose.Finance](../../../)
+* class [XbrlLinkbaseElement](../../../aspose.finance.xbrl.dom.xbrllinkbase/xbrllinkbaseelement)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

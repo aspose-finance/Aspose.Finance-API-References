@@ -1,23 +1,23 @@
 ---
-title: SellOption.SellOption
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SellOption konstruktor. Menginisialisasi instance baru dariSellOption kelas.
+title: "SellOption"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas SellOptionaspose.finance.ofx.investment/selloption."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.investment/selloption/selloption/
 ---
 ## SellOption constructor
 
-Menginisialisasi instance baru dari[`SellOption`](../) kelas.
+Menginisialisasi instance baru dari kelas [`SellOption`](../../selloption).
 
 ```csharp
 public SellOption()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [SellOption](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../selloption/)
-* perakitan [Aspose.Finance](../../../)
+* class [SellOption](../../selloption)
+* namespace [Aspose.Finance.Ofx.Investment](../../selloption)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

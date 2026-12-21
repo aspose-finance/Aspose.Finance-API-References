@@ -1,23 +1,23 @@
 ---
-title: SignonResponse.SessionCookie
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SignonResponse Properti. Mendapat atau menyetel cookie sesi yang harus dikembalikan klien pada permintaan masuk berikutnya.
+title: "SessionCookie"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur cookie sesi yang harus dikembalikan klien pada permintaan signon berikutnya."
 type: docs
 weight: 100
 url: /id/net/aspose.finance.ofx.signon/signonresponse/sessioncookie/
 ---
 ## SignonResponse.SessionCookie property
 
-Mendapat atau menyetel cookie sesi yang harus dikembalikan klien pada permintaan masuk berikutnya.
+Mendapatkan atau mengatur cookie sesi yang harus dikembalikan klien pada permintaan signon berikutnya.
 
 ```csharp
 public string SessionCookie { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [SignonResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Signon](../../signonresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [SignonResponse](../../signonresponse)
+* namespace [Aspose.Finance.Ofx.Signon](../../signonresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

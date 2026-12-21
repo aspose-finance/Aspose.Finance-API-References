@@ -1,23 +1,23 @@
 ---
-title: LocalTaxWithheldAggregate.LocalDistribution
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LocalTaxWithheldAggregate Properti. Mendapat atau menyetel distribusi lokal.
+title: "LocalDistribution"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur distribusi lokal."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.tax1099/localtaxwithheldaggregate/localdistribution/
 ---
 ## LocalTaxWithheldAggregate.LocalDistribution property
 
-Mendapat atau menyetel distribusi lokal.
+Mendapatkan atau mengatur distribusi lokal.
 
 ```csharp
 public string LocalDistribution { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LocalTaxWithheldAggregate](../)
-* ruang nama [Aspose.Finance.Ofx.Tax1099](../../localtaxwithheldaggregate/)
-* perakitan [Aspose.Finance](../../../)
+* class [LocalTaxWithheldAggregate](../../localtaxwithheldaggregate)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../localtaxwithheldaggregate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

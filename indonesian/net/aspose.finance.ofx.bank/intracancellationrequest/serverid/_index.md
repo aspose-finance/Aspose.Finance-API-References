@@ -1,23 +1,23 @@
 ---
-title: IntraCancellationRequest.ServerId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: IntraCancellationRequest Properti. Mendapat atau menyetel ID transfer yang ingin dibatalkan pengguna.
+title: "ServerId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur ID transfer yang ingin dibatalkan oleh pengguna."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.bank/intracancellationrequest/serverid/
 ---
 ## IntraCancellationRequest.ServerId property
 
-Mendapat atau menyetel ID transfer yang ingin dibatalkan pengguna.
+Mendapatkan atau mengatur ID transfer yang ingin dibatalkan oleh pengguna.
 
 ```csharp
 public string ServerId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [IntraCancellationRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../intracancellationrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [IntraCancellationRequest](../../intracancellationrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../intracancellationrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,32 +1,32 @@
 ---
-title: SchemaRefCollection.Item
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SchemaRefCollection Properti. MendapatkanSchemaRef item pada indeks yang ditentukan dalam koleksi.
+title: "Item"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan item SchemaRefaspose.finance.xbrl/schemaref pada indeks yang ditentukan dalam koleksi."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.xbrl/schemarefcollection/item/
 ---
 ## SchemaRefCollection indexer
 
-Mendapatkan[`SchemaRef`](../../schemaref/) item pada indeks yang ditentukan dalam koleksi.
+Mendapatkan item [`SchemaRef`](../../schemaref) pada indeks yang ditentukan dalam koleksi.
 
 ```csharp
 public SchemaRef this[int index] { get; }
 ```
 
-| Parameter | Keterangan |
+| Parameter | Deskripsi |
 | --- | --- |
-| index | Indeks elemen berbasis nol. |
+| indeks | Indeks berbasis nol dari elemen. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
 Elemen pada indeks yang ditentukan.
 
-### Lihat juga
+### Lihat Juga
 
-* class [SchemaRef](../../schemaref/)
-* class [SchemaRefCollection](../)
-* ruang nama [Aspose.Finance.Xbrl](../../schemarefcollection/)
-* perakitan [Aspose.Finance](../../../)
+* class [SchemaRef](../../schemaref)
+* class [SchemaRefCollection](../../schemarefcollection)
+* namespace [Aspose.Finance.Xbrl](../../schemarefcollection)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

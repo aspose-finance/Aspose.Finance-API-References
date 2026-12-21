@@ -1,23 +1,23 @@
 ---
-title: AccountHolderType.Country
-second_title: Aspose.Finance untuk Referensi .NET API
-description: AccountHolderType Properti. Mendapat atau mengatur negara. kode negara 3 huruf dari ISO/DIS3166.
+title: "Negara"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur negara. Kode negara 3 huruf dari ISO/DIS-3166."
 type: docs
 weight: 60
 url: /id/net/aspose.finance.ofx/accountholdertype/country/
 ---
 ## AccountHolderType.Country property
 
-Mendapat atau mengatur negara. kode negara 3 huruf dari ISO/DIS-3166.
+Mendapatkan atau mengatur negara. Kode negara 3 huruf dari ISO/DIS-3166.
 
 ```csharp
 public string Country { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AccountHolderType](../)
-* ruang nama [Aspose.Finance.Ofx](../../accountholdertype/)
-* perakitan [Aspose.Finance](../../../)
+* class [AccountHolderType](../../accountholdertype)
+* namespace [Aspose.Finance.Ofx](../../accountholdertype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

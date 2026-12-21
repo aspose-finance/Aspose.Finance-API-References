@@ -1,23 +1,23 @@
 ---
-title: MFAChallenge.MFAPhraseId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: MFAChallenge Properti. Mendapat atau menetapkan pengenal untuk pertanyaan tantangan. Itu harus unik untuk pertanyaan tantangan ini tetapi tidak unik untuk pengguna session.
+title: "MFAPhraseId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur pengidentifikasi untuk pertanyaan tantangan. Ini harus unik untuk pertanyaan tantangan ini tetapi tidak unik untuk sesi pengguna."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.signon/mfachallenge/mfaphraseid/
 ---
 ## MFAChallenge.MFAPhraseId property
 
-Mendapat atau menetapkan pengenal untuk pertanyaan tantangan. Itu harus unik untuk pertanyaan tantangan ini tetapi tidak unik untuk pengguna, session.
+Mendapatkan atau mengatur pengidentifikasi untuk pertanyaan tantangan. Harus unik untuk pertanyaan tantangan ini tetapi tidak unik untuk pengguna, sesi.
 
 ```csharp
 public string MFAPhraseId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [MFAChallenge](../)
-* ruang nama [Aspose.Finance.Ofx.Signon](../../mfachallenge/)
-* perakitan [Aspose.Finance](../../../)
+* class [MFAChallenge](../../mfachallenge)
+* namespace [Aspose.Finance.Ofx.Signon](../../mfachallenge)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

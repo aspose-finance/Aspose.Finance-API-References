@@ -1,23 +1,23 @@
 ---
-title: AvailableBalance.DateAsOf
-second_title: Aspose.Finance untuk Referensi .NET API
-description: AvailableBalance Properti. Mendapat atau menetapkan tanggal saldo.
+title: "DateAsOf"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal saldo."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx/availablebalance/dateasof/
 ---
 ## AvailableBalance.DateAsOf property
 
-Mendapat atau menetapkan tanggal saldo.
+Mendapatkan atau mengatur tanggal saldo.
 
 ```csharp
 public string DateAsOf { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AvailableBalance](../)
-* ruang nama [Aspose.Finance.Ofx](../../availablebalance/)
-* perakitan [Aspose.Finance](../../../)
+* class [AvailableBalance](../../availablebalance)
+* namespace [Aspose.Finance.Ofx](../../availablebalance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

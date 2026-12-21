@@ -1,14 +1,14 @@
 ---
-title: Enum ServiceEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Signup.ServiceEnum enum. Jenis layanan enum.
+title: "ServiceEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum tipe layanan."
 type: docs
 weight: 5700
 url: /id/net/aspose.finance.ofx.signup/serviceenum/
 ---
 ## ServiceEnum enumeration
 
-Jenis layanan enum.
+Enum tipe layanan.
 
 ```csharp
 public enum ServiceEnum
@@ -16,16 +16,16 @@ public enum ServiceEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
 | BANKSVC | `0` | Layanan perbankan. |
 | BPSVC | `1` | Layanan pembayaran. |
 | INVSVC | `2` | Layanan investasi. |
-| PRESSVC | `3` | Layanan presentasi tagihan. |
+| PRESSVC | `3` | Layanan penyajian tagihan. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

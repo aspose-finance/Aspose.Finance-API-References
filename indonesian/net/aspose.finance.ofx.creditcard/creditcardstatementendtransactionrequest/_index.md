@@ -1,7 +1,7 @@
 ---
-title: Class CreditCardStatementEndTransactionRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.CreditCard.CreditCardStatementEndTransactionRequest kelas. Kelas permintaan transaksi pernyataan penutupan kartu kredit.
+title: "CreditCardStatementEndTransactionRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas permintaan transaksi pernyataan penutupan kartu kredit."
 type: docs
 weight: 1980
 url: /id/net/aspose.finance.ofx.creditcard/creditcardstatementendtransactionrequest/
@@ -16,24 +16,24 @@ public class CreditCardStatementEndTransactionRequest : AbstractTransactionReque
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [CreditCardStatementEndTransactionRequest](creditcardstatementendtransactionrequest/)() | Menginisialisasi instance baru dari`CreditCardStatementEndTransactionRequest` kelas. |
+| [CreditCardStatementEndTransactionRequest](creditcardstatementendtransactionrequest)() | Menginisialisasi sebuah instance baru dari kelas [`CreditCardStatementEndTransactionRequest`](../creditcardstatementendtransactionrequest). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie/) { get; set; } | Mendapat atau menyetel data yang akan di-echo dalam respons transaksi |
-| [CreditCardStatementEndRequest](../../aspose.finance.ofx.creditcard/creditcardstatementendtransactionrequest/creditcardstatementendrequest/) { get; set; } | Mendapat atau menyetel[`CreditCardStatementEndRequest`](./creditcardstatementendrequest/) . |
-| [OfxExtension](../../aspose.finance.ofx.creditcard/creditcardstatementendtransactionrequest/ofxextension/) { get; set; } | Mendapat atau menyetel[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber/) { get; set; } | Mendapat atau menetapkan nomor otorisasi transaksi. |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid/) { get; set; } | Mendapat atau menyetel ID unik global yang ditetapkan klien untuk transaksi ini |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | Mendapatkan atau mengatur data yang akan diulang dalam respons transaksi |
+| [CreditCardStatementEndRequest](../../aspose.finance.ofx.creditcard/creditcardstatementendtransactionrequest/creditcardstatementendrequest) { get; set; } | Mendapatkan atau mengatur [`CreditCardStatementEndRequest`](./creditcardstatementendrequest). |
+| [OfxExtension](../../aspose.finance.ofx.creditcard/creditcardstatementendtransactionrequest/ofxextension) { get; set; } | Mendapatkan atau mengatur [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | Mendapatkan atau mengatur nomor otorisasi transaksi. |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | Mendapatkan atau mengatur ID unik global yang ditetapkan klien untuk transaksi ini |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest/)
-* ruang nama [Aspose.Finance.Ofx.CreditCard](../../aspose.finance.ofx.creditcard/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../aspose.finance.ofx.creditcard)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

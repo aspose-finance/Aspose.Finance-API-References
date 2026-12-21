@@ -1,23 +1,23 @@
 ---
-title: StateInfo.StateWages
-second_title: Aspose.Finance untuk Referensi .NET API
-description: StateInfo Properti. Mendapat atau menetapkan upah negara tip dll.
+title: "StateWages"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur upah negara, tip, dll."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx.taxw2/stateinfo/statewages/
 ---
 ## StateInfo.StateWages property
 
-Mendapat atau menetapkan upah negara, tip, dll.
+Mendapatkan atau mengatur upah negara, tip, dll.
 
 ```csharp
 public string StateWages { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [StateInfo](../)
-* ruang nama [Aspose.Finance.Ofx.TaxW2](../../stateinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [StateInfo](../../stateinfo)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../stateinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

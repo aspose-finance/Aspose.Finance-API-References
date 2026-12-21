@@ -1,14 +1,14 @@
 ---
-title: Class ContextSenario
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Xbrl.ContextSenario kelas. Senario dariContext .
+title: "ContextSenario"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Skenario dari Context./context."
 type: docs
 weight: 6610
 url: /id/net/aspose.finance.xbrl/contextsenario/
 ---
 ## ContextSenario class
 
-Senario dari[`Context`](../context/) .
+Skenario dari [`Context`](../context).
 
 ```csharp
 public class ContextSenario
@@ -16,19 +16,19 @@ public class ContextSenario
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ContextSenario](contextsenario/)() | Konstruktor default. |
+| [ContextSenario](contextsenario)() | Konstruktor default. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [DimensionMemberList](../../aspose.finance.xbrl/contextsenario/dimensionmemberlist/) { get; } | Mendapat daftar anggota dimensi yang ditentukan dalam senario. |
+| [DimensionMemberList](../../aspose.finance.xbrl/contextsenario/dimensionmemberlist) { get; } | Mendapatkan daftar anggota dimensi yang didefinisikan dalam skenario. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

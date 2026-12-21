@@ -1,23 +1,23 @@
 ---
-title: InterResponse.ServerId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InterResponse Properti. Mendapat atau menyetel ID server untuk transfer ini.
+title: "ServerId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur ID server untuk transfer ini."
 type: docs
 weight: 60
 url: /id/net/aspose.finance.ofx.intertransfer/interresponse/serverid/
 ---
 ## InterResponse.ServerId property
 
-Mendapat atau menyetel ID server untuk transfer ini.
+Mendapatkan atau mengatur ID server untuk transfer ini.
 
 ```csharp
 public string ServerId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InterResponse](../)
-* ruang nama [Aspose.Finance.Ofx.InterTransfer](../../interresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [InterResponse](../../interresponse)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../interresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: Balance.Balance
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Balance konstruktor. Menginisialisasi instance baru dariBalance kelas.
+title: "Saldo"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari Balanceaspose.finance.ofx/balance class."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx/balance/balance/
 ---
 ## Balance constructor
 
-Menginisialisasi instance baru dari[`Balance`](../) kelas.
+Menginisialisasi instance baru dari [`Balance`](../../balance) class.
 
 ```csharp
 public Balance()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Balance](../)
-* ruang nama [Aspose.Finance.Ofx](../../balance/)
-* perakitan [Aspose.Finance](../../../)
+* class [Balance](../../balance)
+* namespace [Aspose.Finance.Ofx](../../balance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

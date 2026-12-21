@@ -1,24 +1,24 @@
 ---
-title: SellOption.Secured
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SellOption Properti. Mendapat atau menyetel bagaimana opsi diamankan.
+title: "Terjamin"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur cara opsi diamankan."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx.investment/selloption/secured/
 ---
 ## SellOption.Secured property
 
-Mendapat atau menyetel bagaimana opsi diamankan.
+Mendapatkan atau mengatur cara opsi diamankan.
 
 ```csharp
 public SecuredEnum Secured { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [SecuredEnum](../../securedenum/)
-* class [SellOption](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../selloption/)
-* perakitan [Aspose.Finance](../../../)
+* enum [SecuredEnum](../../securedenum)
+* class [SellOption](../../selloption)
+* namespace [Aspose.Finance.Ofx.Investment](../../selloption)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

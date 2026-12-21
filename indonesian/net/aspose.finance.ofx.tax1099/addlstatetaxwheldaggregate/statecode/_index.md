@@ -1,23 +1,23 @@
 ---
-title: AddlStateTaxWheldAggregate.StateCode
-second_title: Aspose.Finance untuk Referensi .NET API
-description: AddlStateTaxWheldAggregate Properti. Mendapat atau menetapkan kode negara pembayar.
+title: "StateCode"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur kode negara bagian pembayar."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.tax1099/addlstatetaxwheldaggregate/statecode/
 ---
 ## AddlStateTaxWheldAggregate.StateCode property
 
-Mendapat atau menetapkan kode negara pembayar.
+Mendapatkan atau mengatur kode negara bagian pembayar.
 
 ```csharp
 public string StateCode { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AddlStateTaxWheldAggregate](../)
-* ruang nama [Aspose.Finance.Ofx.Tax1099](../../addlstatetaxwheldaggregate/)
-* perakitan [Aspose.Finance](../../../)
+* class [AddlStateTaxWheldAggregate](../../addlstatetaxwheldaggregate)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../addlstatetaxwheldaggregate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

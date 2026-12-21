@@ -1,24 +1,24 @@
 ---
-title: CreditCardStatementEndTransactionRequest.CreditCardStatementEndRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: CreditCardStatementEndTransactionRequest Properti. Mendapat atau menyetelCreditCardStatementEndRequest .
+title: "CreditCardStatementEndRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur CreditCardStatementEndRequestaspose.finance.ofx.creditcard/creditcardstatementendtransactionrequest/creditcardstatementendrequest."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.creditcard/creditcardstatementendtransactionrequest/creditcardstatementendrequest/
 ---
 ## CreditCardStatementEndTransactionRequest.CreditCardStatementEndRequest property
 
-Mendapat atau menyetel`CreditCardStatementEndRequest` .
+Mendapatkan atau mengatur `CreditCardStatementEndRequest`.
 
 ```csharp
 public CreditCardStatementEndRequest CreditCardStatementEndRequest { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [CreditCardStatementEndRequest](../../creditcardstatementendrequest/)
-* class [CreditCardStatementEndTransactionRequest](../)
-* ruang nama [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementendtransactionrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [CreditCardStatementEndRequest](../../creditcardstatementendrequest)
+* class [CreditCardStatementEndTransactionRequest](../../creditcardstatementendtransactionrequest)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementendtransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

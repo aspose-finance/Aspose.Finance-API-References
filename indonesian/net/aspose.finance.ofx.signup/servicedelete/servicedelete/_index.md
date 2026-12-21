@@ -1,23 +1,23 @@
 ---
-title: ServiceDelete.ServiceDelete
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ServiceDelete konstruktor. Menginisialisasi instance baru dariServiceDelete kelas.
+title: "ServiceDelete"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas ServiceDeleteaspose.finance.ofx.signup/servicedelete."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.signup/servicedelete/servicedelete/
 ---
 ## ServiceDelete constructor
 
-Menginisialisasi instance baru dari[`ServiceDelete`](../) kelas.
+Menginisialisasi instance baru dari kelas [`ServiceDelete`](../../servicedelete).
 
 ```csharp
 public ServiceDelete()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ServiceDelete](../)
-* ruang nama [Aspose.Finance.Ofx.Signup](../../servicedelete/)
-* perakitan [Aspose.Finance](../../../)
+* class [ServiceDelete](../../servicedelete)
+* namespace [Aspose.Finance.Ofx.Signup](../../servicedelete)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

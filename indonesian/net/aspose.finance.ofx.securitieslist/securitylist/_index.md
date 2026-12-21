@@ -1,14 +1,14 @@
 ---
-title: Class SecurityList
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.SecuritiesList.SecurityList kelas. Kelas permintaan daftar keamanan.
+title: "SecurityList"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas permintaan daftar sekuritas."
 type: docs
 weight: 5160
 url: /id/net/aspose.finance.ofx.securitieslist/securitylist/
 ---
 ## SecurityList class
 
-Kelas permintaan daftar keamanan.
+Kelas permintaan daftar sekuritas.
 
 ```csharp
 public class SecurityList
@@ -16,19 +16,19 @@ public class SecurityList
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [SecurityList](securitylist/)() | Menginisialisasi instance baru dari`SecurityList` kelas. |
+| [SecurityList](securitylist)() | Menginisialisasi instance baru dari kelas [`SecurityList`](../securitylist). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [SecurityInfos](../../aspose.finance.ofx.securitieslist/securitylist/securityinfos/) { get; set; } | Mendapat atau menyetel koleksi dari[`MutualFundInfo`](../mutualfundinfo/) atau[`StockInfo`](../stockinfo/) atau[`OptionInfo`](../optioninfo/) atau[`DebtInfo`](../debtinfo/) atau[`OtherInfo`](../otherinfo/) . |
+| [SecurityInfos](../../aspose.finance.ofx.securitieslist/securitylist/securityinfos) { get; set; } | Mendapatkan atau mengatur koleksi [`MutualFundInfo`](../mutualfundinfo) atau [`StockInfo`](../stockinfo) atau [`OptionInfo`](../optioninfo) atau [`DebtInfo`](../debtinfo) atau [`OtherInfo`](../otherinfo). |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

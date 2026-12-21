@@ -1,23 +1,23 @@
 ---
-title: SecHtmlReportSaveOption.SecHtmlReportSaveOption
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SecHtmlReportSaveOption konstruktor. Membuat opsi untuk laporan html detik.
+title: "SecHtmlReportSaveOption"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Membuat opsi untuk laporan html sec."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.xbrl/sechtmlreportsaveoption/sechtmlreportsaveoption/
 ---
 ## SecHtmlReportSaveOption constructor
 
-Membuat opsi untuk laporan html detik.
+Membuat opsi untuk laporan html sec.
 
 ```csharp
 public SecHtmlReportSaveOption()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [SecHtmlReportSaveOption](../)
-* ruang nama [Aspose.Finance.Xbrl](../../sechtmlreportsaveoption/)
-* perakitan [Aspose.Finance](../../../)
+* class [SecHtmlReportSaveOption](../../sechtmlreportsaveoption)
+* namespace [Aspose.Finance.Xbrl](../../sechtmlreportsaveoption)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

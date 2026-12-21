@@ -1,23 +1,23 @@
 ---
-title: Arc.From
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Arc Properti. Mendapat atau menetapkan dari label busur.
+title: "From"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur label from dari arc."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.xbrl/arc/from/
 ---
 ## Arc.From property
 
-Mendapat atau menetapkan dari label busur.
+Mendapatkan atau mengatur label from dari arc.
 
 ```csharp
 public string From { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Arc](../)
-* ruang nama [Aspose.Finance.Xbrl](../../arc/)
-* perakitan [Aspose.Finance](../../../)
+* class [Arc](../../arc)
+* namespace [Aspose.Finance.Xbrl](../../arc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

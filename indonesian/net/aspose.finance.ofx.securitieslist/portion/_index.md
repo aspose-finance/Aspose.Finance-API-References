@@ -1,14 +1,14 @@
 ---
-title: Class Portion
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.SecuritiesList.Portion kelas. Porsi reksa dana dengan klasifikasi aset tertentu.
+title: "Bagian"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Bagian dari reksa dana dengan klasifikasi aset tertentu."
 type: docs
 weight: 5150
 url: /id/net/aspose.finance.ofx.securitieslist/portion/
 ---
 ## Portion class
 
-Porsi reksa dana dengan klasifikasi aset tertentu.
+Bagian dari reksa dana dengan klasifikasi aset tertentu.
 
 ```csharp
 public class Portion
@@ -16,20 +16,20 @@ public class Portion
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Portion](portion/)() | Menginisialisasi instance baru dari`Portion` kelas. |
+| [Portion](portion)() | Menginisialisasi instance baru dari kelas [`Portion`](../portion). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [AssetClass](../../aspose.finance.ofx.securitieslist/portion/assetclass/) { get; set; } | Mendapat atau menyetel kelas aset. |
-| [Percent](../../aspose.finance.ofx.securitieslist/portion/percent/) { get; set; } | Mendapat atau menetapkan persentase dana yang termasuk dalam kelas aset ini. |
+| [AssetClass](../../aspose.finance.ofx.securitieslist/portion/assetclass) { get; set; } | Mendapatkan atau mengatur kelas aset. |
+| [Percent](../../aspose.finance.ofx.securitieslist/portion/percent) { get; set; } | Mendapatkan atau mengatur persentase dana yang termasuk dalam kelas aset ini. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: Class StatementRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Bank.StatementRequest kelas. Kelas permintaan pernyataan
+title: "StatementRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas permintaan pernyataan"
 type: docs
 weight: 670
 url: /id/net/aspose.finance.ofx.bank/statementrequest/
@@ -16,22 +16,22 @@ public class StatementRequest
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [StatementRequest](statementrequest/)() | Menginisialisasi instance baru dari`StatementRequest` kelas. |
+| [StatementRequest](statementrequest)() | Menginisialisasi instance baru dari kelas [`StatementRequest`](../statementrequest). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BankAccountFrom](../../aspose.finance.ofx.bank/statementrequest/bankaccountfrom/) { get; set; } | Mendapat atau mengatur dari[`BankAccount`](../../aspose.finance.ofx/bankaccount/) . |
-| [IncludePending](../../aspose.finance.ofx.bank/statementrequest/includepending/) { get; set; } | Mendapat atau menyetel apakah menyertakan bendera transaksi yang tertunda; |
-| [IncludeTransactionImage](../../aspose.finance.ofx.bank/statementrequest/includetransactionimage/) { get; set; } | Mendapat atau menetapkan apakah menyertakan informasi gambar transaksi. |
-| [IncTransaction](../../aspose.finance.ofx.bank/statementrequest/inctransaction/) { get; set; } | Mendapat atau menyetel[`IncTransaction`](./inctransaction/) . |
+| [BankAccountFrom](../../aspose.finance.ofx.bank/statementrequest/bankaccountfrom) { get; set; } | Mendapatkan atau mengatur nilai from dari [`BankAccount`](../../aspose.finance.ofx/bankaccount). |
+| [IncludePending](../../aspose.finance.ofx.bank/statementrequest/includepending) { get; set; } | Mendapatkan atau mengatur apakah menyertakan flag transaksi tertunda; |
+| [IncludeTransactionImage](../../aspose.finance.ofx.bank/statementrequest/includetransactionimage) { get; set; } | Mendapatkan atau mengatur apakah menyertakan informasi gambar transaksi. |
+| [IncTransaction](../../aspose.finance.ofx.bank/statementrequest/inctransaction) { get; set; } | Mendapatkan atau mengatur [`IncTransaction`](./inctransaction). |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

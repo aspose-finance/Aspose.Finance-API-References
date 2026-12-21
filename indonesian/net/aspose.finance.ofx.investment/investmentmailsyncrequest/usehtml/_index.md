@@ -1,7 +1,7 @@
 ---
-title: InvestmentMailSyncRequest.UseHtml
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentMailSyncRequest Properti. Benar jika klien menginginkan respons HTML salah jika klien menginginkan teks biasa.
+title: "UseHtml"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Benar jika klien menginginkan respons HTML, salah jika klien menginginkan teks biasa."
 type: docs
 weight: 60
 url: /id/net/aspose.finance.ofx.investment/investmentmailsyncrequest/usehtml/
@@ -14,10 +14,10 @@ Benar jika klien menginginkan respons HTML, salah jika klien menginginkan teks b
 public bool UseHtml { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InvestmentMailSyncRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../investmentmailsyncrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [InvestmentMailSyncRequest](../../investmentmailsyncrequest)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentmailsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

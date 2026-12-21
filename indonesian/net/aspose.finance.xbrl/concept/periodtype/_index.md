@@ -1,24 +1,24 @@
 ---
-title: Concept.PeriodType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Concept Properti. Dapatkan atau tetapkan tipe periode dari konsep.
+title: "PeriodType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tipe periode dari konsep."
 type: docs
 weight: 90
 url: /id/net/aspose.finance.xbrl/concept/periodtype/
 ---
 ## Concept.PeriodType property
 
-Dapatkan atau tetapkan tipe periode dari konsep.
+Mendapatkan atau mengatur tipe periode dari konsep.
 
 ```csharp
 public ElementPeriodType PeriodType { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [ElementPeriodType](../../elementperiodtype/)
-* class [Concept](../)
-* ruang nama [Aspose.Finance.Xbrl](../../concept/)
-* perakitan [Aspose.Finance](../../../)
+* enum [ElementPeriodType](../../elementperiodtype)
+* class [Concept](../../concept)
+* namespace [Aspose.Finance.Xbrl](../../concept)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

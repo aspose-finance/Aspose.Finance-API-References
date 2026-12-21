@@ -1,24 +1,24 @@
 ---
-title: InterSyncRequest.InterTransactionRequests
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InterSyncRequest Properti. Mendapat atau menyetel koleksi dariInterTransactionRequest .
+title: "InterTransactionRequests"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi InterTransactionRequestaspose.finance.ofx.intertransfer/intertransactionrequest."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.intertransfer/intersyncrequest/intertransactionrequests/
 ---
 ## InterSyncRequest.InterTransactionRequests property
 
-Mendapat atau menyetel koleksi dari[`InterTransactionRequest`](../../intertransactionrequest/) .
+Mendapatkan atau mengatur koleksi [`InterTransactionRequest`](../../intertransactionrequest).
 
 ```csharp
 public List<InterTransactionRequest> InterTransactionRequests { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InterTransactionRequest](../../intertransactionrequest/)
-* class [InterSyncRequest](../)
-* ruang nama [Aspose.Finance.Ofx.InterTransfer](../../intersyncrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [InterTransactionRequest](../../intertransactionrequest)
+* class [InterSyncRequest](../../intersyncrequest)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../intersyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

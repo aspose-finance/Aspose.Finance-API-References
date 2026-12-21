@@ -1,23 +1,23 @@
 ---
-title: Node.Prefix
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Node Properti. Mendapat atau menyetel prefiks namespace dari node ini.
+title: "Awalan"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur awalan ruang nama dari node ini."
 type: docs
 weight: 140
 url: /id/net/aspose.finance.xbrl.dom/node/prefix/
 ---
 ## Node.Prefix property
 
-Mendapat atau menyetel prefiks namespace dari node ini.
+Mendapatkan atau mengatur awalan ruang nama dari node ini.
 
 ```csharp
 public virtual string Prefix { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Node](../)
-* ruang nama [Aspose.Finance.Xbrl.Dom](../../node/)
-* perakitan [Aspose.Finance](../../../)
+* class [Node](../../node)
+* namespace [Aspose.Finance.Xbrl.Dom](../../node)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

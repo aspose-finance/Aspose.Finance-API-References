@@ -1,23 +1,23 @@
 ---
-title: StockInfo.StockInfo
-second_title: Aspose.Finance untuk Referensi .NET API
-description: StockInfo konstruktor. Menginisialisasi instance baru dariStockInfo kelas.
+title: "StockInfo"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi sebuah instance baru dari StockInfoaspose.finance.ofx.securitieslist/stockinfo class."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.securitieslist/stockinfo/stockinfo/
 ---
 ## StockInfo constructor
 
-Menginisialisasi instance baru dari[`StockInfo`](../) kelas.
+Menginisialisasi sebuah instance baru dari [`StockInfo`](../../stockinfo) class.
 
 ```csharp
 public StockInfo()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [StockInfo](../)
-* ruang nama [Aspose.Finance.Ofx.SecuritiesList](../../stockinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [StockInfo](../../stockinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../stockinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

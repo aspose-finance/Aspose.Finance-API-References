@@ -1,23 +1,23 @@
 ---
-title: StudentAddress.Address2
-second_title: Aspose.Finance untuk Referensi .NET API
-description: StudentAddress Properti. Mendapat atau menetapkan alamat siswa baris 2.
+title: "Alamat2"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur baris alamat mahasiswa 2."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.tax1098/studentaddress/address2/
 ---
 ## StudentAddress.Address2 property
 
-Mendapat atau menetapkan alamat siswa, baris 2.
+Mendapatkan atau mengatur alamat mahasiswa, baris 2.
 
 ```csharp
 public string Address2 { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [StudentAddress](../)
-* ruang nama [Aspose.Finance.Ofx.Tax1098](../../studentaddress/)
-* perakitan [Aspose.Finance](../../../)
+* class [StudentAddress](../../studentaddress)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../studentaddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->
